@@ -88965,6 +88965,34 @@
       "links": {
         "podcast": "https://www.cognitiverevolution.ai/1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-everyone-to-shape-the-world/"
       }
+    },
+    {
+      "id": "5310a5e2f57a67c3cc63",
+      "first_seen_at": "2026-11-28T17:17:19+00:00",
+      "status": "skipped",
+      "title": "If AI Can Do the Math, What Do the Mathematicians Do?",
+      "source_title": "If AI Can Do the Math, What Do the Mathematicians Do?",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The speakers are Ittai Abraham, Dan Boneh, Scott Duke Kominers, and Justin Thaler, with host Robert Hackett; none are on the followed list. The notes mention OpenAI and Terence Tao only as references, not as speakers.",
+      "published_at": "2026-11-28T17:03:23+00:00",
+      "appearances": [
+        {
+          "id": "f8aee313cf30108afe88",
+          "kind": "podcast",
+          "source": "The a16z Show",
+          "family": "the a16z show",
+          "guid": "821db287-c773-4955-8064-3d00eb0a17d3",
+          "title": "If AI Can Do the Math, What Do the Mathematicians Do?",
+          "description": "What’s it like to watch AI solve a problem you’ve spent years on? Researcher Ittai Abraham spent about two years working on a set of math problems. Years later, he gave one of them to an AI model. In about an hour, it made progress where he’d gotten stuck.\n\nStanford cryptographer Dan Boneh takes that experience a step further. Suppose an AI settles P vs. NP, one of the biggest open questions in computer science. A computer can check every step, but the proof runs to a billion pages. What would we actually understand?\n\nThis episode brings together researchers — Abraham, Boneh, Scott Duke Kominers, and Justin Thaler — to talk about where math goes from here, now that AI is so good at solving hard problems.\n\nAlso: why a model can produce a correct proof and still skip key steps, how you develop a feel for which problems are worth pursuing, and what they’d tell a student deciding whether to spend the next five years on a math PhD.\n\nThis episode is for anyone wondering what happens to human knowledge if AI can prove things we may never understand.\n\nResources:\n\nMentioned in the episode\n\nOpenAI math drop\n\nhttps://github.com/openai/math\n\nFermat’s Last Tango\n\nhttps://www.youtube.com/watch?v=RNqQPcMYcG8\n\nWilliam Thurston, “On proof and progress in mathematics”\n\nhttps://arxiv.org/abs/math/9404236\n\nLean, the open-source proof assistant\n\nhttps://lean-lang.org/\n\nKirwin Hampshire, “The Dark Night of Mathematics”\n\nhttps://kirwinhampshire.substack.com/p/the-dark-night-of-mathematics\n\nTerence Tao’s sketch of the proof about Landau–Siegel zeros discussed by Scott\n\nhttps://terrytao.wordpress.com/2026/10/19/a-sketch-of-the-proof-of-non-existence-of-siegel-zeroes/\n\nSteven Strogatz, “A Mathematician Reads the AI Future”\n\nhttps://www.theatlantic.com/ideas/2026/10/ai-math-human-future/689133/\n\nMath paper with a fantastic “Disclosure of AI usage”\n\nhttps://arxiv.org/pdf/2609.35027\n\nFollow the speakers\n\nIttai Abraham — \nhttps://x.com/ittaia\n · \nhttps://www.linkedin.com/in/ittaia\n\nDan Boneh — \nhttps://x.com/danboneh\n · \nhttps://www.linkedin.com/in/dan-boneh-8b599020\n\nScott Duke Kominers — \nhttps://x.com/skominers \n· \nhttps://www.linkedin.com/in/scott-kominers\n\nJustin Thaler — \nhttps://x.com/SuccinctJT\n · \nhttps://people.cs.georgetown.edu/jthaler/\n\nRobert Hackett — \nhttps://x.com/rhackett\n · \nhttps://www.linkedin.com/in/rhhackett\n\nMore from a16z Frontier\n\nSubscribe on YouTube — \nhttps://www.youtube.com/@a16zfrontier\n\nRead the newsletter — \nhttps://a16zfrontier.substack.com/\n\nVisit our website — \nhttps://a16zfrontier.com/\n\nFollow us on X — \nhttps://x.com/a16zfrontier\n\nStay Updated:\n\nFind a16z on YouTube: \nYouTube\n\nFind a16z on \nX\n\nFind a16z on\n LinkedIn\n\nListen to the a16z Show on \nSpotify\n\nListen to the a16z Show on \nApple Podcasts\n\nFollow our host: \nhttps://twitter.com/eriktorenberg\n\nPlease note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures.\n\nHosted by Simplecast, an AdsWizz company. See \npcm.adswizz.com\n for information about our collection and use of personal data for advertising.",
+          "url": "https://a16z.simplecast.com/episodes/if-ai-can-do-the-math-what-do-the-mathematicians-do-OoSy9OFi",
+          "published_at": "2026-11-28T17:03:23+00:00",
+          "hosts": []
+        }
+      ],
+      "links": {
+        "podcast": "https://a16z.simplecast.com/episodes/if-ai-can-do-the-math-what-do-the-mathematicians-do-OoSy9OFi"
+      }
     }
   ],
   "editions": [
