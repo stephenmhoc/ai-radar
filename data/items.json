@@ -88993,6 +88993,36 @@
       "links": {
         "podcast": "https://a16z.simplecast.com/episodes/if-ai-can-do-the-math-what-do-the-mathematicians-do-OoSy9OFi"
       }
+    },
+    {
+      "id": "e5a1981fa35ef15efe08",
+      "first_seen_at": "2026-11-29T09:17:23+00:00",
+      "status": "skipped",
+      "title": "Carl Pei on Building Nothing, OnePlus, and Hardware Startups",
+      "source_title": "Taking On Apple & Building a Cult Following | Carl Pei, Nothing",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The episode features Carl Pei of Nothing as guest, and host David Senra is not on the followed list. No followed person is a guest, interviewee, central speaker, or author, so the item does not qualify.",
+      "published_at": "2026-11-29T09:00:00+00:00",
+      "appearances": [
+        {
+          "id": "f94734a7282c81f7a290",
+          "kind": "podcast",
+          "source": "David Senra",
+          "family": "david senra",
+          "guid": "9af78a04-eb41-11f1-87d0-8ba2d8dedd88",
+          "title": "Taking On Apple & Building a Cult Following | Carl Pei, Nothing",
+          "description": "Carl Pei is the co-founder and CEO of Nothing. At 17, he moved to South China and sold MP3 players on eBay, paying $3,000 a month in listing fees. As co-founder of OnePlus, he built an invite-only launch where fans smashed their old phones for a chance to buy one, which drove about $1 billion in sales with no marketing spend. He argues that a hardware startup has to create \"irrational love\" for its brand to lower its cost of capital, and that a startup that doesn't look different has no reason to exist. He explains why Foxconn turned Nothing down, why the company made a design book before its first product, and how a three-month delay buying memory cost it $100 million. He gets an email for every company expense to \"feel the pain of paying.\" He shares why operational excellence is what keeps you alive long enough for the market to weigh you.\n\nShow notes: https://www.davidsenra.com/episode/carl-pei\n\nMade possible by\n\nRamp: https://router.com\n\nDeel: https://deel.com/senra\n\nAppLovin: https://applovin.com/senra\n\nChapters\n\n(00:00:00) Moving to China at 17 to sell MP3 players\n\n(00:06:08) OnePlus and the smash-your-phone invite system\n\n(00:12:26) Irrational love lowers your cost of capital\n\n(00:18:08) Existential dread in a luxury resort\n\n(00:21:41) Foxconn said no, so Nothing started with earbuds\n\n(00:22:40) Laying breadcrumbs for the press\n\n(00:26:23) Differentiate or you have no reason to exist\n\n(00:32:00) Making a book before making a product\n\n(00:39:53) The coming AI hardware cycle\n\n(00:45:25) The $100 million memory mistake\n\n(00:49:56) Making CMF the Apple of India\n\n(00:52:37) What a small company can do that Samsung can't\n\n(00:55:05) Benchmarking against MrBeast and Steve Jobs\n\n(01:05:19) An email for every expense\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+          "url": "https://www.davidsenra.com/episode/carl-pei",
+          "published_at": "2026-11-29T09:00:00+00:00",
+          "hosts": [
+            "David Senra"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.davidsenra.com/episode/carl-pei"
+      }
     }
   ],
   "editions": [
