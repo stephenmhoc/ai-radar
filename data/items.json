@@ -89051,6 +89051,36 @@
       "links": {
         "podcast": "https://a16z.simplecast.com/episodes/why-the-road-to-rosie-starts-with-a-vacuum-matic-QkfBfhYW"
       }
+    },
+    {
+      "id": "facab37ea252a2b6d1ae",
+      "first_seen_at": "2026-11-29T14:17:19+00:00",
+      "status": "skipped",
+      "title": "Lenny's Podcast: Coding is solved, now what do we do? (Simon Willison)",
+      "source_title": "Coding is solved—now what do we do? | Simon Willison",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guest is Simon Willison, who is not on the AI Radar follow list, and the publisher notes name no followed person as a guest, interviewee, or speaker. Excluded.",
+      "published_at": "2026-11-29T13:31:32+00:00",
+      "appearances": [
+        {
+          "id": "0c2bb872bc5e100a0752",
+          "kind": "podcast",
+          "source": "Lenny's Podcast",
+          "family": "lenny's podcast",
+          "guid": "substack:post:225548309",
+          "title": "Coding is solved—now what do we do? | Simon Willison",
+          "description": "Simon Willison\n’s first visit to the podcast was a crowd favorite, and now he’s back for round two! Simon has been a professional software engineer for 27 years, and he says the job has changed more in the past year than in the rest of his career combined. We talk about what it actually feels like to be a working engineer today.\n\nWe discuss:\n\n1. His predictions for 2027, and how last year’s predictions held up\n\n2. AI mania: the can’t-put-the-AI-down state he says he’s in right now\n\n3. “Deep blue”: the existential angst hitting engineers and mathematicians\n\n4. How AI cracked game development, and the one-line prompt for vibe coding your first game\n\n5. Why Simon now thinks prompt injection may be solved, which he’d thought was impossible\n\n6. Why every engineer now needs a marketing co-founder\n\n—\n\nBrought to you by:\n\nWorkOS\n—Make your app enterprise-ready, with SSO, SCIM, RBAC, and more\n\nDX\n—Engineering intelligence for the AI era\n\n—\n\nWhere to find Simon Willison:\n\n• X: \nhttps://x.com/simonw\n\n• LinkedIn: \nhttps://www.linkedin.com/in/simonwillison\n\n• Substack: \nhttps://simonw.substack.com\n\n• Website: \nhttps://simonwillison.net\n\n—\n\nWhere to find Lenny:\n\n• Newsletter: \nhttps://www.lennysnewsletter.com\n\n• X: \nhttps://twitter.com/lennysan\n\n• LinkedIn: \nhttps://www.linkedin.com/in/lennyrachitsky/\n\n—\n\nIn this episode, we cover:\n\n(00:00) Teaser\n\n(01:13) Welcome back: the 50x productivity claim\n\n(03:31) Will we still need engineers?\n\n(07:06) AI mania\n\n(09:40) What Claude Fable 5.2 unlocked\n\n(10:56) Anthropic vs. OpenAI, and AI-built games that are fun\n\n(13:33) 3D modeling, robotics, and world models\n\n(15:05) The games inflection point\n\n(17:06) The beep-in-a-box project\n\n(19:54) The harder the problem, the better\n\n(22:24) How to vibe code your first game\n\n(27:49) Retention, competition, and the lost moat\n\n(34:07) “Deep blue” and intellectual exhaustion\n\n(36:56) Managing agents like a team lead\n\n(40:05) Deep blue beyond software: careers and math\n\n(44:17) The cybersecurity avalanche\n\n(52:44) Prompt injection may be solved\n\n(57:43) Predictions for 2027\n\n(01:00:59) Recursive self-improvement\n\n(01:04:24) Will things be OK?\n\n(01:06:32) Grading last year’s predictions\n\n(01:11:18) A plug for Python\n\n—\n\nReferences: \nhttps://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do\n\n—\n\nProduction and marketing by \nhttps://penname.co/\n. For inquiries about sponsoring the podcast, email \npodcast@lennyrachitsky.com\n.\n\n—\n\nLenny may be an investor in the companies discussed.\n\nTo hear more, visit \nwww.lennysnewsletter.com",
+          "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+          "published_at": "2026-11-29T13:31:32+00:00",
+          "hosts": [
+            "Lenny Rachitsky"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do"
+      }
     }
   ],
   "editions": [
