@@ -89260,6 +89260,53 @@
       "links": {
         "newsletter": "https://latent.space/p/canva/"
       }
+    },
+    {
+      "id": "f5c8d5fc8d9d78769d5b",
+      "first_seen_at": "2026-11-30T19:17:20+00:00",
+      "status": "skipped",
+      "title": "Latent Space: Viren Jain on Mapping the Fly Brain and Brain Simulation",
+      "source_title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guest is Viren Jain of Google Research, who is not on the followed list. The hosts are RJ Honicky and Brandon Anderson, who are also not followed. No followed person is an actual guest, interviewee, speaker, or author of this item, so it does not qualify.",
+      "published_at": "2026-11-30T18:51:36+00:00",
+      "appearances": [
+        {
+          "id": "449f4b11828b55ba5978",
+          "kind": "newsletter",
+          "source": "Latent Space — Newsletter",
+          "family": "latent space",
+          "guid": "urn:latent-space:post:pod_ep_01a22d9e-c7cb-74e8-9595-ef608c45e0cc",
+          "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+          "description": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky and Brandon Anderson ask Google Research scientist Viren Jain how his team maps neurons and synapses, then puts those maps to work.\n\nIn this episode\n\nFrom eight-nanometer layers of fly brain to a searchable wiring diagram\n\nWhy reconstructing a brain takes machine learning and human proofreading\n\nHow flies turn head direction into a flight path\n\nWhat wiring diagrams can reveal about synapses and neurotransmitters\n\nExpanding tissue to see molecular details with light microscopy\n\nBrowsing petabytes of brain imagery with Neuroglancer\n\nWhat zebrafish activity recordings can tell us about the limits of a connectome\n\nWhat a mouse brain map could reveal about how drugs act on neural circuits\n\nWhat it would take to test a brain simulation\n\nChapters\n\n0:00 Cold open\n\n0:54 The viral fly brain\n\n5:58 How a fly brain is mapped\n\n13:35 What the map reveals\n\n25:07 What a synapse tells you\n\n30:06 Expansion microscopy\n\n33:53 Neuroglancer demo\n\n40:14 Scaling from flies to mice\n\n46:29 What brain maps could be used for\n\n54:01 Tracking activity in a zebrafish\n\n1:00:56 Modeling individual neurons\n\n1:08:50 What a mouse connectome could unlock\n\n1:15:32 Brain uploading and the limits of simulation\n\nFurther reading\n\nGoogle Research’s male fruit fly connectome\n\nGoogle Research’s neural mapping work and the H01 human tissue dataset",
+          "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+          "published_at": "2026-11-30T18:51:36+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        },
+        {
+          "id": "4bf9398be49bd910b61d",
+          "kind": "podcast",
+          "source": "Latent Space",
+          "family": "latent space",
+          "guid": "01a22d9e-c7cb-7bc6-88d0-c2532495e98e",
+          "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+          "description": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
+          "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
+          "published_at": "2026-11-30T18:51:36+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
+        "newsletter": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/"
+      }
     }
   ],
   "editions": [
