@@ -89368,6 +89368,64 @@
       "links": {
         "newsletter": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
       }
+    },
+    {
+      "id": "dc9671c4a182cb6354ca",
+      "first_seen_at": "2026-12-01T11:17:20+00:00",
+      "status": "skipped",
+      "title": "What Happens When Making the Game Becomes the Game? | Spawn",
+      "source_title": "What Happens When Making the Game Becomes the Game? | Spawn",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "Speakers are a16z's Anish Acharya and Josh Elman interviewing Spawn founder Jacob Sansbury; none of them is on the followed list, so no followed person is a guest or central speaker.",
+      "published_at": "2026-12-01T11:00:00+00:00",
+      "appearances": [
+        {
+          "id": "14e4a0c8d1900510560b",
+          "kind": "podcast",
+          "source": "The a16z Show",
+          "family": "the a16z show",
+          "guid": "5e41a830-9e38-4a53-a9d1-a614a5dea134",
+          "title": "What Happens When Making the Game Becomes the Game? | Spawn",
+          "description": "What if making a game became part of playing it? a16z’s Anish Acharya and Josh Elman sit down with Spawn founder Jacob Sansbury and build a multiplayer game live, changing its world, rules, and mechanics simply by talking to an AI agent.\n\nJacob explains how Spawn collapses the gap between building and playing, letting creators experiment together and immediately react to what’s fun.\n\nThey also go inside Spawn’s agent-heavy company, where AI handles work across engineering, support, and operations, and discuss why humans still matter for deciding which problems are worth solving and pushing beyond what agents can do alone.\n\nResources:\n\nFollow Jacob Sansbury on X:\nhttps://x.com/jsnnsa\n\nSpawn:\nhttps://spawn.co/\n\nFollow Spawn on X:\nhttps://x.com/spawn\n\nFollow Anish Acharya on X:\nhttps://x.com/illscience\n\nFollow Josh Elman on X:\nhttps://x.com/joshelman\n\nStay Updated:\n\nFind a16z on YouTube: \nYouTube\n\nFind a16z on \nX\n\nFind a16z on\n LinkedIn\n\nListen to the a16z Show on \nSpotify\n\nListen to the a16z Show on \nApple Podcasts\n\nFollow our host: \nhttps://twitter.com/eriktorenberg\n\nPlease note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures.\n\nHosted by Simplecast, an AdsWizz company. See \npcm.adswizz.com\n for information about our collection and use of personal data for advertising.",
+          "url": "https://a16z.simplecast.com/episodes/what-happens-when-making-the-game-becomes-the-game-spawn-ZB_dGw7H",
+          "published_at": "2026-12-01T11:00:00+00:00",
+          "hosts": []
+        }
+      ],
+      "links": {
+        "podcast": "https://a16z.simplecast.com/episodes/what-happens-when-making-the-game-becomes-the-game-spawn-ZB_dGw7H"
+      }
+    },
+    {
+      "id": "3699fce68934e1806b35",
+      "first_seen_at": "2026-12-01T11:17:20+00:00",
+      "status": "deferred",
+      "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
+      "source_title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "Publisher notes were too sparse to summarize reliably.",
+      "published_at": "2026-12-01T11:00:00+00:00",
+      "appearances": [
+        {
+          "id": "d9f46480cdc096d68c04",
+          "kind": "newsletter",
+          "source": "Stratechery",
+          "family": "stratechery",
+          "guid": "https://stratechery.com/?p=21469",
+          "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
+          "description": "AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it.",
+          "url": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
+          "published_at": "2026-12-01T11:00:00+00:00",
+          "hosts": [
+            "Ben Thompson"
+          ]
+        }
+      ],
+      "links": {
+        "newsletter": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/"
+      }
     }
   ],
   "editions": [
