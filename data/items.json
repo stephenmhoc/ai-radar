@@ -89531,6 +89531,36 @@
         "podcast": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_google_deepmind_post-trains_gemini_4_melvin_johnson_omar_sanseviero",
         "newsletter": "https://latent.space/p/how_google_deepmind_post-trains_gemini_4_melvin_johnson_omar_sanseviero/"
       }
+    },
+    {
+      "id": "9b35c0b32b457b418fbf",
+      "first_seen_at": "2026-12-01T23:17:19+00:00",
+      "status": "skipped",
+      "title": "Lex Fridman Podcast #506: Threat of Superintelligent AI and the Future of Human Civilization",
+      "source_title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guest is Daniel Kokotajlo, who is not on the followed list. The host, Lex Fridman, is also not on the list, so no followed person is a guest, interviewee, central speaker, or author.",
+      "published_at": "2026-12-01T22:43:29+00:00",
+      "appearances": [
+        {
+          "id": "1002c287a9243ea4345b",
+          "kind": "podcast",
+          "source": "Lex Fridman Podcast",
+          "family": "lex fridman podcast",
+          "guid": "https://lexfridman.com/?p=7841",
+          "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+          "description": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold.\n\nThank you for listening ❤ Check out our sponsors: \nhttps://lexfridman.com/sponsors/ep506-sc\n\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\n\nTranscript:\n\nhttps://lexfridman.com/daniel-kokotajlo-transcript\n\nCONTACT LEX:\n\nFeedback\n – give feedback to Lex: \nhttps://lexfridman.com/survey\n\nAMA\n – submit questions, videos or call-in: \nhttps://lexfridman.com/ama\n\nHiring\n – join our team: \nhttps://lexfridman.com/hiring\n\nOther\n – other ways to get in touch: \nhttps://lexfridman.com/contact\n\nEPISODE LINKS:\n\nDaniel’s X: \nhttps://x.com/dkokotajlo\n\nAI 2027: \nhttps://ai-2027.com\n\nAI 2040: \nhttps://ai-2040.com\n\nAI Futures Project: \nhttps://aifutures.org\n\nAI Futures Project Blog: \nhttps://blog.aifutures.org\n\nAI Futures Model: \nhttps://aifuturesmodel.com\n\nSPONSORS:\n\nTo support this podcast, check out our sponsors & get discounts:\n\nCrosby:\n AI law firm for commercial contracts.\n\nGo to \nhttps://crosby.ai/lex\n\nFin:\n AI agent for customer service.\n\nGo to \nhttps://fin.ai/lex\n\nLMNT:\n Zero-sugar electrolyte drink mix.\n\nGo to \nhttps://drinklmnt.com/lex\n\nWispr Flow:\n AI-powered voice dictation app.\n\nGo to \nhttps://wisprflow.ai/lex\n\nShop:\n Turns any AI agent into your personal shopper.\n\nGo to \nhttps://shop.md/lex\n\nPerplexity:\n AI-powered answer engine.\n\nGo to \nhttps://perplexity.ai/\n\nOUTLINE:\n\n(00:00) – Introduction\n\n(02:26) – Sponsors, Comments, and Reflections\n\n(10:35) – Details of AI swarm attack\n\n(39:21) – Nightmare scenario for future of AI\n\n(1:00:32) – Leaving OpenAI\n\n(1:15:57) – AI taking human jobs\n\n(1:31:00) – AI creating a permanent dictatorship\n\n(1:46:11) – US-China AI race\n\n(2:23:10) – Point of no return by 2028\n\n(2:36:14) – AI war games\n\n(2:48:19) – A crisis of meaning\n\n(3:14:53) – Consciousness\n\n(3:18:49) – Predicting the future of humanity\n\n(3:32:05) – The great filter and alien civilizations\n\n(3:41:41) – The nature of good and evil\n\nPODCAST LINKS:\n\n– Podcast Website: \nhttps://lexfridman.com/podcast\n\n– Apple Podcasts: \nhttps://apple.co/2lwqZIr\n\n– Spotify: \nhttps://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL\n\n– RSS: \nhttps://lexfridman.com/feed/podcast/\n\n– Podcast Playlist: \nhttps://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4\n\n– Clips Channel: \nhttps://www.youtube.com/lexclips",
+          "url": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo",
+          "published_at": "2026-12-01T22:43:29+00:00",
+          "hosts": [
+            "Lex Fridman"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo"
+      }
     }
   ],
   "editions": [
