@@ -89484,6 +89484,53 @@
       "links": {
         "newsletter": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation"
       }
+    },
+    {
+      "id": "86dd117d8126af533d09",
+      "first_seen_at": "2026-12-01T21:17:18+00:00",
+      "status": "skipped",
+      "title": "How Google DeepMind Post-Trains Gemini 4",
+      "source_title": "How Google DeepMind Post-Trains Gemini 4 — Melvin Johnson & Omar Sanseviero",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guests are Melvin Johnson and Omar Sanseviero of Google DeepMind, neither of whom is on the followed list. No followed person speaks or writes in this item, so it does not qualify.",
+      "published_at": "2026-12-01T20:18:12+00:00",
+      "appearances": [
+        {
+          "id": "948d8b86fca4ec6d5e01",
+          "kind": "newsletter",
+          "source": "Latent Space — Newsletter",
+          "family": "latent space",
+          "guid": "urn:latent-space:post:pod_ep_01a23329-d529-7187-b6a0-53461ed9b728",
+          "title": "How Google DeepMind Post-Trains Gemini 4 — Melvin Johnson & Omar Sanseviero",
+          "description": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work.\n\nIf you can watch, \nsee the annotated video on YouTube\n for the demos, slides, and benchmark charts we discuss.\n\nGemini 4 Neon launched after this conversation was recorded. The host intro includes a look at its Blender demo.\n\nCarbon, Hydrogen, and which model to use for which job\n\nWhy a correct patch can still fail the mergeability test\n\nWhat changes when agents take on multi-day engineering tasks\n\nHow 100,000+ internal Antigravity users shape post-training\n\nTPU co-design and Gemma 3n’s per-layer embeddings\n\nSponsored by \nJira by Atlassian\n.\n\nMelvin’s AI Engineer CODE talk\n\nChapters\n\n00:00 Cold open\n\n00:18 Host intro\n\n02:21 Jira by Atlassian\n\n02:40 Gemini’s launch week\n\n04:09 What post-training owns\n\n06:16 Capability, behavior, and usability\n\n09:38 Grading like an engineering reviewer\n\n13:09 Kaggle and benchmark design\n\n18:27 Antigravity and model training\n\n21:05 Internal testing at Google\n\n22:27 TPUs and Gemma\n\n25:22 FelonyBench and model behavior\n\n26:06 The Decisions API",
+          "url": "https://latent.space/p/how_google_deepmind_post-trains_gemini_4_melvin_johnson_omar_sanseviero/",
+          "published_at": "2026-12-01T20:18:12+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        },
+        {
+          "id": "b87480f14715bb1b34a9",
+          "kind": "podcast",
+          "source": "Latent Space",
+          "family": "latent space",
+          "guid": "01a23329-d529-7732-a524-03b750980c12",
+          "title": "How Google DeepMind Post-Trains Gemini 4 — Melvin Johnson & Omar Sanseviero",
+          "description": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
+          "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_google_deepmind_post-trains_gemini_4_melvin_johnson_omar_sanseviero",
+          "published_at": "2026-12-01T20:18:12+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_google_deepmind_post-trains_gemini_4_melvin_johnson_omar_sanseviero",
+        "newsletter": "https://latent.space/p/how_google_deepmind_post-trains_gemini_4_melvin_johnson_omar_sanseviero/"
+      }
     }
   ],
   "editions": [
