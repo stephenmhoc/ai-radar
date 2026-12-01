@@ -89426,6 +89426,34 @@
       "links": {
         "newsletter": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/"
       }
+    },
+    {
+      "id": "b53ddccdf414fc76fb41",
+      "first_seen_at": "2026-12-01T15:17:20+00:00",
+      "status": "skipped",
+      "title": "How three nonprofits use Stripe to accept donations",
+      "source_title": "How three nonprofits turn donations into action",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "Excluded: the publisher notes describe charity: water, Children International, and Friends of the High Line sharing how they use Stripe for donations. No followed person is named as a guest, speaker, or author, so the item does not qualify.",
+      "published_at": "2026-12-01T14:05:22+00:00",
+      "appearances": [
+        {
+          "id": "23f1d78ccf8feb02447f",
+          "kind": "youtube",
+          "source": "Stripe",
+          "family": "stripe",
+          "guid": "yt:video:J6zUio1oOrE",
+          "title": "How three nonprofits turn donations into action",
+          "description": "charity: water, Children International, and Friends of the High Line share how they use Stripe to accept donations in support of their missions. They bring clean water to communities, help young people build a path out of poverty, and care for New York City’s High Line.\n\nLearn more about Stripe for nonprofits: https://stripe.com/industries/nonprofits",
+          "url": "https://www.youtube.com/watch?v=J6zUio1oOrE",
+          "published_at": "2026-12-01T14:05:22+00:00",
+          "hosts": []
+        }
+      ],
+      "links": {
+        "youtube": "https://www.youtube.com/watch?v=J6zUio1oOrE"
+      }
     }
   ],
   "editions": [
