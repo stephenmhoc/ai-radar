@@ -89592,6 +89592,36 @@
       "links": {
         "newsletter": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
       }
+    },
+    {
+      "id": "70313551d7fb7ae4553f",
+      "first_seen_at": "2026-12-02T09:17:20+00:00",
+      "status": "skipped",
+      "title": "Noah Shinn on Building Instinct, an iMessage-Based Personal Assistant",
+      "source_title": "The $10B AI Assistant Challenging Meta, OpenAI, and xAI | Noah Shinn, Instinct",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The episode's guest is Noah Shinn, founder and CEO of Instinct, who is not on the followed list. The host David Senra is not a followed person either, and no followed person appears as a guest, interviewee, or author. Mentions of companies such as Meta, OpenAI, and xAI in the title do not qualify.",
+      "published_at": "2026-12-02T09:00:00+00:00",
+      "appearances": [
+        {
+          "id": "0ab2e04444d5cdd05e49",
+          "kind": "podcast",
+          "source": "David Senra",
+          "family": "david senra",
+          "guid": "bca9d09c-ee09-11f1-9b08-db00c02f68fa",
+          "title": "The $10B AI Assistant Challenging Meta, OpenAI, and xAI | Noah Shinn, Instinct",
+          "description": "Noah Shinn is the founder and CEO of Instinct. Instinct is a personal assistant that you reach by iMessage, WhatsApp and email, so there's no app to download. He started building it about a year ago, after working at Sierra. He explains why Instinct puts understandability and feel ahead of capability, and why it shapes each message around how people actually read a screen. He argues that a personal assistant can never run on ads, because one biased purchase destroys the user's trust. He thinks an assistant fully aligned with the user could become the biggest digital platform in the world. Instinct is still invite-only. Each user gets 10 lifetime invites, and more than 90% of users come in through one. He shares why the company started with five invites, how its cost to serve is falling 10x every three months, and why he's turning down acquisition interest to keep building.\n\nShow notes: https://www.davidsenra.com/episode/noah-shinn\n\nMade possible by\n\nRamp: https://router.com\n\nAppLovin: https://applovin.com/senra\n\nDeel: https://deel.com/senra\n\nWorkOS: https://workos.com\n\nChapters\n\n(00:00:00) Why the feel of a product matters more than what it can do\n\n(00:05:38) Why Instinct lives in iMessage instead of an app\n\n(00:13:03) The trust flywheel\n\n(00:17:40) Why ads can't work for a personal assistant\n\n(00:20:37) Handing over the purchase decision\n\n(00:35:53) A new internet without apps or websites\n\n(00:41:25) Why Instinct is invite-only\n\n(00:49:04) Cost to serve falling 10x every 3 months\n\n(00:51:16) The best product and brand win\n\n(00:54:55) Turning down acquisition offers\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+          "url": "https://www.davidsenra.com/episode/noah-shinn",
+          "published_at": "2026-12-02T09:00:00+00:00",
+          "hosts": [
+            "David Senra"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.davidsenra.com/episode/noah-shinn"
+      }
     }
   ],
   "editions": [
