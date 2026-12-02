@@ -89802,6 +89802,36 @@
       "links": {
         "newsletter": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model"
       }
+    },
+    {
+      "id": "0fa287a6343ebe921729",
+      "first_seen_at": "2026-12-02T21:17:21+00:00",
+      "status": "skipped",
+      "title": "Relentless: Building America's Largest Turbine Factory, with Cameron Schiller of Rangeview",
+      "source_title": "Building America's Largest Turbine Factory | Cameron Schiller, Rangeview",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The publisher notes name Cameron Schiller of Rangeview as the guest, and none of the followed people are identified as speakers or participants. The notes only describe the planned turbine factory, so no followed person has clear participation.",
+      "published_at": "2026-12-02T20:07:59+00:00",
+      "appearances": [
+        {
+          "id": "76300d8b7f15abcee612",
+          "kind": "podcast",
+          "source": "Relentless",
+          "family": "relentless",
+          "guid": "9d706b4d-1280-47cc-8ccb-e8cc4b5b8cd2",
+          "title": "Building America's Largest Turbine Factory | Cameron Schiller, Rangeview",
+          "description": "In a little over a year, Rangeview will break ground on one of the biggest turbine factories in the world.",
+          "url": "https://podcasters.spotify.com/pod/show/ti-morse/episodes/Building-Americas-Largest-Turbine-Factory--Cameron-Schiller--Rangeview-e3tebga",
+          "published_at": "2026-12-02T20:07:59+00:00",
+          "hosts": [
+            "Ti Morse"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://podcasters.spotify.com/pod/show/ti-morse/episodes/Building-Americas-Largest-Turbine-Factory--Cameron-Schiller--Rangeview-e3tebga"
+      }
     }
   ],
   "editions": [
