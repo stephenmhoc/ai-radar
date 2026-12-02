@@ -89622,6 +89622,36 @@
       "links": {
         "podcast": "https://www.davidsenra.com/episode/noah-shinn"
       }
+    },
+    {
+      "id": "9e66d80187ccc3a2766f",
+      "first_seen_at": "2026-12-02T11:17:17+00:00",
+      "status": "deferred",
+      "title": "AWS re:Invent, Structural Security, Containing Agents",
+      "source_title": "AWS re:Invent, Structural Security, Containing Agents",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "Publisher notes were too sparse to summarize reliably.",
+      "published_at": "2026-12-02T11:00:00+00:00",
+      "appearances": [
+        {
+          "id": "ae1232980b9479154f69",
+          "kind": "newsletter",
+          "source": "Stratechery",
+          "family": "stratechery",
+          "guid": "https://stratechery.com/?p=21489",
+          "title": "AWS re:Invent, Structural Security, Containing Agents",
+          "description": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
+          "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+          "published_at": "2026-12-02T11:00:00+00:00",
+          "hosts": [
+            "Ben Thompson"
+          ]
+        }
+      ],
+      "links": {
+        "newsletter": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/"
+      }
     }
   ],
   "editions": [
