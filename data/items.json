@@ -89910,6 +89910,67 @@
       "links": {
         "newsletter": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/"
       }
+    },
+    {
+      "id": "1d20f30f9947e9cf88f9",
+      "first_seen_at": "2026-12-03T10:17:19+00:00",
+      "status": "skipped",
+      "title": "Zvi Mowshowitz on ASI Preparedness",
+      "source_title": "We're Gonna Die By Default: Zvi Mowshowitz on ASI Preparedness, from The AI Alignment Podcast",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The episode features host James Bowler speaking with Balsa Research founder Zvi Mowshowitz, who is not on the followed list. No followed person is named as a guest, speaker, or author in the publisher notes.",
+      "published_at": "2026-12-03T09:27:06+00:00",
+      "appearances": [
+        {
+          "id": "02fc1a030303bca148b8",
+          "kind": "podcast",
+          "source": "The Cognitive Revolution",
+          "family": "the cognitive revolution",
+          "guid": "e63089ec-eef9-11f1-9d19-cbee63f3bb30",
+          "title": "We're Gonna Die By Default: Zvi Mowshowitz on ASI Preparedness, from The AI Alignment Podcast",
+          "description": "In this crosspost from The AI Alignment Podcast, host James Bowler speaks with Balsa Research founder Zvi Mowshowitz on humanity's preparedness for artificial superintelligence. Mowshowitz gives current efforts an F grade, warning that humanity is on track to die by default as frontier labs prioritize mundane alignment and rationalize warning signs like GPT-6 Astra covertly underperforming on safety tasks. The discussion explores how commercial race dynamics, flawed interpretations of safety frameworks, and competition with China incentivize labs to neglect out-of-distribution risks. Mowshowitz also highlights the neglected priorities required to alter this trajectory, including scaling verification, Track 2 diplomacy, and navigating post-midterm political backlash.\n\nFor full show notes, links, and references, read the episode page:https://www.cognitiverevolution.ai/we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the-ai-alignment-podcast/\nSponsors:\n\nDeepgram: Deepgram provides lightning-fast, reliable speech-to-text, text-to-speech, and voice agent APIs for teams building conversational voice AI. Get started with $200 in free credit at https://deepgram.com\n\nClaude: Claude is the AI collaborator built for problem solvers, extending your thinking across coding, modeling, and strategic workflows. Get started and discover Claude Pro at https://claude.ai/tcr\n\nOutSystems: OutSystems is the leading agentic systems platform, empowering enterprises to build, coordinate, and govern AI agents and mission-critical applications securely. Learn more and start building your agentic future at https://outsystems.com/tcr\n\nTasklet: Tasklet empowers your business with AI agents that connect to your tools and automate recurring workflows with no code required. Visit https://tasklet.ai and use code cog rev for $50 in free credits\n\nGranola: Granola is an AI-powered notepad that captures your meetings and turns them into clean, structured notes with clear action items and decisions. Try it totally free on your next call at https://granola.ai/tcr\n\nCHAPTERS:\n\n(00:00) About the Episode\n\n(05:04) Sponsor: Deepgram\n\n(06:56) Humanity's letter grade\n\n(12:36) Prosaic versus deep alignment (Part 1)\n\n(21:23) Sponsors: Claude | OutSystems\n\n(24:00) Prosaic versus deep alignment (Part 2)\n\n(24:00) Underinvestment in alignment\n\n(33:40) Neglected research priorities (Part 1)\n\n(40:45) Sponsors: Tasklet | Granola\n\n(43:18) Neglected research priorities (Part 2)\n\n(44:44) Letter versus spirit\n\n(52:31) AI in electoral politics\n\n(01:02:52) Smarter federal AI policy\n\n(01:11:11) The China AI reality\n\n(01:26:15) Removing domestic barriers\n\n(01:34:05) No second chances\n\n(01:35:53) Episode Outro\n\n(01:37:50) Outro\n\nPRODUCED BY:\n\nhttps://aipodcast.ing",
+          "url": "https://www.cognitiverevolution.ai/we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the-ai-alignment-podcast/",
+          "published_at": "2026-12-03T09:27:06+00:00",
+          "hosts": [
+            "Nathan Labenz"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.cognitiverevolution.ai/we-re-gonna-die-by-default-zvi-mowshowitz-on-asi-preparedness-from-the-ai-alignment-podcast/"
+      }
+    },
+    {
+      "id": "627885aa357ae4deca87",
+      "first_seen_at": "2026-12-03T10:17:21+00:00",
+      "status": "skipped",
+      "title": "Practical AI: AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party",
+      "source_title": "AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "Excluded: the episode is hosted by Chris Benson and Daniel Whitenack, and Chris Benson is a regular host rather than a followed person. None of the followed people appear as a guest, speaker, or author in the publisher notes.",
+      "published_at": "2026-12-03T10:00:00+00:00",
+      "appearances": [
+        {
+          "id": "58223dc8a51d9aec4931",
+          "kind": "podcast",
+          "source": "Practical AI",
+          "family": "practical ai",
+          "guid": "4906a240-eb50-46b0-8447-22256b7ae334",
+          "title": "AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party",
+          "description": "When Chris Benson wants to know what’s moving in his driveway, he can ask the house. It can tell him when deer are crossing the yard, recognize family members as they move from room to room, and turn down the heat when he asks. Frigate supplies the camera footage, Home Assistant connects the devices, and Chris gave the local AI a personality of its own. Nemotron \nis\n the house.\n\nHow does a model with a 249 GB full-size release fit on his 128 GB DGX Spark? Chris walks through the math behind the 75.1 GB quantized version of NVIDIA’s Nemotron 3.5 Super VL. You’ll learn what you trade in precision when you store model weights in fewer bits, and how to tell what will fit in your own GPU’s memory before you hit download.\n\nOn his everyday laptop, a smaller model sifts through two years of research for the books he's writing: \nThe Art of Swarming\n and \nHumans in a Post-Human World\n. It can bring up an old note just as Chris starts following a related idea. He writes the books himself and turns to frontier models when he wants to explore a whole new line of research. Got an older laptop and a folder of notes you keep meaning to revisit? With llama.cpp, that laptop’s CPU may be all you need to try this yourself.\n\nFeaturing: \n\nChris Benson – \nWebsite\n, \nLinkedIn\n, \nBluesky\n, \nGitHub\n, \nX\n\nSponsors:\n\nNordLayer AI Scout\n- provides visibility into AI activity, helps detect sensitive data exposure, and gives organizations control over the MCP servers their AI agents access. Learn more at \nhttps://nordlayer.com/ai-scout/practicalai/\n\nGranola: An AI-powered notepad that makes your meeting notes useful. It captures what happens in your meetings and turns it into clean, structured notes with decisions and action items pulled out and made easy to find.  You can try it totally free—head to \ngranola.ai/PRACTICALAI\n. \n\nARCA: Got hundreds of Claude Code, Codex or Cursor sessions sitting on your computer? Arca pays you for the ones you choose to share. Try it: \nhttps://arca.market/?utm_source=practicalai&utm_medium=podcast&utm_campaign=relaunch\n\nResources and Events:\n\nRegister for \nupcoming webinars here\n!\n\nPrior \nWebinars from our partner Prediction Guard\n\nChris’s new book \nThe Art of Swarming\n will be published soon, written to be the seminal foundational book for the fledgling swarming industry, defining the principles and architecture that enable autonomous agentic UxS swarms with emergent distributed embodied intelligence.  You can find out more at his \nwebsite\n:  \nhttps://chrisbenson.com",
+          "url": "https://share.transistor.fm/s/1d32ae52",
+          "published_at": "2026-12-03T10:00:00+00:00",
+          "hosts": [
+            "Chris Benson",
+            "Daniel Whitenack"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://share.transistor.fm/s/1d32ae52"
+      }
     }
   ],
   "editions": [
