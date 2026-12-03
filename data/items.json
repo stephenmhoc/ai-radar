@@ -90120,6 +90120,34 @@
       "links": {
         "newsletter": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150"
       }
+    },
+    {
+      "id": "4f8719825e546ddac895",
+      "first_seen_at": "2026-12-03T19:17:22+00:00",
+      "status": "skipped",
+      "title": "Reading between the data: AI & economic growth",
+      "source_title": "Reading between the data: AI & economic growth",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The publisher notes do not name the episode's guest or identify any followed person as a speaker. The only name given is 'Alex', referenced for essays from the DeepMind Institute, which cannot be matched to a followed person.",
+      "published_at": "2026-12-03T18:24:11+00:00",
+      "appearances": [
+        {
+          "id": "aeaeb92a96e17fd84d33",
+          "kind": "podcast",
+          "source": "Google DeepMind: The Podcast",
+          "family": "google deepmind: the podcast",
+          "guid": "795c8b41-e684-4243-8302-ead2c91d8041",
+          "title": "Reading between the data: AI & economic growth",
+          "description": "00:00 Intro\n\n00:35 The rise of agentic AI and economic diffusion\n\n04:04 Productivity, growth, and Solow's paradox\n\n05:52 Impact on entry-level jobs and labor markets\n\n11:03 Economic scenarios for AGI disruption\n\n18:42 Distribution, inequality, and policy\n\n38:52 Radical abundance, scarcity, and a new premium\n\nRead Alex's full essays from the DeepMind Institute: https://institute.deepmind.com/\n\nPlease leave us a review on Spotify or Apple Podcasts if you enjoyed this episode. We always want to hear from our audience whether that's in the form of feedback, new idea or a guest recommendation! \n\nHosted by Simplecast, an AdsWizz company. See \npcm.adswizz.com\n for information about our collection and use of personal data for advertising.",
+          "url": "https://deepmind.com/podcast",
+          "published_at": "2026-12-03T18:24:11+00:00",
+          "hosts": []
+        }
+      ],
+      "links": {
+        "podcast": "https://deepmind.com/podcast"
+      }
     }
   ],
   "editions": [
