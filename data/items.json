@@ -90032,6 +90032,36 @@
       "links": {
         "newsletter": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/"
       }
+    },
+    {
+      "id": "987ebe7a9de7be7549ec",
+      "first_seen_at": "2026-12-03T13:17:19+00:00",
+      "status": "skipped",
+      "title": "Invest Like the Best: Michael Dell on Reinventing Dell Through Every Tech Cycle",
+      "source_title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guest is Michael Dell, who is not on the AI Radar list. Followed people such as Elon Musk appear only in a timestamp mention and are not speakers or participants in this episode.",
+      "published_at": "2026-12-03T13:00:00+00:00",
+      "appearances": [
+        {
+          "id": "fc9de280e469ad5c6d92",
+          "kind": "podcast",
+          "source": "Invest Like the Best",
+          "family": "invest like the best",
+          "guid": "41d5cf3e-eed5-11f1-987a-0b9344915f4e",
+          "title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
+          "description": "My guest today is Michael Dell, the founder and CEO of Dell. Few people have successfully navigated as many technology cycles as Michael. His first product was an upgrade kit for IBM computers, which he built in his dorm room, and today Dell is a major force behind the AI buildout and a key partner to SpaceX.\n\nDell is also turning that technology on itself. Michael warned his team that a faster, cheaper competitor was coming, so they set out to become that company first. They're reimagining every process with AI, in what he calls a race with no finish line. Software projects that once took 100 people a year now take weeks and a few architects using coding agents. \n\nWe also walk through the financial puzzle of taking Dell private, a deal one major bank said would never happen, and go back to his teenage years, when he used marriage licenses to sell newspapers. Now he brings that same creativity to philanthropy, including the $6.25 billion he and his wife Susan gave to America's kids through Invest America. \n\nAfter 42 years in tech, Michael says that today is the most exciting time ever, until tomorrow. I hope you enjoy this great conversation with Michael Dell.\n\nFor the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠here⁠⁠⁠.\n\n-----\n\nBecome a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠⁠⁠⁠colossus.com/subscribe⁠⁠⁠⁠.\n\n-----\n\n⁠⁠⁠⁠Ramp’s⁠⁠⁠⁠ mission is to help companies manage their spend in a way that reduces expenses and frees up time for teams to work on more valuable projects. Go to ⁠⁠⁠⁠⁠ramp.com/invest⁠⁠⁠⁠⁠ to sign up for free and get a $250 welcome bonus.\n\n-----\n\nTrusted by thousands of businesses, ⁠⁠⁠⁠Vanta⁠⁠⁠⁠ continuously monitors your security posture and streamlines audits so you can win enterprise deals and build customer trust without the traditional overhead. Invest Like the Best listeners get a special offer of $1,000 off Vanta when you go to ⁠⁠⁠⁠vanta.com/invest⁠⁠⁠⁠.\n\n-----\n\n⁠⁠⁠WorkOS⁠⁠⁠⁠ is the infrastructure B2B and AI-native companies use to sell to enterprise. It covers everything enterprise security requires: SSO, SCIM, RBAC, Audit Logs, AI governance, and more. Trusted by 2,000+ fast-growing companies, including OpenAI, Anthropic, Cursor, and Vercel.\n\n-----\n\n⁠⁠⁠Rogo⁠⁠⁠ is the AI platform for finance. They're building agents for Wall Street that are trained to understand how bankers and investors actually do work: from diligence and modeling, to turning analysis into deliverables. To learn more, visit ⁠⁠⁠rogo.ai/invest⁠⁠⁠.\n\n-----\n\n⁠⁠⁠⁠Ridgeline⁠⁠⁠⁠ has built a complete, real-time, modern operating system for investment managers. It handles trading, portfolio management, compliance, customer reporting, and much more through an all-in-one real-time cloud platform. Visit ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ridgeline.ai⁠⁠⁠⁠.\n\n-----\n\nEditing and post-production work for this episode was provided by ⁠⁠⁠The Podcast Consultant⁠⁠⁠.\n\nTimestamps:\n\n(00:02:09) Bigger Than the Internet\n\n(00:07:32) The Rise of Neoclouds\n\n(00:11:15) Rebuilding the Company for AI\n\n(00:18:57) Transformation Starts at the Top\n\n(00:22:15) Michael's Teenage Hustles\n\n(00:29:02) From Pre-Med to PC Upgrades\n\n(00:37:06) The Leap Into R&D\n\n(00:43:47) Finding and Creating Tailwinds\n\n(00:48:09) Why Scale Matters More Than Ever\n\n(00:52:24) Taking Dell Private\n\n(00:58:49) Betting Big on EMC\n\n(01:02:30) Building Colossus at Elon Speed\n\n(01:07:18) Modular Data Centers\n\n(01:12:39) Where Dell Has an Edge\n\n(01:16:15) Supply Chain and Working Capital\n\n(01:20:03) What Could Slow the Buildout?\n\n(01:22:32) When Pushing Harder Won't Work\n\n(01:27:24) Change or Die\n\n(01:31:10) Taming the Mad Dog\n\n(01:33:25) Giving Every Child a Stake\n\n(01:43:01) Raising Curious Builders",
+          "url": "https://colossus.com/episode/built-to-keep-changing/",
+          "published_at": "2026-12-03T13:00:00+00:00",
+          "hosts": [
+            "Patrick O'Shaughnessy"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://colossus.com/episode/built-to-keep-changing/"
+      }
     }
   ],
   "editions": [
