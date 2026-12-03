@@ -89832,6 +89832,53 @@
       "links": {
         "podcast": "https://podcasters.spotify.com/pod/show/ti-morse/episodes/Building-Americas-Largest-Turbine-Factory--Cameron-Schiller--Rangeview-e3tebga"
       }
+    },
+    {
+      "id": "b4d6bc6c62fad562697a",
+      "first_seen_at": "2026-12-03T03:17:21+00:00",
+      "status": "skipped",
+      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "source_title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The notes feature Octant CEO Sri Kosuri as the guest, along with Brandon Anderson and RJ Honicky. None of them appear on the AI Radar follow list, so the item does not qualify.",
+      "published_at": "2026-12-03T02:15:24+00:00",
+      "appearances": [
+        {
+          "id": "4a22ca9d8b5371a2dd6d",
+          "kind": "newsletter",
+          "source": "Latent Space — Newsletter",
+          "family": "latent space",
+          "guid": "urn:latent-space:post:pod_ep_01a239ac-d265-7dba-9dc4-f3661d10ee19",
+          "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+          "description": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the people building software for drug discovery.\n\nIf you can watch, see the episode on YouTube: \nhttps://youtu.be/lOqm7UGEbwo\n\n• The oracle test for a virtual cell: what would a perfect prediction let you do?\n\n• Why the scientific method might be easier for LLMs to learn than biology\n\n• SwabSeq: how Octant and UCLA turned sequencing into a COVID testing platform\n\n• Octant’s internal app store for lab instruments\n\n• What Sri means by 500 design cycles, and why choosing what to measure next is still hard\n\n• How OpenADMET uses blinded data to evaluate drug discovery models\n\nOctant: \nhttps://www.octant.bio/\n\nOpenADMET: \nhttps://www.openadmet.org/blindchallenges/",
+          "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+          "published_at": "2026-12-03T02:15:24+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        },
+        {
+          "id": "124f0f367595f68156ab",
+          "kind": "podcast",
+          "source": "Latent Space",
+          "family": "latent space",
+          "guid": "01a239ac-d265-7df0-b662-80ddbf84da4e",
+          "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+          "description": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
+          "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant",
+          "published_at": "2026-12-03T02:15:24+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant",
+        "newsletter": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/"
+      }
     }
   ],
   "editions": [
