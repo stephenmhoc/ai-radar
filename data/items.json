@@ -90390,6 +90390,83 @@
       "links": {
         "newsletter": "https://stratechery.com/2026/agent-questions/"
       }
+    },
+    {
+      "id": "75d8a765767018e6c847",
+      "first_seen_at": "2026-12-04T19:17:19+00:00",
+      "status": "skipped",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "source_title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The notes name Artificial Analysis cofounders Micah Hill-Smith and George Cameron as the guests, and the hosts are Alessio Fanelli and Swyx. None of them is on the followed list, so no followed person is a guest, speaker, or author.",
+      "published_at": "2026-12-04T18:24:42+00:00",
+      "appearances": [
+        {
+          "id": "12af2122dacdef9ab21d",
+          "kind": "newsletter",
+          "source": "Latent Space — Newsletter",
+          "family": "latent space",
+          "guid": "urn:latent-space:post:pod_ep_01a2423f-00a7-7042-b956-6713ad184f55",
+          "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+          "description": "When we \nfirst had Artificial Analysis on\n, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders \nMicah Hill-Smith (@micahhsmith)\n and \nGeorge Cameron (@georgecameron)\n what happens once the labs are training against the same public tests everyone uses to judge progress.\n\nIn \nIntelligence Index v5\n, 60% of the weight comes from evaluations with private test sets or held-out answers. Coding, science, knowledge work, and general capability each get an equal share. We walk through the redesign, including what the team can show publicly while keeping the actual scoring tasks private.\n\nThe best way to see how much the test matters is to watch an agent build an investment-committee deck. In one AA-Briefcase run, the agent spent roughly two hours and took hundreds of steps through a data room before there was a deck to grade. You can price the tokens up front. The number of turns, how much context gets reused, and whether the resulting deck is any good are what make it a useful comparison.\n\nNew since recording.\n Artificial Analysis launched \nTokedex\n, an open-source token router and gateway. You can set a quality floor using their benchmark scores and route to the lowest-cost eligible model. It’s a concrete way to use the tradeoffs we discuss in the episode.\n\nIf you can watch, \nsee the annotated episode on YouTube\n for the cost breakdown, the investment deck and the robot-arm demo.\n\nIn the episode\n\nWhy cheaper tokens can make for a more expensive agent run\n\nWhat a single Intelligence Index score hides\n\nHow to publish examples while keeping scoring tasks private\n\nWhen more reasoning buys a better answer\n\nWhy the harness matters when comparing two models\n\nHow AA-Briefcase grades an investment-committee deck\n\nWhy Artificial Analysis keeps training data sales out of its benchmarking business\n\nWhat changes when a physics benchmark lets models run code\n\nWhen you want 20, 200 or 2,000 tokens per second\n\nHow to benchmark models on your own workload\n\nWhat it takes for a model to write “Hello World” with a real robot arm\n\nSponsored by Deepgram\n\nDeepgram. Context is everything.\n\nChapters\n\n0:00 Introduction\n\n1:48 Deepgram\n\n3:33 Cold open\n\n4:25 The cost of a task\n\n11:14 Inside the index\n\n15:22 Model personality\n\n25:01 Private test sets\n\n30:03 Training to the test\n\n38:33 Reasoning effort\n\n44:11 Reference harnesses\n\n50:02 Gateways & budgets\n\n58:33 Briefcase\n\n1:05:10 Evaluator independence\n\n1:08:13 Building index v5\n\n1:23:33 Progress over time\n\n1:30:59 The cost frontier\n\n1:37:43 Decision models\n\n1:46:03 Custom evals\n\n1:54:13 Robotics\n\n2:01:18 What to measure next",
+          "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+          "published_at": "2026-12-04T18:24:42+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        },
+        {
+          "id": "2f6198c7612020d020a8",
+          "kind": "podcast",
+          "source": "Latent Space",
+          "family": "latent space",
+          "guid": "01a2423f-00a7-79b0-bbe7-94b86bb3c8ae",
+          "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+          "description": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+          "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+          "published_at": "2026-12-04T18:24:42+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+        "newsletter": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/"
+      }
+    },
+    {
+      "id": "08224f7af83f920d9b0a",
+      "first_seen_at": "2026-12-04T19:17:21+00:00",
+      "status": "skipped",
+      "title": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+      "source_title": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The episode's guest is Jason Fried (37signals/Basecamp CEO) and the host is Dan Shipper, neither of whom is on the followed list. The Google Gemini sponsorship mention does not make a followed person a speaker.",
+      "published_at": "2026-12-04T18:53:36+00:00",
+      "appearances": [
+        {
+          "id": "ab5d4ecd8859f9810421",
+          "kind": "podcast",
+          "source": "AI & I",
+          "family": "ai & i",
+          "guid": "flightcast:01M8YG05PW7WNP53KK12D62GD3",
+          "title": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+          "description": "Subscribe to Every (free for 14 days): https://every.to/youtube-every-offer?utm_source=youtube&utm_campaign=bau&utm_content=every-261204-video\nWhat does the future hold for established SaaS when anyone can vibe code their own tailor-made version?\nOn this week's episode of The Every Podcast, 37signals cofounder and Basecamp CEO Jason Fried joins Every's Dan Shipper to discuss how his company's building principles are changing, how to maintain a cohesive product when the cost of exploration is low, and why getting users to pay for new software is harder than ever. \nThis episode is sponsored by Google Gemini.\nGemini 4 Neon is frontier-level intelligence built for daily production work, from multi-file code changes to finished deliverables. Try it in Google Antigravity, the Gemini API, and the Gemini app.\nGoogle Antigravity: https://antigravity.google?utm_source=youtube&utm_medium=paid-partner&utm_campaign=aitl&utm_content=every\nGemini API: https://aistudio.google.com/prompts/new_chat?model=gemini-4-neon\nGemini app: https://gemini.google.com\nResources mentioned:\nBasecamp: https://basecamp.com\nHey: https://hey.com\nShape Up: https://basecamp.com/shapeup\nGetting Real: https://basecamp.com/gettingreal\nOmarchy: https://omarchy.org\n\"The Obvious, the Easy, and the Possible\" by Jason Fried: https://signalvnoise.com/posts/3047-the-obvious-the-easy-and-the-possible\n\"A bespoke software revolution? I don't buy it\" by Jason Fried: https://world.hey.com/jason/the-bespoke-software-revolution-i-m-not-buying-it-4bfad9ec\nDan's first interview with Jason on Every: https://every.to/podcast/what-jason-fried-learned-from-26-years-of-building-great-products\nChapters\n00:00 Intro: Basecamp in the AI era\n05:05 Why Jason Fried changed his mind about AI\n08:29 Google Gemini sponsorship\n10:13 Rebuilding Hey as six native apps\n13:22 Rethinking Shape Up for AI\n16:24 From written pitches to working prototypes\n19:04 Designing products for humans and agents\n28:12 Product taste and rapid iteration\n33:39 Why AI still needs human judgment\n42:02 Is the SaaSpocalypse real?\n46:11 Turning customer service into customer delight\n50:10 Why group software is harder to replace\n56:37 Keeping work enjoyable as AI accelerates\n59:14 Dan’s predictions for the next year\n1:04:04 Exploring AI beyond language models",
+          "url": "https://feeds.transistor.fm/how-do-you-use-chatgpt",
+          "published_at": "2026-12-04T18:53:36+00:00",
+          "hosts": [
+            "Dan Shipper"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://feeds.transistor.fm/how-do-you-use-chatgpt"
+      }
     }
   ],
   "editions": [
