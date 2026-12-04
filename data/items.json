@@ -90360,6 +90360,36 @@
       "links": {
         "podcast": "https://a16z.simplecast.com/episodes/the-missile-gap-building-the-arsenal-for-modern-warfare-xH8tWF_c"
       }
+    },
+    {
+      "id": "7e322bbbc7663903492e",
+      "first_seen_at": "2026-12-04T18:17:18+00:00",
+      "status": "skipped",
+      "title": "Stratechery 2026.49: Agent Questions weekly roundup",
+      "source_title": "2026.49: Agent Questions",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "This is a weekly digest of Stratechery content. The only followed person mentioned is Jensen Huang, who appears in a summary of a Sharp China episode discussing his recollection, not as a guest or author of this newsletter. Other items are authored by Ben Thompson, Andrew Sharp, or are interviews with AWS CEO Matt Garman, who is not on the list. No followed person is an author or interviewee of this item.",
+      "published_at": "2026-12-04T18:00:00+00:00",
+      "appearances": [
+        {
+          "id": "58c547630fbc1900b8bb",
+          "kind": "newsletter",
+          "source": "Stratechery",
+          "family": "stratechery",
+          "guid": "https://stratechery.com/?p=21527",
+          "title": "2026.49: Agent Questions",
+          "description": "(Photo by Noah Berger/Getty Images for Amazon Web Services)\n\nWelcome back to This Week in Stratechery!\n\nAs a reminder, each week, every Friday, we’re sending out this overview of content in the Stratechery bundle; \nhighlighted links are free for everyone\n. Additionally, you have complete control over what we send to you. If you don’t want to receive This Week in Stratechery emails (there is no podcast), please uncheck the box in \nyour delivery settings\n.\n\nOn that note, here were a few of our favorites this week.\n\nCommerce and Definitions.\n One of my favorite Stratechery posts ever was 2022’s \nData and Definitions\n, where Ben explored the broad implications of Apple’s ATT changes by parsing the precise language in the company’s advertising policy. In contrast to that exercise in 2022, \nthis week’s Stratechery Article\n embraces a different challenge: how should we understand consumer behavior in an “agentic commerce” category where all the language is imperfect? Ben’s argues that current definitions are too narrow, and reliance on contemporary metrics is myopic. We discussed all of it for \nthe first hour of this week’s Sharp Tech\n—including a variety of institutions, analysts, and listeners who are skeptical that “agentic commerce” is, or will be, a big deal. \n—\nAndrew Sharp\n\nAmazon’s Full Stack Approach\n. This week’s \nStratechery Interview with AWS CEO Matt Garman\n was recorded one week early, which meant it hit on every component of Amazon’s approach to agentic infrastructure except one: this week’s surprise release of Ergo, a new open weights model that appears to be very capable. \nWednesday’s Update closed that loop\n with coverage of not only Ergo’s arrival, but also the coherence of the AWS strategic logic generally. If serving compute ultimately becomes a commodity business, that’s not altogether different from the business that AWS has dominated for the past 20 years, and the company is already working to deploy a similar playbook for the decades to come. \n—\nAS\n\nPurges and Politics.\n We were outside the paywall for \na busy episode of Sharp China this week\n, where Bill and I began with a window into the continued purges throughout all levels of the CCP. In parallel to stories of prolonged economic malaise, the Chinese bureaucracy may be paralyzed, feedback loops may be broken, and cadre corruption crackdowns definitely call back to Mao’s reign 50 years ago. Then: upheaval in the United States, where Jensen Huang’s recollection (or lack thereof) was the star of the show this week, and bipartisan chip furor may spur geopolitical instability as loopholes are abruptly closed, Chinese AI progress is kneecapped, and the PRC may be left with no choice but to deploy policy escalations of its own. \n—\nAS\n\nPresented by\n\nTechnology has a habit of commoditizing incumbents’ advantages.\n\nThe Internet made access to consumers nearly free, shifting power away from publishers and retailers  toward platforms like Google and Amazon. Cloud computing made massive computing infrastructure available to startups with a credit card. AI is making specialist capabilities available to almost anyone.\n\nIt turns out this pattern is thousands of years old.\n\nStripe’s Works in Progress, a publication about discoveries that drive human progress,  followed it back to \nthe Bronze Age\n. Bronze weapons required scarce tin and sprawling trade networks, giving empires a competitive advantage. That is, until communities realized iron, while not materially better, was abundant enough to arm themselves without needing access to imperial supply chains.\n\nWorks in Progress argues that this helped shift the balance of power and made large empires harder to sustain.  AI is making yet another scarce capability abundant. History suggests the balance of power will shift; the question is where it shifts to.\n\nExplore more ideas about progress and technology at \nworksinprogress.co\n. \n\nStratechery Articles and Updates\n\nAgentic Commerce and Cart Construction\n— Agentic commerce is misunderstood: the purchase isn’t the point; having a partner who solves problems — and constructs carts — is the future, and Meta’s big opportunity.\n\nEero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption\n— AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it.\n\nAWS re:Invent, Structural Security, Ergo\n— AWS’ big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.\n\nAn Interview With AWS CEO Matt Garman About AWS’s Past and Future\n— An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.\n\nDithering with Ben Thompson and Daring Fireball’s John Gruber\n\nAgent Shopping\n\nEncryption at Risk\n\nAsianometry with Jon Yu\n\nHollow Core: Breakthrough Optical Fiber\n\nAustria Revolutionized Steelmaking with Pure Oxygen\n\nSharp China with Andrew Sharp and Sinocism’s Bill Bishop\n\nPurges Unseen in a Half-Century; Stock Market Rescue; Jensen Goes to Washington; US Warns Companies Doing Business in China\n\nGreatest of All Talk\n\nOKC, Luka, and POINT NURK, The Cup Knockout Round Is Set, Entering the Darkness in D.C.\n\nSharp Tech with Andrew Sharp and Ben Thompson\n\nJensen’s Resurrection and Thanksgiving Mail on Android, Music, Muse, Parenting, and More\n\nThe Future of Shopping, The Folly of Imitating Amazon, Q&A on Cryptography Concerns, Anthropic, Advertising\n\nThis week’s Stratechery video is on \nThe Individual Exception\n.",
+          "url": "https://stratechery.com/2026/agent-questions/",
+          "published_at": "2026-12-04T18:00:00+00:00",
+          "hosts": [
+            "Ben Thompson"
+          ]
+        }
+      ],
+      "links": {
+        "newsletter": "https://stratechery.com/2026/agent-questions/"
+      }
     }
   ],
   "editions": [
