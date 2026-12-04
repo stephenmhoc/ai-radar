@@ -90271,6 +90271,37 @@
       "links": {
         "newsletter": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
       }
+    },
+    {
+      "id": "72f16ed197385b5b33ed",
+      "first_seen_at": "2026-12-04T11:17:20+00:00",
+      "status": "skipped",
+      "title": "Hard Fork: Can A.I. Help You Get a Second Date?",
+      "source_title": "Can A.I. Help You Get a Second Date?",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The publisher notes contain only a single quoted line about Claude's advice and name no guest. The hosts are Kevin Roose and Casey Newton, who are not on the followed list, and no followed person is shown as a guest, interviewee, or speaker.",
+      "published_at": "2026-12-04T11:08:37+00:00",
+      "appearances": [
+        {
+          "id": "047e59926bb5caf07310",
+          "kind": "podcast",
+          "source": "Hard Fork",
+          "family": "hard fork",
+          "guid": "https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html",
+          "title": "Can A.I. Help You Get a Second Date?",
+          "description": "“Perhaps Claude’s first advice should have been, ‘Don’t record these women without telling them that you’re recording them.’”",
+          "url": "https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html",
+          "published_at": "2026-12-04T11:08:37+00:00",
+          "hosts": [
+            "Kevin Roose",
+            "Casey Newton"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html"
+      }
     }
   ],
   "editions": [
