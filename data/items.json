@@ -90294,13 +90294,43 @@
           "url": "https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html",
           "published_at": "2026-12-04T11:08:37+00:00",
           "hosts": [
-            "Kevin Roose",
-            "Casey Newton"
+            "Casey Newton",
+            "Kevin Roose"
           ]
         }
       ],
       "links": {
         "podcast": "https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html"
+      }
+    },
+    {
+      "id": "62786879af47d1ab3210",
+      "first_seen_at": "2026-12-04T12:17:18+00:00",
+      "status": "deferred",
+      "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
+      "source_title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "Publisher notes were too sparse to summarize reliably.",
+      "published_at": "2026-12-04T11:34:51+00:00",
+      "appearances": [
+        {
+          "id": "c325731c5ac7f2b98045",
+          "kind": "newsletter",
+          "source": "Stratechery",
+          "family": "stratechery",
+          "guid": "https://stratechery.com/?p=21537",
+          "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
+          "description": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
+          "url": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
+          "published_at": "2026-12-04T11:34:51+00:00",
+          "hosts": [
+            "Ben Thompson"
+          ]
+        }
+      ],
+      "links": {
+        "newsletter": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/"
       }
     }
   ],
