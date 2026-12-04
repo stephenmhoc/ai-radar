@@ -90332,6 +90332,34 @@
       "links": {
         "newsletter": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/"
       }
+    },
+    {
+      "id": "ddd5044d80b546dd3aea",
+      "first_seen_at": "2026-12-04T16:17:20+00:00",
+      "status": "skipped",
+      "title": "The Missile Gap: Building the Arsenal for Modern Warfare",
+      "source_title": "The Missile Gap: Building the Arsenal for Modern Warfare",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "Speakers are Abby Denburg (Covenant) with hosts Elena Burger and Will Bitsky; none are on the followed list.",
+      "published_at": "2026-12-04T15:30:00+00:00",
+      "appearances": [
+        {
+          "id": "0fc5d09fe967421cd878",
+          "kind": "podcast",
+          "source": "The a16z Show",
+          "family": "the a16z show",
+          "guid": "2d056655-86f3-47c8-8ec1-05032fda128f",
+          "title": "The Missile Gap: Building the Arsenal for Modern Warfare",
+          "description": "Modern warfare requires missiles by the thousands, but many of today’s most capable systems were designed to be produced by the dozens. Covenant’s answer is Anthem: a long-range precision strike system designed from day one for mass production.\n\nCovenant President and Chief Growth Officer Abby Denburg joins a16z’s Elena Burger and Will Bitsky to explain why affordable, long-range weapons have become a critical gap in allied arsenals, and why credible deterrence depends on having systems deployed, not simply ordered.\n\nThey discuss designing for tens of thousands of units a year, building resilient supply chains and factories across the U.S. and Europe, and why Covenant believes production itself has become a strategic capability. Plus, a16z American Dynamism announces its investment in Covenant’s Series C.\n\nResources:\n\nFollow Abby Denburg on LinkedIn:\nhttps://linkedin.com/in/abby-denburg-b1548144\n\nFollow Will Bitsky on X:\nhttps://x.com/bitsky\n\nFollow Elena Burger on X:\nhttps://x.com/VirtualElena\n\nLearn more about a16z American Dynamism:\nhttps://a16z.com/american-dynamism/\n\nStay Updated:\n\nFind a16z on YouTube: \nYouTube\n\nFind a16z on \nX\n\nFind a16z on\n LinkedIn\n\nListen to the a16z Show on \nSpotify\n\nListen to the a16z Show on \nApple Podcasts\n\nFollow our host: \nhttps://twitter.com/eriktorenberg\n\nPlease note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures.\n\nHosted by Simplecast, an AdsWizz company. See \npcm.adswizz.com\n for information about our collection and use of personal data for advertising.",
+          "url": "https://a16z.simplecast.com/episodes/the-missile-gap-building-the-arsenal-for-modern-warfare-xH8tWF_c",
+          "published_at": "2026-12-04T15:30:00+00:00",
+          "hosts": []
+        }
+      ],
+      "links": {
+        "podcast": "https://a16z.simplecast.com/episodes/the-missile-gap-building-the-arsenal-for-modern-warfare-xH8tWF_c"
+      }
     }
   ],
   "editions": [
