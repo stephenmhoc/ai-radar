@@ -90650,6 +90650,36 @@
         "podcast": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv",
         "newsletter": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/"
       }
+    },
+    {
+      "id": "c723025e814ceb0a295d",
+      "first_seen_at": "2026-12-06T09:17:19+00:00",
+      "status": "skipped",
+      "title": "Scott Wu on Capital, Hiring, and Building Cognition",
+      "source_title": "Why Capital is Critical in the Age of AI | Scott Wu, Cognition",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guest is Scott Wu, Cognition's co-founder and CEO, who is not on the followed list. Alexandr Wang is mentioned only in an anecdote about meeting Scott Wu at a math competition, so he is not a guest or speaker. The host, David Senra, is not on the list either.",
+      "published_at": "2026-12-06T09:00:00+00:00",
+      "appearances": [
+        {
+          "id": "67446133dba5c381f066",
+          "kind": "podcast",
+          "source": "David Senra",
+          "family": "david senra",
+          "guid": "c234f946-f125-11f1-8a70-03207dfa4f8b",
+          "title": "Why Capital is Critical in the Age of AI | Scott Wu, Cognition",
+          "description": "Scott Wu is the co-founder and CEO of Cognition, the company behind Devin, the AI software engineer. We recorded on the day Cognition announced it had raised about $3 billion at a $78 billion post-money valuation. Cognition made its first dollar of revenue in September 2024, crossed a $1 billion run rate in September 2026, and is now past $1.4 billion. Scott explains why Devin took off once customers started treating it as a teammate rather than a tool, and why most of the world's software is built inside the Fortune 500 rather than in Silicon Valley. He argues that capital becomes the most important resource in a world after AGI, and that every AI company will either die, sell, or reach hyperscale. More than 140 of Cognition's employees founded a company before joining. He shares why recruiting is the thing he spends the most time on, why the company keeps a list of every candidate who has said no with the goal of getting it to zero, and how he got Chris Degnan off the golf course to run sales. He also talks about anti-selling to the world's largest companies, the CEOs he calls for advice, and meeting Alexandr Wang at a national math competition in sixth grade.\n\nShow notes: https://www.davidsenra.com/episode/scott-wu-2\n\nMade possible by\n\nRamp: https://router.com\n\nAppLovin: https://applovin.com/senra\n\nDeel: https://deel.com/senra\n\nChatGPT Dots: https://chatgpt.com/get-dots\n\nChapters\n\n(00:00:00) Raising $3B at a $78B valuation\n\n(00:00:56) Why Devin works as a teammate, not a tool\n\n(00:05:21) How Citi expects to save $1.5B with Devin\n\n(00:07:03) Why most software is built at big companies\n\n(00:13:27) Why capital matters most after AGI\n\n(00:16:09) Die, sell, or reach hyperscale\n\n(00:18:34) Hiring 140 founders and the GM model\n\n(00:32:34) How Cognition recruits\n\n(00:36:11) Zeroing the list of every candidate who said no\n\n(00:44:02) Anti-selling to the world's biggest companies\n\n(00:55:27) From MathCounts to a company bigger than Google\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+          "url": "https://www.davidsenra.com/episode/scott-wu-2",
+          "published_at": "2026-12-06T09:00:00+00:00",
+          "hosts": [
+            "David Senra"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.davidsenra.com/episode/scott-wu-2"
+      }
     }
   ],
   "editions": [
