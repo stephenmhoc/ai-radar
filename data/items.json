@@ -90738,6 +90738,36 @@
       "links": {
         "podcast": "https://www.cognitiverevolution.ai/jev-the-system-1-model-typesafe-ai-s-diogo-almeida-on-maximizing-intelligence-from-latent-space/"
       }
+    },
+    {
+      "id": "22a2b2bb9a39a11f952d",
+      "first_seen_at": "2026-12-06T14:17:18+00:00",
+      "status": "skipped",
+      "title": "Lenny's Podcast: Jack Gaul on forward deployed engineering",
+      "source_title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The episode guest is Jack Gaul of Serval, who is not on the AI Radar followed list. No followed person is named as a guest, speaker, or author, so the item does not qualify.",
+      "published_at": "2026-12-06T13:31:28+00:00",
+      "appearances": [
+        {
+          "id": "b9bdad3fb55e76d87f9a",
+          "kind": "podcast",
+          "source": "Lenny's Podcast",
+          "family": "lenny's podcast",
+          "guid": "substack:post:225823589",
+          "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+          "description": "Forward deployed engineering is the fastest-growing role in tech, with job postings up 400% in the past year, yet few people understand what an FDE actually does. \nJack Gaul\n is the Lead Deployed Software Engineer at Serval, the AI-native ServiceNow challenger now valued at over $3 billion. He joined as employee number eight and helped build the FDE org. Interestingly, Serval has never hired a product manager.\n\nWe discuss:\n\n1. What a forward deployed engineer actually does\n\n2. Why FDE is the fastest-growing role in tech right now\n\n3. The three core skills every great FDE needs\n\n4. How to say no\n\n5. Why moving into deployment may be the best career move for PMs right now\n\n—\n\nBrought to you by:\n\nWorkOS\n—Make your app enterprise-ready, with SSO, SCIM, RBAC, and more\n\nDX\n—Engineering intelligence for the AI era\n\n—\n\nEpisode recorded on November 19th, 2026\n\n—\n\nEpisode transcript:\nhttps://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role\n\nMCP of all Lenny’s Podcast transcripts: \nhttps://lennysdata.com/\n\nHighlights: \nhttps://lennyspodcast.com/mostreplayedmoments\n\n—\n\nWhere to find Jack Gaul:\n\n• LinkedIn: \nhttps://www.linkedin.com/in/jack-tone-gaul\n\n• X: \nhttps://x.com/tone_it_downn\n\n—\n\nWhere to find Lenny:\n\n• Newsletter: \nhttps://www.lennysnewsletter.com\n\n• X: \nhttps://twitter.com/lennysan\n\n• LinkedIn: \nhttps://www.linkedin.com/in/lennyrachitsky/\n\n—\n\nIn this episode, we cover:\n\n(00:00) Teaser\n\n(01:17) The fastest-growing role in tech\n\n(03:53) What a forward deployed engineer is\n\n(07:41) Why demand for FDEs is exploding\n\n(14:02) Easy to build, hard to build the right thing\n\n(17:01) What it takes to be a great FDE\n\n(20:14) Inside Serval’s deployment org\n\n(22:32) Deployment strategists vs. PMs\n\n(27:09) Engineering through the AI shift\n\n(30:13) Which companies this model fits\n\n(31:58) Are PMs cooked?\n\n(37:29) How to break into the role\n\n(40:45) A day in the life\n\n(44:02) Building with no central PM\n\n(53:33) Who this model is right for\n\n(56:47) Jake Stauch’s question: build or push back?\n\n(01:04:49) The hardest part to hire for\n\n(01:10:06) Counter-excavation\n\n(01:13:31) Pilots as proof\n\n(01:16:36) Match the rigor to the work\n\n(01:23:35) The future of jobs\n\n(01:25:16) Lightning round and final thoughts\n\n—\n\nReferences: \nhttps://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role\n\n—\n\nRecommended books:\n\n• \nThe Mythical Man-Month\n: \nEssays on Software Engineering\n: \nhttps://www.amazon.com/Mythical-Man-Month-Software-Engineering-Anniversary/dp/0201835959\n\n• \nSapiens: A Brief History of Humankind\n: \nhttps://www.amazon.com/dp/B0741F3M7C\n\n• \nThe Mathematical Theory of Communication\n: \nhttps://www.amazon.com/dp/0252725484\n\n—\n\nProduction and marketing by \nhttps://penname.co/\n. For inquiries about sponsoring the podcast, email \npodcast@lennyrachitsky.com\n.\n\n—\n\nLenny may be an investor in the companies discussed.\n\nTo hear more, visit \nwww.lennysnewsletter.com",
+          "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+          "published_at": "2026-12-06T13:31:28+00:00",
+          "hosts": [
+            "Lenny Rachitsky"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role"
+      }
     }
   ],
   "editions": [
