@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ai-radar.merimerimeri.com/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://ai-radar.merimerimeri.com/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://ai-radar.merimerimeri.com/archive</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://ai-radar.merimerimeri.com/people</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://ai-radar.merimerimeri.com/people</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://ai-radar.merimerimeri.com/feeds</loc></url>
   <url><loc>https://ai-radar.merimerimeri.com/about</loc></url>
-  <url><loc>https://ai-radar.merimerimeri.com/people/sam-altman</loc><lastmod>2026-10-29</lastmod></url>
+  <url><loc>https://ai-radar.merimerimeri.com/people/sam-altman</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://ai-radar.merimerimeri.com/people/mark-zuckerberg</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://ai-radar.merimerimeri.com/people/boris-cherny</loc><lastmod>2026-08-03</lastmod></url>
   <url><loc>https://ai-radar.merimerimeri.com/people/andrej-karpathy</loc><lastmod>2026-06-26</lastmod></url>
@@ -81,6 +81,7 @@
   <url><loc>https://ai-radar.merimerimeri.com/days/2026-06-26</loc><lastmod>2026-06-27</lastmod></url>
   <url><loc>https://ai-radar.merimerimeri.com/days/2026-06-25</loc><lastmod>2026-06-26</lastmod></url>
   <url><loc>https://ai-radar.merimerimeri.com/days/2026-06-24</loc><lastmod>2026-06-25</lastmod></url>
+  <url><loc>https://ai-radar.merimerimeri.com/items/sam-altman-on-the-eve-of-the-singularity-a16z-show-82224f6e</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://ai-radar.merimerimeri.com/items/software-engineering-after-code-becomes-cheap-with-satya-nadella-bceeff9f</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://ai-radar.merimerimeri.com/items/cheeky-pint-sam-altman-on-model-vulnerabilities-agent-swarms-and-b49943a9</loc><lastmod>2026-10-29</lastmod></url>
   <url><loc>https://ai-radar.merimerimeri.com/items/greg-brockman-on-ai-driven-science-cybersecurity-and-proactive-agents-9484f8ec</loc><lastmod>2026-10-15</lastmod></url>

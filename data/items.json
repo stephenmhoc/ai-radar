@@ -90680,6 +90680,34 @@
       "links": {
         "podcast": "https://www.davidsenra.com/episode/scott-wu-2"
       }
+    },
+    {
+      "id": "82224f6e11299c93bbef",
+      "first_seen_at": "2026-12-06T11:17:21+00:00",
+      "status": "published",
+      "title": "Sam Altman on the Eve of the Singularity (a16z Show)",
+      "source_title": "Sam Altman: “We’re on the Eve of the Singularity”",
+      "short_summary": "Sam Altman joins Ben Horowitz and Erik Torenberg on The a16z Show to discuss rapid AI math progress, recursive self-improvement, and limits on AI intelligence relative to humans. He also covers agent swarms, scientific discovery, robotics, and the future of work.",
+      "long_summary": "In this episode of The a16z Show, Sam Altman says society may be on the eve of the singularity, with AI potentially compressing 1,000 years of invention into a year. He argues the strangest part may be the mismatch between machines working at machine speed and society adapting at human speed. Altman explains that rapidly improving math capabilities have changed his thinking about cryptography and recursive self-improvement. He says there may need to be limits on how much smarter AI can become relative to humans. The conversation with hosts Ben Horowitz and Erik Torenberg also covers swarms of thousands of agents, scientific discovery, robotics, and the future of work and companies. Altman suggests the coming transformation may look more like a new Renaissance than another Industrial Revolution.",
+      "reason": "Sam Altman is the guest of this interview podcast, and the notes summarize his own views in this episode, so his participation is clear.",
+      "published_at": "2026-12-06T11:00:00+00:00",
+      "appearances": [
+        {
+          "id": "6f7ad5c2a82453e3e5ac",
+          "kind": "podcast",
+          "source": "The a16z Show",
+          "family": "the a16z show",
+          "guid": "78f3f524-150e-4c2a-8300-c4d32ee780dd",
+          "title": "Sam Altman: “We’re on the Eve of the Singularity”",
+          "description": "Are we ready for AI to compress 1,000 years of invention into a year? Sam Altman says we’re on the eve of the singularity, and the strangest part may be the mismatch between machines working at machine speed and society adapting at human speed.\n\nSam joins a16z co-founder Ben Horowitz and Erik Torenberg to discuss why rapidly improving math capabilities have changed his thinking about cryptography and recursive self-improvement, and why he believes there may need to be limits on how much smarter AI can become relative to humans.\n\nThey also get into swarms of thousands of agents, scientific discovery, robotics, the future of work and companies, and why Sam thinks the coming transformation may look more like a new Renaissance than another Industrial Revolution.\n\nResources:\n\nFollow Sam Altman on X:\nhttps://x.com/sama\n\nFollow Ben Horowitz on X:\nhttps://x.com/bhorowitz\n\nFollow Erik Torenberg on X:\nhttps://x.com/eriktorenberg\n\nStay Updated:\n\nFind a16z on YouTube: \nYouTube\n\nFind a16z on \nX\n\nFind a16z on\n LinkedIn\n\nListen to the a16z Show on \nSpotify\n\nListen to the a16z Show on \nApple Podcasts\n\nFollow our host: \nhttps://twitter.com/eriktorenberg\n\nPlease note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures.\n\nHosted by Simplecast, an AdsWizz company. See \npcm.adswizz.com\n for information about our collection and use of personal data for advertising.",
+          "url": "https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm",
+          "published_at": "2026-12-06T11:00:00+00:00",
+          "hosts": []
+        }
+      ],
+      "links": {
+        "podcast": "https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm"
+      }
     }
   ],
   "editions": [
