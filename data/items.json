@@ -92696,7 +92696,14 @@
       "item_ids": [
         "bceeff9f14c88c4dbab6"
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "closed_at": "2026-12-07T05:00:00+00:00",
+      "item_ids": [
+        "82224f6e11299c93bbef"
+      ]
     }
   ],
-  "days_closed_through": "2026-12-06T05:00:00+00:00"
+  "days_closed_through": "2026-12-07T05:00:00+00:00"
 }
