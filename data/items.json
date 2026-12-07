@@ -90948,6 +90948,53 @@
       "links": {
         "newsletter": "https://www.interconnects.ai/p/rsis-human-factors"
       }
+    },
+    {
+      "id": "39ffdb4ab91a8e190480",
+      "first_seen_at": "2026-12-07T23:17:20+00:00",
+      "status": "skipped",
+      "title": "🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+      "source_title": "🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guest and central speaker is Fred Parietti of Multiply Labs, who is not on the followed list. The hosts, Alessio Fanelli and Swyx, are also not followed, so no followed person is a guest, interviewee, or author.",
+      "published_at": "2026-12-07T22:44:03+00:00",
+      "appearances": [
+        {
+          "id": "7c5007bfe72cc5692a25",
+          "kind": "newsletter",
+          "source": "Latent Space — Newsletter",
+          "family": "latent space",
+          "guid": "urn:latent-space:post:pod_ep_01a252aa-c85c-708e-b8aa-620c9f56ea67",
+          "title": "🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+          "description": "What does a factory look like when the entire production run is for one person?\n\nWe went to \nMultiply Labs\n to see the robots with cofounder and CEO \nFred Parietti\n. Fred gives us a useful comparison. Make five million tablets in one batch and you can spread the cost of a technician’s time across all five million. Make a cell therapy for one patient and that patient bears the whole cost of the work.\n\nWatch the factory tour on YouTube\n if you can. It’s much easier to follow Fred’s argument about which parts of a human body a robot needs when you can see the machines it has to reach.\n\nWhy give a robot legs in a room with no stairs?\n\nFred wants two arms, wheels and a way to move the arms up and down. He’s equally opinionated about how robots should learn. A joystick gives you rich data, but good luck getting a busy scientist to do the same task a thousand times for you. What could you learn by giving them a camera and letting them get on with their day?\n\nIn this episode\n\n00:00 How many demonstrations does a robot need?\n\n01:29 A tour of Multiply’s robot factory\n\n13:49 Where a humanoid fits on the factory floor\n\n16:20 Fred’s case against legs\n\n39:55 The economics of a batch of one\n\n43:29 What a camera misses that a joystick can capture\n\n46:32 Why Fred is betting on video anyway\n\n1:23:43 The bottleneck Fred would remove from pharma",
+          "url": "https://latent.space/p/how_to_build_a_factory_for_one_patient_fred_parietti_multiply_labs/",
+          "published_at": "2026-12-07T22:44:03+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        },
+        {
+          "id": "1e2e0a7271e0492cde45",
+          "kind": "podcast",
+          "source": "Latent Space",
+          "family": "latent space",
+          "guid": "01a252aa-c85c-79b6-b1a5-9ef409bb00d0",
+          "title": "🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+          "description": "What does a factory look like when the entire production run is for one person? We went to Multiply Labs ( https://www.multiplylabs.com/ ) to see the robots with cofounder and CEO Fred Parietti ( https://www.multiplylabs.com/team ). Fred gives us a use...",
+          "url": "https://latent.space/p/multiply",
+          "published_at": "2026-12-07T22:44:03+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://latent.space/p/multiply",
+        "newsletter": "https://latent.space/p/how_to_build_a_factory_for_one_patient_fred_parietti_multiply_labs/"
+      }
     }
   ],
   "editions": [
