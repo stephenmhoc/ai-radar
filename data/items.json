@@ -91722,9 +91722,16 @@
       "item_ids": [
         "bceeff9f14c88c4dbab6"
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "closed_at": "2026-12-07T00:00:00+00:00",
+      "item_ids": [
+        "82224f6e11299c93bbef"
+      ]
     }
   ],
-  "editions_closed_through": "2026-12-06T00:00:00+00:00",
+  "editions_closed_through": "2026-12-07T00:00:00+00:00",
   "days": [
     {
       "date": "2026-06-24",
