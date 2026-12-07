@@ -90799,6 +90799,37 @@
       "links": {
         "newsletter": "https://latent.space/p/aisys/"
       }
+    },
+    {
+      "id": "bb2c6e52fbc8dabf7197",
+      "first_seen_at": "2026-12-07T03:17:22+00:00",
+      "status": "skipped",
+      "title": "Acquired — LEGO",
+      "source_title": "LEGO | Acquired",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The publisher notes describe the history of the Lego Group and its founder Ole Kirk Christiansen but do not identify any followed person as a guest, interviewee, or speaker, so the item does not qualify.",
+      "published_at": "2026-12-07T03:00:00+00:00",
+      "appearances": [
+        {
+          "id": "907adcf4510500e8b5b9",
+          "kind": "podcast",
+          "source": "Acquired",
+          "family": "acquired",
+          "guid": "https://www.acquired.fm/episodes/lego",
+          "title": "LEGO | Acquired",
+          "description": "Ole Kirk Christiansen’s Danish toy workshop became the Lego Group — inventing the interlocking plastic brick and a modular “System in Play,” surviving near-bankruptcy in 2003, and growing into the world’s largest toy company and most trusted corporate brand.",
+          "url": "https://www.acquired.fm/episodes/lego",
+          "published_at": "2026-12-07T03:00:00+00:00",
+          "hosts": [
+            "Ben Gilbert",
+            "David Rosenthal"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.acquired.fm/episodes/lego"
+      }
     }
   ],
   "editions": [
