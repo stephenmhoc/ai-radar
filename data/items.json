@@ -91115,6 +91115,53 @@
       "links": {
         "newsletter": "https://latent.space/p/time-travel/"
       }
+    },
+    {
+      "id": "a69ff5b7ecaf1c9e5429",
+      "first_seen_at": "2026-12-08T16:17:18+00:00",
+      "status": "skipped",
+      "title": "Latent Space: The State of Agentic Commerce with Jan Čurn of Apify",
+      "source_title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The interview guest is Jan Čurn, CEO of Apify, who is not on the followed list. The hosts (swyx and Alessio Fanelli) are not on the list either, so no followed person speaks or writes in this item.",
+      "published_at": "2026-12-08T16:00:00+00:00",
+      "appearances": [
+        {
+          "id": "2756265ee2a402e4c76e",
+          "kind": "newsletter",
+          "source": "Latent Space — Newsletter",
+          "family": "latent space",
+          "guid": "urn:latent-space:post:pod_ep_01a2562a-96b4-76ce-93df-64ceb905e2a6",
+          "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+          "description": "What if the first thing your agent buys is an API call?\n\nSay you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many events there are?\n\nAt AI Engineer CODE, swyx sat down with \nJan Čurn (@jancurn)\n, cofounder and CEO of Apify. In October alone, Apify paid developers \nover $2 million\n, four times what it paid a year earlier. We wanted to know what those developers sell and what changes when an agent picks up the tab.\n\nIf you can, \nwatch the annotated episode on YouTube\n. \nAt 11:21\n you can see the agent pay for the Luma scraper.\n\nIn this Lightning Pod\n\nHow Jan got into the AI Engineer MCP track using MCP\n\nWhy a scraper with just 20 customers can be worth maintaining\n\nWhen an agent needs a wallet even though it has an API key\n\nHow x402 and the Machine Payments Protocol handle payment\n\nThe three-digit invoice number that capped Apify at 1,000 invoices a day\n\nIs Apify the OpenRouter for tools?\n\nThanks to \nJira by Atlassian\n for sponsoring this episode.\n\nShow notes\n\nApify Store\n — browse the tools developers sell as Actors\n\nJan’s Run by Apify keynote\n — creator payouts and the agent demo\n\nJan’s AI Engineer talk\n on building tools for agents\n\nChapters\n\n00:00 $2 million a month to creators\n\n00:21 Are agents actually buying anything?\n\n01:28 Jira by Atlassian\n\n01:44 Jan Čurn and the MCP application\n\n02:28 What’s an Apify Actor?\n\n04:12 Getting a two-sided marketplace started\n\n04:32 What Apify pays creators\n\n05:30 Why web scraping sells\n\n06:49 Lead generation and automated workflows\n\n08:37 How agents pay for tools\n\n09:21 x402 and the Machine Payments Protocol\n\n10:06 One API key in Claude\n\n11:21 Watch an agent pay for a Luma scraper\n\n12:20 Pricing a job with an unknown cost\n\n13:10 Building a billing system\n\n14:44 Running out of invoice numbers\n\n15:25 The OpenRouter analogy\n\n17:46 Rethinking security\n\n20:22 Designing for agents with MCP and plain text\n\n21:59 The case for smaller engineering events",
+          "url": "https://latent.space/p/apify/",
+          "published_at": "2026-12-08T16:00:00+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        },
+        {
+          "id": "e76c95ffe68cb381163e",
+          "kind": "podcast",
+          "source": "Latent Space",
+          "family": "latent space",
+          "guid": "01a2562a-96b4-7910-a98f-6cebe16fcc6e",
+          "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+          "description": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+          "url": "https://latent.space/p/apify",
+          "published_at": "2026-12-08T16:00:00+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://latent.space/p/apify",
+        "newsletter": "https://latent.space/p/apify/"
+      }
     }
   ],
   "editions": [
