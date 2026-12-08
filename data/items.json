@@ -91026,6 +91026,64 @@
       "links": {
         "newsletter": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/"
       }
+    },
+    {
+      "id": "af957abbc391f0c588bb",
+      "first_seen_at": "2026-12-08T11:17:22+00:00",
+      "status": "skipped",
+      "title": "AI Is Hollywood's Next Pixar Moment: Jeffrey Katzenberg on a16z Show",
+      "source_title": "AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The episode's guest is Jeffrey Katzenberg, who is not on the AI Radar followed list, and the notes name no followed person as a speaker or guest.",
+      "published_at": "2026-12-08T11:00:00+00:00",
+      "appearances": [
+        {
+          "id": "366dcb8cd1816a52afd0",
+          "kind": "podcast",
+          "source": "The a16z Show",
+          "family": "the a16z show",
+          "guid": "c0e9f8b0-e7f8-4d73-81d1-4d5f716aa0d0",
+          "title": "AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg",
+          "description": "When Jeffrey Katzenberg first saw Pixar’s \nLuxo Jr.\n, he saw a new creative medium. Decades later, an AI-generated animated scene gave him the same feeling.\n\nKatzenberg looks back at the resistance Pixar faced inside Hollywood, including the fight to get \nToy Story\n made, and argues that today’s backlash to AI follows a familiar pattern. His case is not that AI will make movies on its own, but that new tools can dramatically expand what artists are able to make and who can afford to make it.\n\nHe also explains why Silicon Valley and Hollywood need each other, where AI companies have mishandled the story, and why consent, ownership, and compensation have to be part of the next creative era.\n\nResources:\n\nFollow Jeffrey Katzenberg on X: \nhttps://x.com/jeffreykWNDR\n\nWndrCo: \nhttps://www.wndrco.com/\n\nReferenced in the Episode:\n\nJeffrey Katzenberg, “The World is Changing: AI For Creativity”\n\nhttps://x.com/jeffreykWNDR/status/2102774995315245469\n\nStay Updated:\n\nFind a16z on YouTube: \nYouTube\n\nFind a16z on \nX\n\nFind a16z on\n LinkedIn\n\nListen to the a16z Show on \nSpotify\n\nListen to the a16z Show on \nApple Podcasts\n\nFollow our host: \nhttps://twitter.com/eriktorenberg\n\nPlease note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures.\n\nHosted by Simplecast, an AdsWizz company. See \npcm.adswizz.com\n for information about our collection and use of personal data for advertising.",
+          "url": "https://a16z.simplecast.com/episodes/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg-sM_jc_NS",
+          "published_at": "2026-12-08T11:00:00+00:00",
+          "hosts": []
+        }
+      ],
+      "links": {
+        "podcast": "https://a16z.simplecast.com/episodes/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg-sM_jc_NS"
+      }
+    },
+    {
+      "id": "4ff5e269299a4149bca6",
+      "first_seen_at": "2026-12-08T11:17:22+00:00",
+      "status": "deferred",
+      "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+      "source_title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "Publisher notes were too sparse to summarize reliably.",
+      "published_at": "2026-12-08T11:00:00+00:00",
+      "appearances": [
+        {
+          "id": "1ff6822fc0490882a335",
+          "kind": "newsletter",
+          "source": "Stratechery",
+          "family": "stratechery",
+          "guid": "https://stratechery.com/?p=21591",
+          "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+          "description": "The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.",
+          "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+          "published_at": "2026-12-08T11:00:00+00:00",
+          "hosts": [
+            "Ben Thompson"
+          ]
+        }
+      ],
+      "links": {
+        "newsletter": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/"
+      }
     }
   ],
   "editions": [
