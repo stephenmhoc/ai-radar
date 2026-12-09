@@ -91192,6 +91192,36 @@
       "links": {
         "newsletter": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory"
       }
+    },
+    {
+      "id": "9c451b4ce1235affb61e",
+      "first_seen_at": "2026-12-09T09:17:19+00:00",
+      "status": "skipped",
+      "title": "David Senra Podcast: Alex Spiro Episode",
+      "source_title": "The Problem Solver for Elon Musk, Jay-Z & Tom Brady | Alex Spiro",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guest is Alex Spiro, who is not on the followed list. Elon Musk is mentioned only as a client and a source of lessons, not as a speaker or participant, so the item does not qualify.",
+      "published_at": "2026-12-09T09:00:00+00:00",
+      "appearances": [
+        {
+          "id": "49ac3a05bd4fc4493041",
+          "kind": "podcast",
+          "source": "David Senra",
+          "family": "david senra",
+          "guid": "8feb652e-f355-11f1-bd1e-5f0b797daec6",
+          "title": "The Problem Solver for Elon Musk, Jay-Z & Tom Brady | Alex Spiro",
+          "description": "Alex Spiro is a trial lawyer known for handling public and complex cases. He’s a graduate of Harvard Law School, was a prominent Manhattan prosecutor, and has never lost a case at trial in private practice. Over the course of his career, he has represented many high-profile clients including Elon Musk and Jay-Z. He describes his job as killing the crocodile closest to the boat: keeping legal, business, media and political problems away from his clients so they can best reach their desired destination. He explains why he never coaches witnesses, why an opponent should never know what you're thinking, and why he tells a story to a jury with as few characters as possible. He shares what he's learned from Jay-Z, Tom Brady, and Elon Musk, why he often encourages people to change jobs and cities, and the one question he asks to tell whether a bad story is real or just noise. He's also working with Tom Brady on Aescape, a robotic massage company, and says that five years from now he won't be known as a practicing lawyer.\n\nShow notes: https://www.davidsenra.com/episode/alex-spiro\n\nMade possible by\n\nRamp: https://router.com\n\nAppLovin: https://applovin.com/senra\n\nDeel: https://deel.com/senra\n\nChapters\n\n(00:00:00) Keeping problems away from the boat\n\n(00:03:11) Why powerful people need brutal honesty\n\n(00:07:22) How to tell a story a jury will remember\n\n(00:15:35) Why Alex never coaches witnesses\n\n(00:18:48) Jay-Z: Miss a trade, don't miss a trend\n\n(00:24:56) Why Alex won't be principally a lawyer in five years\n\n(00:40:32) Life is lived in chapters\n\n(00:45:08) Why you should make the leap\n\n(00:55:04) Real-world impact or just noise?\n\n(00:59:40) Everyone needs a truth-teller\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+          "url": "https://www.davidsenra.com/episode/alex-spiro",
+          "published_at": "2026-12-09T09:00:00+00:00",
+          "hosts": [
+            "David Senra"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.davidsenra.com/episode/alex-spiro"
+      }
     }
   ],
   "editions": [
