@@ -91222,6 +91222,64 @@
       "links": {
         "podcast": "https://www.davidsenra.com/episode/alex-spiro"
       }
+    },
+    {
+      "id": "9d827ca0602e0685b86a",
+      "first_seen_at": "2026-12-09T11:17:20+00:00",
+      "status": "skipped",
+      "title": "Why Most Drug Candidates Fail, and How AI Can Help",
+      "source_title": "Why Most Drug Candidates Fail, and How AI Can Help | NVIDIA AI Podcast Ep. 305",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The episode's guest is Boltz co-founder and CEO Gabriele Corso, who is not on the AI Radar followed list. No followed person is named as a guest, speaker, or author in the publisher notes.",
+      "published_at": "2026-12-09T11:00:00+00:00",
+      "appearances": [
+        {
+          "id": "2113d597e877171d18d1",
+          "kind": "podcast",
+          "source": "NVIDIA AI Podcast",
+          "family": "nvidia ai podcast",
+          "guid": "284941ba-f3ba-11f1-a7c3-8f725812138a",
+          "title": "Why Most Drug Candidates Fail, and How AI Can Help | NVIDIA AI Podcast Ep. 305",
+          "description": "Boltz co-founder and CEO Gabriele Corso joins the NVIDIA AI Podcast at GTC Berlin to explain how open source AI models are speeding up drug discovery. He covers why most drugs still fail in clinical trials, how protein-folding models work, and why we might one day do the clinical trials on the model itself.\n\nChapters \n\n0:00 Why drug discovery takes so long \n\n2:08 How Boltz started, from AlphaFold to open source \n\n5:21 How protein-folding models work \n\n8:39 Could AI shorten the path to market? \n\n10:19 Fine-tuning open models on pharma data \n\n13:32 Boltz's platform and agents \n\n16:34 Compute as the bottleneck \n\n20:13 What AI means for everyday health \n\n22:34 What's next for Boltz \n\n23:52 How to get started with Boltz",
+          "url": "https://feeds.megaphone.fm/nvidiaaipodcast",
+          "published_at": "2026-12-09T11:00:00+00:00",
+          "hosts": []
+        }
+      ],
+      "links": {
+        "podcast": "https://feeds.megaphone.fm/nvidiaaipodcast"
+      }
+    },
+    {
+      "id": "734bc6f6e766099b1faa",
+      "first_seen_at": "2026-12-09T11:17:20+00:00",
+      "status": "deferred",
+      "title": "iOS and AI, The App Inversion, AI Abstraction",
+      "source_title": "iOS and AI, The App Inversion, AI Abstraction",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "Publisher notes were too sparse to summarize reliably.",
+      "published_at": "2026-12-09T11:00:00+00:00",
+      "appearances": [
+        {
+          "id": "5e9dd2435fb1b59a3549",
+          "kind": "newsletter",
+          "source": "Stratechery",
+          "family": "stratechery",
+          "guid": "https://stratechery.com/?p=21599",
+          "title": "iOS and AI, The App Inversion, AI Abstraction",
+          "description": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
+          "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+          "published_at": "2026-12-09T11:00:00+00:00",
+          "hosts": [
+            "Ben Thompson"
+          ]
+        }
+      ],
+      "links": {
+        "newsletter": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/"
+      }
     }
   ],
   "editions": [
