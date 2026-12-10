@@ -91491,6 +91491,67 @@
       "links": {
         "podcast": "https://share.transistor.fm/s/0c5ed172"
       }
+    },
+    {
+      "id": "b0eebee9821d39f41b56",
+      "first_seen_at": "2026-12-10T11:17:20+00:00",
+      "status": "skipped",
+      "title": "Cognition CEO Scott Wu on Devin and Agentic AI",
+      "source_title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The episode's guest is Scott Wu, Cognition co-founder and CEO, who is not on the AI Radar follow list. Hosts Sarah Guo and Elad Gil are also not on the list, so no followed person speaks or writes in this item.",
+      "published_at": "2026-12-10T11:00:00+00:00",
+      "appearances": [
+        {
+          "id": "99b4147394cd609a4f0a",
+          "kind": "podcast",
+          "source": "No Priors",
+          "family": "no priors",
+          "guid": "9f4e991a-f453-11f1-870a-5fa37c4fd105",
+          "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+          "description": "Cognition went from zero to $1.3 billion of revenue in two years. Scott Wu, co-founder and CEO of Cognition, breaks down how Devin, their AI software engineer, is reshaping enterprise AI, software engineering, and cybersecurity. \n\nScott joins Elad Gil and Sarah Guo to talk about why Cognition is model-agnostic, how Citibank is using Devin to cut spend on outsourcing, why individual hackers now have nation-state attack capabilities, and why recursive self-improvement is already changing how the next generation of AI models gets built. He also shares his AI-pilled view on knowledge work, robotics, biology, and why he believes AI won’t kill software engineering jobs, but instead create far more of them. \n\nSign up for new podcasts every week. Email feedback to show@no-priors.com\n\nFollow us on Twitter: @NoPriorsPod | @Saranormous | @EladGil | @ScottWu46 | @cognition\n\nChapters:\n\n00:00 – Trailer\n\n00:32 – Scott Wu Introduction\n\n01:07 – Devin: the first AI coding agent\n\n03:04 – Will AI kill software engineering jobs?\n\n04:48 – How Citibank uses Devin to cut outsourcing\n\n06:07 – Why Devin is model-agnostic\n\n07:32 – Why the “SaaS-pocalypse” is overblown\n\n09:59 – The “Vuln-pocalypse”: AI and cybersecurity\n\n13:40 – Security vs. safety\n\n15:30 – Is the internet over, or is this a one-time cost?\n\n18:05 – Recursive self-improvement (RSI)\n\n21:52 – Change management and intelligence saturation\n\n22:44 – Will coding agents take over all knowledge work?\n\n25:10 – Model capability vs. default behavior\n\n27:35 – Scott’s most AI-pilled hot takes\n\n33:13 – AI in the physical world: robotics\n\n34:55 – AI in biology: is the bottleneck data or regulation?\n\n37:55 – Poker, Go, and the hidden depth of intelligence\n\n44:17 – High-risk strategy and decisions\n\n46:42 – Cognition’s growth and what’s next\n\n48:32 – Conclusion",
+          "url": "https://feeds.megaphone.fm/nopriors",
+          "published_at": "2026-12-10T11:00:00+00:00",
+          "hosts": [
+            "Sarah Guo",
+            "Elad Gil"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://feeds.megaphone.fm/nopriors"
+      }
+    },
+    {
+      "id": "2816a4735e08b1fee5a3",
+      "first_seen_at": "2026-12-10T11:17:20+00:00",
+      "status": "deferred",
+      "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
+      "source_title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "Publisher notes were too sparse to summarize reliably.",
+      "published_at": "2026-12-10T11:00:00+00:00",
+      "appearances": [
+        {
+          "id": "396d2395903aafe093df",
+          "kind": "newsletter",
+          "source": "Stratechery",
+          "family": "stratechery",
+          "guid": "https://stratechery.com/?p=21614",
+          "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
+          "description": "An interview with Mark Gurman about covering Apple, the company's risk aversion, and why its focus on apps may make it miss the agentic future. Plus, why John Ternus has such a big job in front of him.",
+          "url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
+          "published_at": "2026-12-10T11:00:00+00:00",
+          "hosts": [
+            "Ben Thompson"
+          ]
+        }
+      ],
+      "links": {
+        "newsletter": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/"
+      }
     }
   ],
   "editions": [
