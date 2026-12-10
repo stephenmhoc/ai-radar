@@ -91460,6 +91460,37 @@
       "links": {
         "newsletter": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/"
       }
+    },
+    {
+      "id": "8bd40a6b4866f566b3a8",
+      "first_seen_at": "2026-12-10T10:17:18+00:00",
+      "status": "skipped",
+      "title": "Practical AI: Building Safer AI Agents: Zero Trust & Risk Management",
+      "source_title": "Building Safer AI Agents: Zero Trust & Risk Management",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The episode features Brendon Ford of SuiteFiles as the guest, with Chris Benson hosting. No followed person is a guest, speaker, or author, so the item does not qualify.",
+      "published_at": "2026-12-10T10:00:00+00:00",
+      "appearances": [
+        {
+          "id": "6f301bd74f10eac0c534",
+          "kind": "podcast",
+          "source": "Practical AI",
+          "family": "practical ai",
+          "guid": "ba05f2a1-bbf4-40f9-9ed4-513c93ed1bbe",
+          "title": "Building Safer AI Agents: Zero Trust & Risk Management",
+          "description": "How do you bring AI agents into enterprise workflows without creating new security risks or losing control? Chris is joined by Brendon Ford, Head of Product at SuiteFiles, to discuss the challenges of integrating agentic AI into enterprise software. They explore zero-trust principles, least-privilege access, observability, software supply chain risks, and the importance of making risk management an enabler rather than a roadblock. They also look ahead to how AI agents could automate mundane work while helping preserve organizational knowledge and support the next generation of professionals.\n\nFeaturing:\n\nBrendon Ford – \nLinkedIn\n, \n\nChris Benson – \nWebsite\n, \nLinkedIn\n, \nBluesky\n, \nGitHub\n, \nX\n\nLinks:\n\nSuiteFiles\n\nSponsors:\n\nFramer: Learn how you can get more out of your site from a Framer specialist or get started building for free today at \nhttps://framer.com/practicalai\n for 30% off a Framer Pro annual plan \n\nSerpAPI: Start free with 250 searches a month, and as a Practical AI listener, get 1,000 bonus search credits at \nhttps://serpapi.com/practicalai\n. \n\nPerplexity: Head to \nhttps://pplx.ai/practical\n to try Computer today. Most AI tools are still answering questions, while Perplexity Computer is completing full projects. \n\nResources and Events:\n\nRegister for \nupcoming webinars here\n!\n\nPrior \nWebinars from our partner Prediction Guard\n\nChris’s new book \nThe Art of Swarming\n will be published soon, written to be the seminal foundational book for the fledgling swarming industry, defining the principles and architecture that enable autonomous agentic UxS swarms with emergent distributed embodied intelligence.  You can find out more at his \nwebsite\n:  \nhttps://chrisbenson.com",
+          "url": "https://share.transistor.fm/s/0c5ed172",
+          "published_at": "2026-12-10T10:00:00+00:00",
+          "hosts": [
+            "Chris Benson",
+            "Daniel Whitenack"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://share.transistor.fm/s/0c5ed172"
+      }
     }
   ],
   "editions": [
