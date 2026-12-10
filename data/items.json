@@ -91641,6 +91641,36 @@
       "links": {
         "podcast": "https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj"
       }
+    },
+    {
+      "id": "f988f91fb345a3cc1558",
+      "first_seen_at": "2026-12-10T18:17:20+00:00",
+      "status": "skipped",
+      "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+      "source_title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The Pragmatic Engineer newsletter is written by Gergely Orosz, who is not on the followed list. The notes contain no interview with or writing by a followed person; any mention of Anthropic, Microsoft, OpenAI, or Notch is reported or analyzed by the author rather than authored by a followed person.",
+      "published_at": "2026-12-10T17:36:16+00:00",
+      "appearances": [
+        {
+          "id": "7019a44391c07cf3abcb",
+          "kind": "newsletter",
+          "source": "The Pragmatic Engineer",
+          "family": "the pragmatic engineer",
+          "guid": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+          "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+          "description": "The Pulse is a series covering events, insights, and trends within Big Tech and startups.\n\nToday, we cover:\n\nAnthropic & Microsoft team up to stop capable open models? \nOpen models are rapidly gaining market share as the best way to reduce steep AI spending. Now, Anthropic and Microsoft seem to be pushing for regulation that would make it harder to use open models, and I foresee the end goal as a ban on such models. An important first bill, TRACE, has been drafted in the US.\n\nMore on the “software factory”. \nReaders respond to Tuesday’s deepdive on “software factories”, with points about their ever-changing nature, the fact that foundations are the most important, and that it’s a lot easier than before to build infra beneath software factories.\n\nUrgent need to move to post-quantum cryptography? \nThere’s a push to move to post-quantum cryptography after vague reports of a stunning discovery by Anthropic and OpenAI that could potentially break some elliptic curve cryptography. We don’t know many details; only that the \nP-256 \nelliptic curve could soon be broken.\n\nMinecraft creator comes around to AI\n. The brains behind Minecraft has been a longstanding critic of AI, but now reports that his token budget is running low. It seems that Notch has seen firsthand what AI is – and isn’t – capable of when it comes to coding.\n\n1. Anthropic & Microsoft team up to stop capable open models?\n\n Read more",
+          "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+          "published_at": "2026-12-10T17:36:16+00:00",
+          "hosts": [
+            "Gergely Orosz"
+          ]
+        }
+      ],
+      "links": {
+        "newsletter": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft"
+      }
     }
   ],
   "editions": [
