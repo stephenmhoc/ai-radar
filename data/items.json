@@ -91671,6 +91671,83 @@
       "links": {
         "newsletter": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft"
       }
+    },
+    {
+      "id": "4aae78df8b460fb9d2ce",
+      "first_seen_at": "2026-12-10T22:17:21+00:00",
+      "status": "skipped",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine",
+      "source_title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The publisher notes name Lovable cofounder and CTO Fabian Hedin as the interviewee, with hosts Scott Tolinski, Alessio Fanelli, and Swyx. None of them is on the AI Radar followed list, so the item does not qualify.",
+      "published_at": "2026-12-10T21:51:50+00:00",
+      "appearances": [
+        {
+          "id": "793a3fc73609ee3e65b1",
+          "kind": "newsletter",
+          "source": "Latent Space — Newsletter",
+          "family": "latent space",
+          "guid": "urn:latent-space:post:pod_ep_01a26192-840d-7894-b643-ea17fb4598a3",
+          "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+          "description": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. \nWhat if all 100 pass?\n\nAt AI Engineer CODE, we teamed up with \nScott Tolinski of Syntax\n to ask Lovable cofounder and CTO \nFabian Hedin\n how his team picks a winner. For someone building a business on Lovable, the test might be whether a customer actually pays. That takes a little longer than running TypeScript.\n\nOne problem Fabian’s team could test immediately was how much memory each preview used. An engineer proposed rewriting Vite in Rust. Fabian’s first reaction was to open the Vite source code and tell him to hold on. A week later, the engineer had a working version.\n\nWatch the annotated episode on YouTube\n for the diagrams from \nFabian’s talk\n and a look at \nOrange Juice\n.\n\nIn the episode\n\nWhy Lovable’s first multi-agent system made the product worse\n\nForking the computer along with the agent\n\nHow \nDrafts\n lets you try several directions at once\n\nWhy AI-generated apps look alike\n\nWhen one credit per message lost Lovable money\n\nWhat it would take for an agent to incorporate a company\n\nThanks to \nDeepgram\n for sponsoring this episode.",
+          "url": "https://latent.space/p/lovable/",
+          "published_at": "2026-12-10T21:51:50+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        },
+        {
+          "id": "60cc955484faa3a44a6d",
+          "kind": "podcast",
+          "source": "Latent Space",
+          "family": "latent space",
+          "guid": "01a26192-840d-73c7-8c7e-fd4b60dacb16",
+          "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+          "description": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax ( https://syntax.fm/about ) to ask Lovable cofounder and CTO Fabian ...",
+          "url": "https://latent.space/p/lovable",
+          "published_at": "2026-12-10T21:51:50+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://latent.space/p/lovable",
+        "newsletter": "https://latent.space/p/lovable/"
+      }
+    },
+    {
+      "id": "b6c93697ff4b8fb4104d",
+      "first_seen_at": "2026-12-10T22:17:24+00:00",
+      "status": "skipped",
+      "title": "The Cognitive Revolution: AI:AM: Make Me a Million? Frontier Models ≤10²⁶, Leopold's Black Hole & the Rise of Open-Ended AI",
+      "source_title": "AI:AM: Make Me a Million? Frontier Models ≤10²⁶, Leopold's Black Hole & the Rise of Open-Ended AI",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "Excluded: the publisher notes feature hosts Nathan Labenz and Prakash Narayanan and guests Brandon Daniels, Ken Stanley, Ben Hylak, and Erik Nordlander, none on the followed list. Followed people are not named as guests, speakers, or authors; the episode only discusses Situational Awareness LP and Andon Labs.",
+      "published_at": "2026-12-10T22:05:32+00:00",
+      "appearances": [
+        {
+          "id": "6b3ca7da02441fd12931",
+          "kind": "podcast",
+          "source": "The Cognitive Revolution",
+          "family": "the cognitive revolution",
+          "guid": "eef1b146-f4da-11f1-a30a-fb4cf09febb9",
+          "title": "AI:AM: Make Me a Million? Frontier Models ≤10²⁶, Leopold's Black Hole & the Rise of Open-Ended AI",
+          "description": "Nathan Labenz and Prakash Narayanan explore whether frontier AI systems unleashed on the real world are optimizing for us or against us. Featuring insights from Exiger CEO Brandon Daniels, Lila Sciences' Ken Stanley, Raindrop's Ben Hylak, and GV's Erik Nordlander, the discussion spans sub-10^26 FLOP training runs, supply chain tracking, production agent misalignment, and open-ended discovery. They also debate Situational Awareness LP's warning that frontier AI could siphon value from the broader economy, alongside Andon Labs' experiment where autonomous models failed to profit when given real capital to start businesses. Together, these threads examine the critical question underneath current progress: if AI finds the global maximum, whose maximum is it?\n\nFor full show notes, links, and references, read the episode page:https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai/\nSponsors:\n\nDeepgram: Deepgram provides lightning-fast, reliable speech-to-text, text-to-speech, and voice agent APIs for teams building conversational voice AI. Get started with $200 in free credit at https://deepgram.com\n\nOutSystems: OutSystems is the leading agentic systems platform that enables enterprises to engineer, orchestrate, and govern AI applications on a single unified platform. Learn more and see how it works at https://outsystems.com/tcr\n\nTasklet: Tasklet empowers your business with AI agents that connect to your tools and automate recurring workflows with no code required. Visit https://tasklet.ai and use code cog rev for $50 in free credits\n\nGranola: Granola is an AI-powered notepad that captures your meetings and turns them into clean, searchable notes with clear decisions and action items. Try it completely free on your next call at https://granola.ai/tcr\n\nCHAPTERS:\n\n(00:00) About the Episode\n\n(04:49) Sponsor: Deepgram\n\n(06:42) Frontier model compute limits (Part 1)\n\n(18:35) Sponsors: OutSystems | Tasklet\n\n(22:11) Frontier model compute limits (Part 2)\n\n(22:35) Tracking global chip supplies (Part 1)\n\n(33:24) Sponsor: Granola\n\n(34:20) Tracking global chip supplies (Part 2)\n\n(34:40) Monitoring real-world agent misalignment\n\n(44:48) Pursuing open-ended discovery\n\n(01:01:46) The value black hole\n\n(01:24:20) Predicting economic market impact\n\n(01:36:09) Software engineering with agents\n\n(01:42:07) Autonomous business benchmark experiments\n\n(01:55:33) Agency versus digital disempowerment\n\n(02:08:19) Episode Outro\n\n(02:10:49) Outro\n\nPRODUCED BY:\n\nhttps://aipodcast.ing",
+          "url": "https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai/",
+          "published_at": "2026-12-10T22:05:32+00:00",
+          "hosts": [
+            "Nathan Labenz"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.cognitiverevolution.ai/ai-am-make-me-a-million-frontier-models-1026-leopold-s-black-hole-the-rise-of-open-ended-ai/"
+      }
     }
   ],
   "editions": [
