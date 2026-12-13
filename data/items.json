@@ -92017,6 +92017,36 @@
       "links": {
         "podcast": "https://a16z.simplecast.com/episodes/what-if-superintelligence-belonged-to-everyone-prime-intellect-1R31CvIJ"
       }
+    },
+    {
+      "id": "c1483b574d8a56cf50dc",
+      "first_seen_at": "2026-12-13T09:17:18+00:00",
+      "status": "skipped",
+      "title": "David Senra podcast: DHH and Tobi Lütke on Web 2.0 and AI",
+      "source_title": "The Case for AI Optimism | DHH & Tobi Lütke",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guests are David Heinemeier Hansson and Tobi Lütke, and neither is on the AI Radar follow list. The host, David Senra, is also not on the list, so no followed person is a guest, interviewee, or central speaker.",
+      "published_at": "2026-12-13T09:00:00+00:00",
+      "appearances": [
+        {
+          "id": "dd31e11f190544839e85",
+          "kind": "podcast",
+          "source": "David Senra",
+          "family": "david senra",
+          "guid": "9e23d5f8-f6b7-11f1-ae88-bb699cc55a0e",
+          "title": "The Case for AI Optimism | DHH & Tobi Lütke",
+          "description": "David Heinemeier Hansson (DHH) has spent 20 years on Ruby on Rails and runs 37signals, a company of about 60 people. Tobi Lütke runs Shopify, with 7,000. In a studio with race cars flying around them, they retell how Web 2.0 rose from the rubble of the dot-com crash, and why they believe AI is ending it. DHH says he is working harder than ever, with 20-hour days, a year and a half after considering potato farming. Tobi credits him as the original prompt engineer, thanks to “please do investigate.” They ask whether Shopify could run on 300 people, why they would happily start over from zero, why most software is still terrible, and why open source is worth fighting for.\n\nShow notes: https://www.davidsenra.com/episode/david-heinemeier-hansson-tobi-lutke\n\nMade possible by\n\nRamp: https://ramp.com\n\nAppLovin: https://applovin.com/senra\n\nDeel: https://deel.com/senra\n\nChatGPT: https://chatgpt.com/get-dot\n\nChapters\n\n(00:00:00) Web 2.0 was born in the rubble\n\n(00:12:49) Would Tobi still be CEO without AI?\n\n(00:13:23) From potato farming to 20-hour days\n\n(00:17:38) DHH, the original prompt engineer\n\n(00:23:58) Could Shopify run on 300 people?\n\n(00:31:13) Why they'd love to start over\n\n(00:34:11) The pie is exploding, not shrinking\n\n(00:45:03) The idea guy can finally build a prototype\n\n(00:48:18) The Copenhagen grocery checkout\n\n(01:13:31) Open source was almost banned once\n\n(01:28:05) Not smarter than 10,000 years of history\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+          "url": "https://www.davidsenra.com/episode/david-heinemeier-hansson-tobi-lutke",
+          "published_at": "2026-12-13T09:00:00+00:00",
+          "hosts": [
+            "David Senra"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.davidsenra.com/episode/david-heinemeier-hansson-tobi-lutke"
+      }
     }
   ],
   "editions": [
