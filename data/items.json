@@ -92075,6 +92075,36 @@
       "links": {
         "podcast": "https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU"
       }
+    },
+    {
+      "id": "c302e418bec144c5a34b",
+      "first_seen_at": "2026-12-13T14:17:19+00:00",
+      "status": "skipped",
+      "title": "Lenny's Podcast: A grounding conversation on what AI is not changing, with Jeff Patton",
+      "source_title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guest is Jeff Patton, who is not on the followed list. The only followed-list mention is none; Lenny Rachitsky is the host and is not on the list either, so no followed person speaks or writes in this episode.",
+      "published_at": "2026-12-13T13:31:59+00:00",
+      "appearances": [
+        {
+          "id": "63037d11aec91e679909",
+          "kind": "podcast",
+          "source": "Lenny's Podcast",
+          "family": "lenny's podcast",
+          "guid": "substack:post:227884920",
+          "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+          "description": "Jeff Patton\n is the author of \nUser Story Mapping\n, one of the most influential books in product management. Jeff has been coaching product teams for over 20 years, from the earliest days of Agile, and, unlike most guests, has worked with teams across industries, from insurance companies to SMB software firms. Instead of what’s changing, this conversation is about what isn’t. Jeff makes the case that the fundamentals of building great products remain the same, and that AI often just lets teams do dumb things faster.\n\nWe discuss:\n\n1. Why most product teams live in a “third-world product culture”\n\n2. The difference between output, outcome, and impact\n\n3. The two things Jeff looks for in great product teams\n\n4. Why so many AI products are “dancing bearware”\n\n5. The real story behind the Agile Manifesto and the original waterfall paper\n\n6. Why you should stop using the “As a user, I want ...” format\n\n—\n\nBrought to you by:\n\nWorkOS\n—Make your app enterprise-ready, with SSO, SCIM, RBAC, and more\n\nDX\n—Engineering intelligence for the AI era\n\n—\n\nEpisode transcript:\nhttps://www.lennysnewsletter.com/p/a-grounding-conversation-on-what\n\nMCP of all Lenny’s Podcast transcripts: \nhttps://lennysdata.com/\n\nHighlights:\nhttps://lennyspodcast.com/mostreplayedmoments\n\n—\n\nWhere to find Jeff Patton:\n\n• X: \nhttps://x.com/jeffpatton\n\n• LinkedIn: \nhttps://www.linkedin.com/in/productdesigncoach\n\n• Website: \nhttps://jpattonassociates.com\n\n—\n\nWhere to find Lenny:\n\n• Newsletter: \nhttps://www.lennysnewsletter.com\n\n• X: \nhttps://twitter.com/lennysan\n\n• LinkedIn: \nhttps://www.linkedin.com/in/lennyrachitsky/\n\n—\n\nIn this episode, we cover:\n\n(00:00) Teaser\n\n(01:31) Introduction\n\n(02:30) What is not changing in product development\n\n(05:40) “Third-world product culture” and the feature factory reality\n\n(11:57) Real product thinking: output, outcome, and impact\n\n(14:41) The two things Jeff looks for in a good product team\n\n(20:06) AI tools that synthesize customer data: useful or dangerous?\n\n(23:05) The most common mistakes people make building with AI\n\n(27:08) What Jeff looks for in a strong product person\n\n(30:44) The Makers Manifesto and the tension between mission and revenue\n\n(33:57) Agile vs. waterfall: what people get wrong about both\n\n(45:46) User story mapping explained\n\n(55:18) Community Q&A\n\n(1:07:29) Lightning round\n\n—\n\nReferences: \nhttps://www.lennysnewsletter.com/p/a-grounding-conversation-on-what\n\n—\n\nRecommended books:\n\n• \nUser Story Mapping: Discover the Whole Story, Build the Right Product \non Amazon: \nhttps://www.amazon.com/dp/1491904909/\n\n• \nUser Story Mapping: Discover the Whole Story, Build the Right Product \nfrom \nBookshop.org\n: \nhttps://bookshop.org/p/books/user-story-mapping-jeff-patton/86a3dd8105319ca9?ean=9781491904909\n\n• \nThe Inmates Are Running the Asylum\n:\nhttps://www.informit.com/store/inmates-are-running-the-asylum-9780672316494\n\n• \nIncorruptible: Why Good Companies Go Bad ... and How Great Companies Stay Great\n: \nhttps://www.amazon.com/Incorruptible-Good-Companies-Great-Stay/dp/B0FWZZBPZB\n\n• \nThe Hard Thing About Hard Things: Building a Business When There Are No Easy Answers—Straight Talk on the Challenges of Entrepreneurship\n: \nhttps://www.amazon.com/Hard-Thing-About-Things-Building/dp/0062273205\n\n• \nProject Hail Mary\n: \nhttps://www.amazon.com/dp/0593395565\n\n• \nMal Goes to War\n: \nhttps://www.amazon.com/Mal-Goes-War-Edward-Ashton/dp/1250885760\n\n• \nMickey7\n: \nhttps://www.amazon.com/Mickey7-Novel-1-Edward-Ashton/dp/1250875285\n\n• \nDungeon Crawler Carl\n: \nhttps://www.amazon.com/Dungeon-Crawler-Carl-Matt-Dinniman/dp/0593820258\n\n• \nBreath: The New Science of a Lost Art\n:\nhttps://www.amazon.com/dp/0735213615\n\n—\n\nProduction and marketing by \nhttps://penname.co/\n. For inquiries about sponsoring the podcast, email \npodcast@lennyrachitsky.com\n.\n\n—\n\nLenny may be an investor in the companies discussed.\n\nTo hear more, visit \nwww.lennysnewsletter.com",
+          "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+          "published_at": "2026-12-13T13:31:59+00:00",
+          "hosts": [
+            "Lenny Rachitsky"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what"
+      }
     }
   ],
   "editions": [
