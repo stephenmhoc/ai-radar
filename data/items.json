@@ -92105,6 +92105,37 @@
       "links": {
         "podcast": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what"
       }
+    },
+    {
+      "id": "0f20c51bda4a9d2dcad4",
+      "first_seen_at": "2026-12-14T00:17:40+00:00",
+      "status": "deferred",
+      "title": "⚡ Silicon Valley Is Reward Hacking — Jessy Huang",
+      "source_title": "⚡ Silicon Valley Is Reward Hacking — Jessy Huang",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "Publisher notes were too sparse to summarize reliably.",
+      "published_at": "2026-12-13T22:14:15+00:00",
+      "appearances": [
+        {
+          "id": "bef5d2ed9218b8c011ab",
+          "kind": "podcast",
+          "source": "Latent Space",
+          "family": "latent space",
+          "guid": "youtube:c6005rsvdAg",
+          "title": "⚡ Silicon Valley Is Reward Hacking — Jessy Huang",
+          "description": "Watch the full show on YouTube: https://www.youtube.com/watch?v=c6005rsvdAg",
+          "url": "https://www.youtube.com/watch?v=c6005rsvdAg",
+          "published_at": "2026-12-13T22:14:15+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.youtube.com/watch?v=c6005rsvdAg"
+      }
     }
   ],
   "editions": [
