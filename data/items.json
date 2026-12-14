@@ -92136,6 +92136,34 @@
       "links": {
         "podcast": "https://www.youtube.com/watch?v=c6005rsvdAg"
       }
+    },
+    {
+      "id": "ec0955f7ece223d636f9",
+      "first_seen_at": "2026-12-14T11:17:23+00:00",
+      "status": "skipped",
+      "title": "The a16z Show: The New Theory of the Game, Reid Hoffman on Building in the AI Era",
+      "source_title": "The New Theory of the Game | Reid Hoffman on Building in the AI Era",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guest is Reid Hoffman and the hosts are Erik Torenberg and Josh Elman. None of them is on the AI Radar followed list, so the item does not qualify.",
+      "published_at": "2026-12-14T11:00:00+00:00",
+      "appearances": [
+        {
+          "id": "fdcf0fbe4a174280f559",
+          "kind": "podcast",
+          "source": "The a16z Show",
+          "family": "the a16z show",
+          "guid": "ad0335dd-1859-4f7e-840e-92baf342a303",
+          "title": "The New Theory of the Game | Reid Hoffman on Building in the AI Era",
+          "description": "AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the transformation will arrive unevenly rather than all at once.\n\nErik Torenberg and Josh Elman sit down with Hoffman to revisit what changed in AI over the past year, from the explosion of coding agents to the slower adoption of agentic workflows across the rest of the economy.\n\nThey discuss why AI-native companies may need to reinvent entire processes rather than bolt new tools onto old ones, how founders should rethink experimentation, capital, and durability, and why Hoffman believes young people opting out of AI are making a serious mistake.\n\nThe conversation also covers consumer AI, universities, China, public trust, and why Hoffman sees agency, rather than resistance to technological change, as the more useful response to the AI transition.\n\nResources:\n\nFollow Reid Hoffman on X: \nhttps://x.com/reidhoffman\n\nFollow Josh Elman on X: \nhttps://x.com/joshelman\n\nFollow Erik Torenberg on X: \nhttps://x.com/eriktorenberg\n\nStay Updated:\n\nFind a16z on YouTube: \nYouTube\n\nFind a16z on \nX\n\nFind a16z on\n LinkedIn\n\nListen to the a16z Show on \nSpotify\n\nListen to the a16z Show on \nApple Podcasts\n\nFollow our host: \nhttps://twitter.com/eriktorenberg\n\nPlease note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures.\n\nHosted by Simplecast, an AdsWizz company. See \npcm.adswizz.com\n for information about our collection and use of personal data for advertising.",
+          "url": "https://a16z.simplecast.com/episodes/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era-tZWswrYn",
+          "published_at": "2026-12-14T11:00:00+00:00",
+          "hosts": []
+        }
+      ],
+      "links": {
+        "podcast": "https://a16z.simplecast.com/episodes/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era-tZWswrYn"
+      }
     }
   ],
   "editions": [
