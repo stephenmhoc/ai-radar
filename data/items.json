@@ -92463,6 +92463,53 @@
       "links": {
         "newsletter": "https://newsletter.pragmaticengineer.com/p/exact-deepdive"
       }
+    },
+    {
+      "id": "590d989895c745a24f87",
+      "first_seen_at": "2026-12-15T22:17:20+00:00",
+      "status": "skipped",
+      "title": "How Harbor Became the Standard for AI Agent Evals",
+      "source_title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guest is Alex Shaw, cofounder of Manifest, who is not on the AI Radar list. The hosts are Alessio Fanelli and Swyx, who are also not on the list. No followed person is a guest, interviewee, or author of this item.",
+      "published_at": "2026-12-15T21:51:03+00:00",
+      "appearances": [
+        {
+          "id": "97fe1b29252dda024c03",
+          "kind": "newsletter",
+          "source": "Latent Space — Newsletter",
+          "family": "latent space",
+          "guid": "urn:latent-space:post:pod_ep_01a27bac-5d03-7344-8dac-17249e984ae7",
+          "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+          "description": "How did the team behind Terminal-Bench end up building the standard for AI agent evals?\n\nWhen we went to a Harbor meetup in February, it was standing room only. At NeurIPS, \nXiangning Lin\n, a Harbor Index contributor, pointed out that university labs were using the same tools as the frontier labs to build their own benchmarks.\n\nAlex Shaw (@alexgshaw)\n, cofounder of Manifest, the company behind Harbor, is back on the pod. He walks us through a Harbor task, from the sandbox where an agent does the work to the verifier that decides whether it passes. Our favorite failure mode came when the team asked an agent to cheat. It solved the task honestly, then pretended to cheat to satisfy the instruction.\n\nIf you can, \nwatch the annotated episode on YouTube\n to follow the live Harbor Hub demo and see the task Alex walks through.\n\nSince we recorded, Alex and his cofounders Ryan Marten and Andy Konwinski have \nannounced Manifest\n’s $60M seed round and opened Harbor Hub to everyone. Alex put Harbor at 500 trillion tokens a week during the interview. By launch, his estimate had passed 600 trillion.\n\nIn this episode\n\nFrom one model call and a diff on SWE-bench to a whole computer on Terminal-Bench\n\nHow to run hundreds of isolated trials in parallel\n\nWhat changes when the user in your eval is another model?\n\nA live walkthrough of a math task in Harbor Hub\n\nHow to catch an agent reward hacking the reward hacking check\n\nTurning “this sucks” into a rubric the next agent can use\n\nXiangning Lin’s $3K–$10K estimate for a single high-quality eval task\n\nHow to stop an expensive eval early when a model is losing\n\nWhat $400M a week in token spend measures and when to start post-training\n\nThanks to Atlassian for sponsoring this episode. Track what your coding agents did and why in \nJira\n.\n\nDisclosure\n — swyx is an angel investor in Manifest.\n\nShow notes\n\nAlex Shaw (@alexgshaw)\n\nManifest and Harbor Hub launch\n\nXiangning Lin’s NeurIPS takeaways\n\nHarbor documentation\n\nHarbor Hub\n\nOur earlier Terminal-Bench episode\n\nChapters\n\n00:00\n How Harbor became the standard for agent evals\n\n00:37\n Manifest\n\n01:20\n Evals 301\n\n01:40\n Jira by Atlassian\n\n02:33\n Alex Shaw introduces Manifest\n\n03:43\n Harbor takes off\n\n04:24\n From SWE-bench patches to terminal agents\n\n06:46\n Inside a Harbor task\n\n11:08\n Why Terminal-Bench keeps getting harder\n\n16:30\n A math task in Harbor Hub\n\n20:30\n Testing the grader by asking agents to cheat\n\n26:00\n Turning taste into a writing rubric\n\n31:00\n How teams use evals to build software\n\n34:36\n Sharing tasks and comparing runs in Harbor Hub\n\n39:39\n What makes a good eval task?\n\n42:59\n Picking a model without running every combination\n\n45:30\n Who Manifest is hiring\n\n49:00\n How the founders met\n\n53:22\n Disclosure — swyx invested in Manifest\n\n54:14\n 500T tokens a week at recording, 600T+ at launch\n\n55:13\n When to post-train",
+          "url": "https://latent.space/p/harbor/",
+          "published_at": "2026-12-15T21:51:03+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        },
+        {
+          "id": "50f214504d9000b512e0",
+          "kind": "podcast",
+          "source": "Latent Space",
+          "family": "latent space",
+          "guid": "01a27bac-5d03-711c-b979-513824f283c2",
+          "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+          "description": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin ( https://x.com/Rosierosiiiie/status/2132277375010533646 ), a Har...",
+          "url": "https://latent.space/p/harbor",
+          "published_at": "2026-12-15T21:51:03+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://latent.space/p/harbor",
+        "newsletter": "https://latent.space/p/harbor/"
+      }
     }
   ],
   "editions": [
