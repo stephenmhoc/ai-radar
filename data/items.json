@@ -92255,6 +92255,64 @@
       "links": {
         "newsletter": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/"
       }
+    },
+    {
+      "id": "a72218b9f28e203ba135",
+      "first_seen_at": "2026-12-15T11:17:19+00:00",
+      "status": "skipped",
+      "title": "AI Needs a New Capital Playbook | Alan Waxman",
+      "source_title": "AI Needs a New Capital Playbook | Alan Waxman",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guest is Sixth Street co-founder and CEO Alan Waxman, who is not on the followed list. No followed person is a guest or speaker, so the item does not qualify.",
+      "published_at": "2026-12-15T11:00:00+00:00",
+      "appearances": [
+        {
+          "id": "580df2fdd261c7641a23",
+          "kind": "podcast",
+          "source": "The a16z Show",
+          "family": "the a16z show",
+          "guid": "d26b0717-fe20-4e28-a2e1-d6f3a31d913e",
+          "title": "AI Needs a New Capital Playbook | Alan Waxman",
+          "description": "Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensity of AI is forcing Silicon Valley to rethink a playbook built for businesses where the marginal cost of adding a customer was close to zero.\n\nAlan explains how bottlenecks in power, data center construction financing, and chip financing are creating what he calls “indigestion” across the AI infrastructure buildout, including Sixth Street’s estimate that roughly $200 billion of chips are currently sitting in warehouses. They also discuss how Sixth Street evaluates opportunities across the AI stack, why Alan currently finds parts of the application layer more attractive than infrastructure credit, and what technology companies can learn from private capital about managing risk.\n\nThe conversation also covers Alan’s experience building Sixth Street, why he believes the best investment organizations are firms rather than collections of funds, and how culture, incentives, and cross-disciplinary expertise can become durable competitive advantages.\n\nResources:\n\nAlan Waxman on LinkedIn: \nhttps://www.linkedin.com/in/alan-waxman-6164191a7/\n\nFollow David Haber on X: \nhttps://x.com/dhaber\n\nLearn more about Sixth Street: \nhttps://sixthstreet.com/\n\nStay Updated:\n\nFind a16z on YouTube: \nYouTube\n\nFind a16z on \nX\n\nFind a16z on\n LinkedIn\n\nListen to the a16z Show on \nSpotify\n\nListen to the a16z Show on \nApple Podcasts\n\nFollow our host: \nhttps://twitter.com/eriktorenberg\n\nPlease note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures.\n\nHosted by Simplecast, an AdsWizz company. See \npcm.adswizz.com\n for information about our collection and use of personal data for advertising.",
+          "url": "https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J",
+          "published_at": "2026-12-15T11:00:00+00:00",
+          "hosts": []
+        }
+      ],
+      "links": {
+        "podcast": "https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J"
+      }
+    },
+    {
+      "id": "1051476cb8324573d707",
+      "first_seen_at": "2026-12-15T11:17:19+00:00",
+      "status": "deferred",
+      "title": "The Lakers RSN Deal, The MLB Lockout",
+      "source_title": "The Lakers RSN Deal, The MLB Lockout",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "Publisher notes were too sparse to summarize reliably.",
+      "published_at": "2026-12-15T11:00:00+00:00",
+      "appearances": [
+        {
+          "id": "beb9a52096b8e773a6f0",
+          "kind": "newsletter",
+          "source": "Stratechery",
+          "family": "stratechery",
+          "guid": "https://stratechery.com/?p=21736",
+          "title": "The Lakers RSN Deal, The MLB Lockout",
+          "description": "The Lakers might lose their RSN deal; the reasons explain another big sports story: the MLB lockout. Free distribution changes everything.",
+          "url": "https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/",
+          "published_at": "2026-12-15T11:00:00+00:00",
+          "hosts": [
+            "Ben Thompson"
+          ]
+        }
+      ],
+      "links": {
+        "newsletter": "https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/"
+      }
     }
   ],
   "editions": [
