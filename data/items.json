@@ -92403,6 +92403,36 @@
       "links": {
         "podcast": "https://www.lennysnewsletter.com/p/google-is-cooking"
       }
+    },
+    {
+      "id": "e9633ed409c59a0973e7",
+      "first_seen_at": "2026-12-15T16:17:21+00:00",
+      "status": "skipped",
+      "title": "Stephen Hedlund on Agentic ERP, Real-Time Books and Outcome Pricing",
+      "source_title": "The Zero-Day Close: Rillet's Stephen Hedlund on Agentic ERP, Real-Time Books & Outcome Pricing",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guest is Stephen Hedlund of Rillet, who is not on the followed list, and no followed person is named as a speaker or author in the publisher notes.",
+      "published_at": "2026-12-15T16:00:42+00:00",
+      "appearances": [
+        {
+          "id": "756c07ebc759a0466930",
+          "kind": "podcast",
+          "source": "The Cognitive Revolution",
+          "family": "the cognitive revolution",
+          "guid": "12d39272-f4a0-11f1-adf9-1f2b66ebb4b0",
+          "title": "The Zero-Day Close: Rillet's Stephen Hedlund on Agentic ERP, Real-Time Books & Outcome Pricing",
+          "description": "Stephen Hedlund, Head of Finance & Growth at Rillet, joins the show to discuss how agentic ERP architecture is modernizing corporate accounting and replacing legacy giants like SAP and NetSuite. He explains how AI agents automate transactional plumbing and cash reconciliation to achieve a zero-day month-end close and provide real-time books. As lean finance teams scale multi-billion-dollar companies, software business models are shifting away from seat-based licensing toward outcome-based pricing. With executive incentives flipped from fearing botched migrations to fearing AI inaction, Hedlund warns that businesses equipped with real-time financial insight will rapidly outpace competitors relying on legacy workflows.\n\nFor full show notes, links, and references, read the episode page:https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing/\nSponsor:\n\nTasklet: Tasklet empowers your business with AI agents that connect to your tools and automate recurring workflows with no code required. Visit https://tasklet.ai and use code cog rev for $50 in free credits\n\nCHAPTERS:\n\n(00:00) About the Episode\n\n(02:46) Legacy ERP systems\n\n(13:43) Automating finance workflows (Part 1)\n\n(18:50) Sponsor: Tasklet\n\n(20:28) Automating finance workflows (Part 2)\n\n(21:25) The zero-day close\n\n(32:57) Auditability and risk controls\n\n(37:47) Replacing legacy implementations\n\n(47:44) Agent-to-agent protocols\n\n(56:57) Outcome-based pricing models\n\n(01:04:42) Future of finance work\n\n(01:14:03) Episode Outro\n\n(01:15:48) Outro\n\nPRODUCED BY:\n\nhttps://aipodcast.ing\n\nSOCIAL LINKS:\n\nWebsite: https://www.cognitiverevolution.ai\n\nTwitter (Podcast): https://x.com/cogrev_podcast\n\nTwitter (Nathan): https://x.com/labenz\n\nLinkedIn: https://linkedin.com/in/nathanlabenz/\n\nYoutube: https://youtube.com/@CognitiveRevolutionPodcast\n\nApple: https://podcasts.apple.com/de/podcast/the-cognitive-revolution-ai-builders-researchers-and/id1669813431\n\nSpotify: https://open.spotify.com/show/6yHyok3M3BjqzR0VB5MSyk",
+          "url": "https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing/",
+          "published_at": "2026-12-15T16:00:42+00:00",
+          "hosts": [
+            "Nathan Labenz"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing/"
+      }
     }
   ],
   "editions": [
