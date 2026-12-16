@@ -92599,6 +92599,36 @@
       "links": {
         "newsletter": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/"
       }
+    },
+    {
+      "id": "f28585db69b4ea94da6f",
+      "first_seen_at": "2026-12-16T15:17:19+00:00",
+      "status": "skipped",
+      "title": "Karim Atiyeh, Ramp: Why Good Ideas Die Inside Companies",
+      "source_title": "Why Good Ideas Die Inside Companies | Karim Atiyeh, Ramp",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The speaker is Karim Atiyeh of Ramp, who is not on the followed list. No followed person appears as a guest, interviewee, or author in the publisher notes, so the item does not qualify.",
+      "published_at": "2026-12-16T14:24:00+00:00",
+      "appearances": [
+        {
+          "id": "307d7eccd02c6ea51fcd",
+          "kind": "podcast",
+          "source": "David Senra",
+          "family": "david senra",
+          "guid": "744455cc-f915-11f1-bcb5-cbac31c7a202",
+          "title": "Why Good Ideas Die Inside Companies | Karim Atiyeh, Ramp",
+          "description": "Karim Atiyeh co-founded Ramp with Eric Glyman after the two sold their first company, Paribus, to Capital One. Ramp now serves close to 100,000 businesses. While he was still CTO, Karim put marketing under engineering. He explains why he treats marketing, sales, and every other part of the company as an engineering problem, and how Ramp's engineers raised the share of time its salespeople spend with customers from 25% to 75% in the first months of 2026. He discusses why Ramp is using AI to hire more people, not fewer, why he hires leaders for pain tolerance, and why a quiet meeting worries him more than a fight. He also shares why Ramp began selling its internal AI tools, as Amazon did with AWS, and why the AI labs profit when you waste tokens. Last, Karim explains how he and Eric kept control of the company, why he shrugged off a down round, and why capital follows ambition.\n\nShow notes: https://www.davidsenra.com/episode/karim-atiyeh\n\nMade possible by\n\nRamp: https://ramp.com\n\nAppLovin: https://applovin.com/senra\n\nDeel: https://deel.com/senra\n\nChatGPT: https://chatgpt.com/get-dot\n\nChapters\n\n(00:00:00) Why Ramp's CTO took over marketing(00:08:26) \"I'm not in self-preservation mode\"(00:20:18) Using AI to hire more people, not fewer(00:26:54) If you're not fighting, you don't care(00:31:34) The one trait Karim hires for(00:37:28) Building Ramp's AWS(00:42:40) Tripling the sales team's time with customers(00:46:52) Why the AI labs won't save you tokens(00:50:25) How the founders kept control(01:04:08) Capital chases ambition(01:09:19) Taking on Brex's $300M head start\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+          "url": "https://www.davidsenra.com/episode/karim-atiyeh",
+          "published_at": "2026-12-16T14:24:00+00:00",
+          "hosts": [
+            "David Senra"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.davidsenra.com/episode/karim-atiyeh"
+      }
     }
   ],
   "editions": [
