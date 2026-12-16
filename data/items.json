@@ -92541,6 +92541,64 @@
       "links": {
         "newsletter": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/"
       }
+    },
+    {
+      "id": "791dc5bb166cef1b5eed",
+      "first_seen_at": "2026-12-16T11:17:22+00:00",
+      "status": "skipped",
+      "title": "The a16z Show — The Big Ideas Shaping 2027",
+      "source_title": "The Big Ideas Shaping 2027",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "Excluded: the speakers are 11 a16z investors and none of the notes name a followed AI Radar person as a guest, speaker, or author.",
+      "published_at": "2026-12-16T11:00:00+00:00",
+      "appearances": [
+        {
+          "id": "50a34567c2caad8070ee",
+          "kind": "podcast",
+          "source": "The a16z Show",
+          "family": "the a16z show",
+          "guid": "ebbcaf34-8df7-4833-9009-43a91b7bd650",
+          "title": "The Big Ideas Shaping 2027",
+          "description": "What happens as AI moves beyond the screen and starts learning from the physical world? In our annual Big Ideas episode, 11 a16z investors share what they’re watching in 2027, from AI-powered hardware engineering and continuously learning software to biocomputing, medical robotics, and a new approach to cybersecurity.\n\nThey explain why the next advances may depend on closing the loop between designing and doing: models that learn from manufacturing and scientific experiments, software that adapts to individual customers, robots that expand access to clinical care, and security agents that continuously test and defend increasingly autonomous systems.\n\nResources:\n\nFollow Joel de la Garza:  \nhttps://x.com/YODELAGARZA\n\nFollow Stephenie Zhang: \nhttps://x.com/steph_zhang\n\nFollow Owen Colby: \nhttps://x.com/OwenColby\n\nFollow Christian Keil — \n@pronounced_kyle\negctracker.com\n\nFollow Shangda Xu: \n@shangdaxu\nteapawt\n\nFollow Jessica Leão: \n@jesslionness\nGeneDAI\n\nFollow Lisha Li: \n@lishali88\nsotwe\n\nFollow Seema Amble: \n@seema_amble\nSnipd\n\nFollow Fabrizio Serafini:  \n@fabserafini\nTwiscan\n\nFollow Guy Wuollet: \n@guywuolletjr\nAndreessen Horowitz\n\nFollow Eva Steinman: \n@evajsteinman\nteapawt\n\nStay Updated:\n\nFind a16z on YouTube: \nYouTube\n\nFind a16z on \nX\n\nFind a16z on\n LinkedIn\n\nListen to the a16z Show on \nSpotify\n\nListen to the a16z Show on \nApple Podcasts\n\nFollow our host: \nhttps://twitter.com/eriktorenberg\n\nPlease note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures.\n\nHosted by Simplecast, an AdsWizz company. See \npcm.adswizz.com\n for information about our collection and use of personal data for advertising.",
+          "url": "https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB",
+          "published_at": "2026-12-16T11:00:00+00:00",
+          "hosts": []
+        }
+      ],
+      "links": {
+        "podcast": "https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB"
+      }
+    },
+    {
+      "id": "4cc6ef5684f2fdd2094b",
+      "first_seen_at": "2026-12-16T11:17:22+00:00",
+      "status": "deferred",
+      "title": "Skydive, The Transition Period, Claude Widgets",
+      "source_title": "Skydive, The Transition Period, Claude Widgets",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "Publisher notes were too sparse to summarize reliably.",
+      "published_at": "2026-12-16T11:00:00+00:00",
+      "appearances": [
+        {
+          "id": "0bfc9795f8b06da8fc03",
+          "kind": "newsletter",
+          "source": "Stratechery",
+          "family": "stratechery",
+          "guid": "https://stratechery.com/?p=21755",
+          "title": "Skydive, The Transition Period, Claude Widgets",
+          "description": "Skydive is impressive, but less important than it seems; Claude Widgets is more impressive strategically, and an embarrassment for Apple.",
+          "url": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
+          "published_at": "2026-12-16T11:00:00+00:00",
+          "hosts": [
+            "Ben Thompson"
+          ]
+        }
+      ],
+      "links": {
+        "newsletter": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/"
+      }
     }
   ],
   "editions": [
