@@ -92659,6 +92659,36 @@
       "links": {
         "newsletter": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones"
       }
+    },
+    {
+      "id": "fb5d4542d719a5ea4a58",
+      "first_seen_at": "2026-12-16T18:17:19+00:00",
+      "status": "skipped",
+      "title": "Jev’s Cofounder Doesn’t Hold Back on Modern AI",
+      "source_title": "Jev’s Cofounder Doesn’t Hold Back on Modern AI",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guest is Diogo Almeida, the TypeSafe AI cofounder and CEO, and the host is Dan Shipper. Neither is on the AI Radar followed list, and the notes mention no followed person as a speaker or author.",
+      "published_at": "2026-12-16T16:54:47+00:00",
+      "appearances": [
+        {
+          "id": "c0b9eaecc7b4e1dc08aa",
+          "kind": "podcast",
+          "source": "AI & I",
+          "family": "ai & i",
+          "guid": "flightcast:01M9ZQ1AJGMSXBVNVRBX0NQ057",
+          "title": "Jev’s Cofounder Doesn’t Hold Back on Modern AI",
+          "description": "Subscribe to Every (free for 14 days): https://every.to/podcast-every-offer?utm_source=podcast&utm_campaign=bau&utm_content=every-261217-the-every-podcast-ep428-shownotes\nWhy would someone who helped build ChatGPT leave OpenAI to build something completely different?\nOn this week’s episode of The Every Podcast, Dan Shipper sits down with Diogo Almeida, an early researcher in reinforcement learning from human feedback (RLHF) and the cofounder and CEO of TypeSafe AI, the company behind Jev. Almeida explains why training models to please people can make them worse at making decisions. \nThey also discuss what it would take to trust AI to run without human oversight and why Almeida is more optimistic than he once was about AI delivering on its economic promise.\nLovable lets your team build the tools it actually needs, on top of the systems you already use. Start at https://lovable.dev\nLinks to resources mentioned in the episode:\nDiogo Almeida: https://x.com/CompleteSkeptic\nTypeSafe AI: https://typesafe.ai/\nJev: https://jevai.net/\nEvery's Mini-Vibe Check, \"TypeSafe's Jev Judged Everything I've Written in 0.7 Seconds\": https://every.to/vibe-check/mini-vibe-check-typesafe-s-jev-judged-everything-i-ve-written-in-0-7-seconds\nInstructGPT paper, \"Training language models to follow instructions with human feedback\": https://arxiv.org/abs/2203.02155",
+          "url": "https://feeds.transistor.fm/how-do-you-use-chatgpt",
+          "published_at": "2026-12-16T16:54:47+00:00",
+          "hosts": [
+            "Dan Shipper"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://feeds.transistor.fm/how-do-you-use-chatgpt"
+      }
     }
   ],
   "editions": [
