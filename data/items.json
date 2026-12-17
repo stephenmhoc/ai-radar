@@ -93023,6 +93023,36 @@
       "links": {
         "podcast": "https://a16z.simplecast.com/episodes/why-venture-is-still-undersized-stepstones-brian-borton-gdHqqlCZ"
       }
+    },
+    {
+      "id": "af79e83cd395db32e843",
+      "first_seen_at": "2026-12-17T19:17:16+00:00",
+      "status": "deferred",
+      "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
+      "source_title": "The Pulse: Why did Outlook Email go down for 24 hours?",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "Publisher notes were too sparse to summarize reliably.",
+      "published_at": "2026-12-17T18:23:06+00:00",
+      "appearances": [
+        {
+          "id": "144a6df1e66317fb09c4",
+          "kind": "newsletter",
+          "source": "The Pragmatic Engineer",
+          "family": "the pragmatic engineer",
+          "guid": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+          "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
+          "description": "Before we start, an update on \nThe Pragmatic Summit\n on 10 February, in San Francisco: \nTibo Sottiaux\n (Codex), Lauren Tan (aka ‘\npoteto\n’, Grok Bot), \nNicole Forsgren\n, \nDex Horthy\n, \nHamel Husein\n and \nCharlie Cheever\n will all speak at the event:\n\nThis second Pragmatic Summit is shaping up to be even more special than the first. As well as talks, there will be round…\n\n Read more",
+          "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+          "published_at": "2026-12-17T18:23:06+00:00",
+          "hosts": [
+            "Gergely Orosz"
+          ]
+        }
+      ],
+      "links": {
+        "newsletter": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go"
+      }
     }
   ],
   "editions": [
