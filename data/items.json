@@ -92689,6 +92689,53 @@
       "links": {
         "podcast": "https://feeds.transistor.fm/how-do-you-use-chatgpt"
       }
+    },
+    {
+      "id": "b4058160285645a833e6",
+      "first_seen_at": "2026-12-17T03:17:20+00:00",
+      "status": "skipped",
+      "title": "A GPU for Biology: Adrian Veres and Sam Sinai, Dyno Therapeutics",
+      "source_title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guests are Adrian Veres and Sam Sinai of Dyno Therapeutics; neither is on the followed list (Sam Altman is a different person). No followed person speaks or writes in this item.",
+      "published_at": "2026-12-17T02:22:56+00:00",
+      "appearances": [
+        {
+          "id": "d31b8af1be8866a6f94b",
+          "kind": "newsletter",
+          "source": "Latent Space — Newsletter",
+          "family": "latent space",
+          "guid": "urn:latent-space:post:pod_ep_01a281bc-e138-73a1-b0ea-caac4bda0caf",
+          "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+          "description": "What’s the most valuable thing an AI model can do for a biologist?\n Sam Sinai has a pretty good answer. Save them an experiment.\n\nSam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a deceptively simple question. If you know which cells need a genetic medicine, how do you get it to them?\n\nAdrian compares their lab to a GPU. The interesting part of running so many experiments in parallel is what you learn from all the misses. Sam sees an alignment problem. You can get very good at predicting what happens in the lab and still be wrong about what happens in a patient.\n\nJoin Brandon Anderson and RJ Honicky for this edition of \nAI for Science\n. If you can, \nwatch the full conversation on YouTube\n for the visuals.\n\nIn this episode\n\nWhy a failed experiment can be worth more than another hit\n\nThe difference between a faster prediction and a shorter research cycle\n\nWhy Sam thinks about human relevance as an alignment problem\n\nCould Dyno solve delivery so well it puts itself out of business?\n\nWhat scientists still have to do after an agent finishes its work\n\nThe Anthropic collaboration and what a biology benchmark misses\n\nWhat “genetic agency” would mean for patients and their families\n\nShow notes\n\nAdrian Veres (@adrianveres), cofounder and Chief Scientific Officer\n\nSam Sinai (@samsinai), cofounder and Head of Machine Learning\n\nDyno Therapeutics\n\nChapters\n\n00:00\n One protein, 700 letters\n\n01:27\n Meet Adrian Veres and Sam Sinai\n\n02:01\n Can a model save you an experiment?\n\n05:30\n What a hit looks like in a sea of misses\n\n08:21\n What counts as genetic medicine?\n\n12:06\n A computer scientist’s view of gene therapy\n\n14:50\n What animal studies can tell us about humans\n\n16:25\n Sam’s alignment problem\n\n20:47\n Adrian’s GPU analogy\n\n26:50\n What would it take for Dyno to put itself out of business?\n\n29:02\n What genetic medicine can learn from surgery\n\n40:08\n Why the brain is a special case\n\n46:37\n What clinical trials can teach a model\n\n51:23\n Where foundation models fit\n\n58:39\n Working with patient families\n\n1:01:52\n Where AI agents save scientists time\n\n1:10:04\n The bitter lesson meets the lab\n\n1:11:51\n From roommates to cofounders\n\n1:30:16\n What makes a measurement trustworthy?\n\n1:36:04\n Benchmarking with Anthropic\n\n1:45:41\n What the field gets wrong about genetic medicine\n\n1:50:53\n What Sam means by genetic agency",
+          "url": "https://latent.space/p/dyno/",
+          "published_at": "2026-12-17T02:22:56+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        },
+        {
+          "id": "abbef66b4f7efbb27f1d",
+          "kind": "podcast",
+          "source": "Latent Space",
+          "family": "latent space",
+          "guid": "01a281bc-e138-7f24-b085-d6ef0c4963a5",
+          "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+          "description": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
+          "url": "https://latent.space/p/dyno",
+          "published_at": "2026-12-17T02:22:56+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://latent.space/p/dyno",
+        "newsletter": "https://latent.space/p/dyno/"
+      }
     }
   ],
   "editions": [
