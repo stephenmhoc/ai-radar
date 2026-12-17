@@ -92767,6 +92767,37 @@
       "links": {
         "newsletter": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
       }
+    },
+    {
+      "id": "38228f259a5ac3891f3f",
+      "first_seen_at": "2026-12-17T10:17:19+00:00",
+      "status": "skipped",
+      "title": "Practical AI: An AI Agent Walks Into a Bank, featuring Aser Blanco",
+      "source_title": "An AI Agent Walks Into a Bank…",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guest is Aser Blanco, NVIDIA's Global Head of Banking and Insurance, who is not on the followed list. The notes mention NVIDIA only as a company and do not show any followed person speaking or writing in this episode, so the item does not qualify.",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "appearances": [
+        {
+          "id": "4f112910641d176b0470",
+          "kind": "podcast",
+          "source": "Practical AI",
+          "family": "practical ai",
+          "guid": "5b4574ef-8303-4d79-87fd-624388b69071",
+          "title": "An AI Agent Walks Into a Bank…",
+          "description": "Chris Benson studied finance and became an engineer. Aser Blanco studied engineering and became a banker. Get the two of them together on Practical AI and, naturally, they end up talking about shoes.\n\nSpecifically, how do you give an AI agent permission to spend up to $300 on a pair of shoes and exactly $0 on anything else?\n\nAser, now NVIDIA’s Global Head of Banking and Insurance, joins Chris for a lively exploration of what he believes is the biggest transformation in banking since the industry traded paper for computers.\n\nWhat if your bank could understand your financial life well enough to design a product for an audience of one? What if everyone had access to the kind of personalized financial advice traditionally reserved for the extraordinarily wealthy? And what happens when your AI agents start negotiating with your bank’s AI agents?\n\nWhile agent-to-agent negotiation might not happen tomorrow, one major bank told Aser it estimates that AI agents already account for one in five incoming phone calls.\n\nOh, and somewhere along the way, they get into putting data centers in space.  Maybe to sell some shoes?\n\nFeaturing:\n\nAser Blanco – \nLinkedIn\n\nChris Benson – \nWebsite\n, \nLinkedIn\n, \nBluesky\n, \nGitHub\n, \nX\n\nLinks:\n\nNVIDIA\n\nSponsors:\n\nGranola: An AI-powered notepad that makes your meeting notes useful. It captures what happens in your meetings and turns it into clean, structured notes with decisions and action items pulled out and made easy to find.  You can try it totally free—head to \ngranola.ai/PRACTICALAI\n. \n\nPerplexity: Head to \nhttps://pplx.ai/practical\n to try Computer today. Most AI tools are still answering questions, while Perplexity Computer is completing full projects. \n\nResources and Events:\n\nRegister for \nupcoming webinars here\n!\n\nPrior \nWebinars from our partner Prediction Guard\n\nChris’s new book \nThe Art of Swarming\n will be published soon, written to be the seminal foundational book for the fledgling swarming industry, defining the principles and architecture that enable autonomous agentic UxS swarms with emergent distributed embodied intelligence.  You can find out more at his \nwebsite\n:  \nhttps://chrisbenson.com",
+          "url": "https://share.transistor.fm/s/687949d4",
+          "published_at": "2026-12-17T10:00:00+00:00",
+          "hosts": [
+            "Chris Benson",
+            "Daniel Whitenack"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://share.transistor.fm/s/687949d4"
+      }
     }
   ],
   "editions": [
