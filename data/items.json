@@ -92887,6 +92887,37 @@
       "links": {
         "newsletter": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/"
       }
+    },
+    {
+      "id": "1ad20b9be01bb1f5e933",
+      "first_seen_at": "2026-12-17T14:17:19+00:00",
+      "status": "skipped",
+      "title": "The State of Agent Engineering: Harrison Chase and Julia Schottenstein on LangChain's agents",
+      "source_title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The newsletter interviews Harrison Chase and Julia Schottenstein of LangChain, and neither is on the followed list. The hosts, Alessio Fanelli and Swyx, are also not on the list. No followed person is a guest, interviewee, or author.",
+      "published_at": "2026-12-17T14:07:52+00:00",
+      "appearances": [
+        {
+          "id": "5654fec6bcdb7d5e5c39",
+          "kind": "newsletter",
+          "source": "Latent Space — Newsletter",
+          "family": "latent space",
+          "guid": "urn:latent-space:post:pod_ep_01a2835b-59cc-7dc2-a1a2-5f6ea259a626",
+          "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+          "description": "Give an agent a goal. \nEliminate every bug in the codebase.\n\nIt deletes the repo. Zero bugs. How did it do?\n\nThat’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfectly good draft. You can see every document it read and every tool it called. Can you tell whether anyone published it?\n\nWe sat down with \nHarrison Chase\n and \nJulia Schottenstein\n to talk about what they’ve learned running their own agents at \nLangChain\n.\n\nWatch the annotated episode on YouTube\n for the Raven-1 demo, the Robin walkthrough and the diagrams we reference throughout the conversation.\n\nHow many agents does LangChain need?\n\nAt 29:07, Harrison tells us what happened to \nOpen SWE\n. The team calls it Robin now. It started out writing code, but once it could use the company’s tools, the team had to decide how much of the sales agent’s job it could do too.\n\nHarrison’s working theory at 34:41 is that the answer depends on \nwhether you’re there\n. When you’re at the keyboard you can give a generalist context, change direction and catch mistakes. When you’re away, you might want each job to have its own instructions and permissions.\n\nIn this episode\n\nThe agent that could eliminate every bug by deleting the repo\n\nWho sets the spending limit on an agent?\n\nHow sales reps teach an agent between calls\n\nWhen a proactive agent becomes the most annoying person in Slack\n\nHow Open SWE grew into Robin, LangChain’s internal generalist\n\nOne agent while you’re there, three specialists while you’re away?\n\nWhich corrections belong in memory and which belong in a skill?\n\nHow LangSmith Engine finds requests that keep going unanswered\n\nWhat happens when your wearable remembers a conversation I never agreed to record?\n\nThanks to \nDeepgram\n for sponsoring this episode. The offer starts at 03:52.\n\nFurther reading\n\nOur first conversation with Harrison\n\nLangChain’s Series C\n\nHow LangChain built Raven-1\n\nOpen SWE\n\nLangSmith Engine\n\nChapters\n\n00:00 Cold open\n\n00:51 LangChain’s $3B valuation and Raven-1\n\n03:52 Deepgram\n\n04:34 LangChain today\n\n07:01 Agent governance\n\n08:50 The Series C\n\n11:35 From tasks to goals\n\n15:20 Learning from feedback\n\n18:59 Zero bugs, zero code\n\n21:07 Agents in meetings\n\n22:24 The sales agent\n\n24:42 Company context\n\n29:07 Open SWE → Robin\n\n31:26 Writing with AI\n\n34:41 One generalist or three specialists?\n\n38:16 Memory and skills\n\n44:01 Where agents fail\n\n46:54 How LangSmith Engine spots recurring failures\n\n49:05 Goals and evals\n\n54:04 Unmet requests\n\n55:50 Workday and enterprise\n\n58:43 Managed agents\n\n1:03:41 Harness infrastructure\n\n1:07:48 Tools they use\n\n1:09:45 Wearable memory\n\n1:12:26 Recording and consent\n\n1:14:56 Personal agents\n\n1:17:17 What comes next?\n\n1:18:29 Closing thoughts",
+          "url": "https://latent.space/p/langchain-agents/",
+          "published_at": "2026-12-17T14:07:52+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        }
+      ],
+      "links": {
+        "newsletter": "https://latent.space/p/langchain-agents/"
+      }
     }
   ],
   "editions": [
