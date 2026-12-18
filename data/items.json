@@ -93311,6 +93311,36 @@
       "links": {
         "newsletter": "https://stratechery.com/2026/widgets-and-workbenches/"
       }
+    },
+    {
+      "id": "6b592966eab35e184c47",
+      "first_seen_at": "2026-12-18T21:17:20+00:00",
+      "status": "skipped",
+      "title": "The Cognitive Revolution: AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI?",
+      "source_title": "AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI?",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The publisher notes name guests Daniel Miessler, Zach Lloyd, Scott Stephenson, and Tim Duignan, and hosts Nathan Labenz and Prakash Narayanan. None is on the AI Radar follow list. The episode discusses Anthropic and fired OpenAI safety researchers, but no followed person is a guest, interviewee, central speaker, or author.",
+      "published_at": "2026-12-18T21:11:46+00:00",
+      "appearances": [
+        {
+          "id": "1c43b87f850f61660244",
+          "kind": "podcast",
+          "source": "The Cognitive Revolution",
+          "family": "the cognitive revolution",
+          "guid": "be4b97b0-fb19-11f1-99d8-e7201fa254d1",
+          "title": "AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI?",
+          "description": "Hosts Nathan Labenz and Prakash Narayanan examine the frontiers of autonomous agent development with guests Daniel Miessler, Zach Lloyd, Scott Stephenson, and Tim Duignan. The conversations explore how open-source personal agents, automated software factories, sub-hundred-millisecond voice systems, and chemistry-trained models are reshaping technical infrastructure. The hosts also examine Anthropic's pervasive internal agent usage and review sworn statements from three fired OpenAI safety researchers alleging compromised standards. Facing growing human dependency on these watchful networks, they weigh external counterweights ranging from adversarial auditing to a structural Glass–Steagall for AI.\n\nFor full show notes, links, and references, read the episode page:https://www.cognitiverevolution.ai/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-for-ai/\nSponsor:\n\nTasklet: Tasklet empowers your business with AI agents that connect to your tools and automate recurring workflows with no code required. Visit https://tasklet.ai and use code cog rev for $50 in free credits\n\nCHAPTERS:\n\n(00:00) Episode highlights preview\n\n(05:11) Astra and task completion (Part 1)\n\n(16:06) Sponsor: Tasklet\n\n(17:44) Astra and task completion (Part 2)\n\n(18:08) Daniel Miessler on LifeOS\n\n(28:29) Software factories and risk\n\n(38:49) Voice driven computer use\n\n(45:57) The network knows you\n\n(01:00:36) Simulating protein folding dynamics\n\n(01:09:29) Anthropic internal agent report\n\n(01:19:35) Fired OpenAI researcher statements\n\n(01:33:49) Glass–Steagall for AI\n\n(01:53:22) Episode Outro\n\n(01:55:58) Outro\n\nPRODUCED BY:\n\nhttps://aipodcast.ing\n\nSOCIAL LINKS:\n\nWebsite: https://www.cognitiverevolution.ai\n\nTwitter (Podcast): https://x.com/cogrev_podcast\n\nTwitter (Nathan): https://x.com/labenz\n\nLinkedIn: https://linkedin.com/in/nathanlabenz/\n\nYoutube: https://youtube.com/@CognitiveRevolutionPodcast\n\nApple: https://podcasts.apple.com/de/podcast/the-cognitive-revolution-ai-builders-researchers-and/id1669813431\n\nSpotify: https://open.spotify.com/show/6yHyok3M3BjqzR0VB5MSyk",
+          "url": "https://www.cognitiverevolution.ai/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-for-ai/",
+          "published_at": "2026-12-18T21:11:46+00:00",
+          "hosts": [
+            "Nathan Labenz"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.cognitiverevolution.ai/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-for-ai/"
+      }
     }
   ],
   "editions": [
