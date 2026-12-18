@@ -93203,6 +93203,53 @@
       "links": {
         "podcast": "https://www.nytimes.com/2026/12/18/podcasts/hardfork-lutnick-year-in-tech.html"
       }
+    },
+    {
+      "id": "60a550c4617f2b419051",
+      "first_seen_at": "2026-12-18T15:17:22+00:00",
+      "status": "skipped",
+      "title": "Latent Space: Dark Factories Are Total Bullshit, with Atlassian CEO Mike Cannon-Brookes",
+      "source_title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "Excluded: the guest is Atlassian CEO Mike Cannon-Brookes, who is not on the followed list. The hosts (Alessio Fanelli, Swyx) are also not followed people, and no followed person speaks or writes in this item.",
+      "published_at": "2026-12-18T15:00:00+00:00",
+      "appearances": [
+        {
+          "id": "a9230cd35fce09f6687f",
+          "kind": "newsletter",
+          "source": "Latent Space — Newsletter",
+          "family": "latent space",
+          "guid": "urn:latent-space:post:pod_ep_01a2890c-6139-769b-b5ce-acb296a5332c",
+          "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+          "description": "Would you bring an agent to a meeting or send it in your place?\n\nAtlassian co-founder and CEO Mike Cannon-Brookes (\n@mcannonbrookes\n) uses that distinction to explain the difference between pairing and delegation. If you’re both in the room, you can fill in the gaps. If you send your agent, how does it know which parts of the discussion matter to you?\n\nWatch the annotated episode on YouTube\n if you can. The \nLoom demo at 16:05\n is worth seeing.\n\nThis episode is sponsored by Atlassian.\n\nWhy rebuild a Swift app in React for a product video?\n\nImagine you’ve just finished recording a product demo. Someone wants a version in another language. Then someone wants dark mode.\n\nFor \nStory Factory\n, the team recreated Loom’s desktop interface in React. Now they can flip the interface into dark mode \nhalfway through the video\n. Mike walks swyx through how the team gets from a pull request to a demo they can edit in code.\n\nHow much of your company does an agent need to know?\n\nAt the time of recording, Mike puts Atlassian’s Teamwork Graph at \nover 250 billion objects and connections\n. One customer alone had just crossed 100 million. What should go into the context window for a single task?\n\nTake a Jira issue. Its pull requests might live in GitHub, GitLab or Bitbucket. The decision that explains the change might be buried in a document somewhere else. Mike explains how \nTeamwork Graph\n connects those pieces, and why deciding what to leave out of an agent’s context is a hard engineering problem.\n\nAlso in the episode\n\nHow a bootstrapped software company explained its funding to Silicon Valley\n\nFour ways to work with an agent in a room full of people\n\nWhat comes after prompts, harnesses and loops\n\nWhy the share of code written by AI and the share that survives can move in opposite directions\n\nWho gets to estimate story points when you pay by the point?\n\nWhat the best wizards bring back to the town square\n\nWhich changes can safely skip human review?\n\nThe overnight agent run that prompted a message from the CTO\n\nWhy a browser needs a Linux VM to play tic-tac-toe\n\nChapters\n\n00:00 Cold open\n\n00:57 Covering Atlassian’s IPO\n\n03:31 Why the ticker is TEAM\n\n07:37 Pairing, delegation and autonomy\n\n09:30 From AI novice to AI native\n\n11:00 From prompts to software factories\n\n13:03 Building Story Factory\n\n15:12 From PRs to programmable assets\n\n16:05 The Loom demo and the Swift replica\n\n19:31 Why Atlassian started building Teamwork Graph\n\n23:12 How much context does a task need?\n\n25:26 Turning sessions into memories\n\n27:29 Beyond token leaderboards\n\n30:30 Comparing teams and companies\n\n32:52 How much AI code survives?\n\n37:01 Code review and the cost of output\n\n38:19 Paying by the story point\n\n40:52 The wizard tower\n\n42:19 The No AI Slop Manifesto\n\n45:18 A living software factory\n\n49:37 A costly overnight run\n\n51:20 The Browser Company, Arc and Dia\n\n54:29 Closing thoughts\n\nFurther reading\n\nTeamwork Graph CLI\n\nAtlassian AI SDLC Index\n\nDX’s April–October 2026 analysis\n\nNo AI Slop Manifesto\n\nAgile Manifesto\n\nThe Browser Company joins Atlassian\n\nDia",
+          "url": "https://latent.space/p/atlassian/",
+          "published_at": "2026-12-18T15:00:00+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        },
+        {
+          "id": "95f693eda76d546919c8",
+          "kind": "podcast",
+          "source": "Latent Space",
+          "family": "latent space",
+          "guid": "01a2890c-6139-7204-a422-e9326d03a2f4",
+          "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+          "description": "Would you bring an agent to a meeting or send it in your place? Atlassian co-founder and CEO Mike Cannon-Brookes (@mcannonbrookes ( https://x.com/mcannonbrookes )) uses that distinction to explain the difference between pairing and delegation. If you’...",
+          "url": "https://latent.space/p/atlassian",
+          "published_at": "2026-12-18T15:00:00+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://latent.space/p/atlassian",
+        "newsletter": "https://latent.space/p/atlassian/"
+      }
     }
   ],
   "editions": [
