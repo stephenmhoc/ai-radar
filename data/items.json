@@ -93053,6 +93053,36 @@
       "links": {
         "newsletter": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go"
       }
+    },
+    {
+      "id": "94565413f97d1653dc72",
+      "first_seen_at": "2026-12-18T00:17:42+00:00",
+      "status": "skipped",
+      "title": "Relentless: The $500 Billion Satellite Problem with John Gedmark, Astranis",
+      "source_title": "The $500 Billion Satellite Problem | John Gedmark, Astranis",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The publisher notes name John Gedmark of Astranis as the guest and describe a satellite-replacement concern, but no followed person is identified as a guest, speaker, or author, so the item does not qualify.",
+      "published_at": "2026-12-17T23:00:21+00:00",
+      "appearances": [
+        {
+          "id": "3c21e82e8d043b10e271",
+          "kind": "podcast",
+          "source": "Relentless",
+          "family": "relentless",
+          "guid": "85afd5c2-2e04-4f7a-9591-3b0d5a817817",
+          "title": "The $500 Billion Satellite Problem | John Gedmark, Astranis",
+          "description": "China recently began threatening US satellites and the US doesn't currently have the ability to rapidly replace satellites in GEO (22,000 miles up) which leaves us in a precarious position.",
+          "url": "https://podcasters.spotify.com/pod/show/ti-morse/episodes/The-500-Billion-Satellite-Problem--John-Gedmark--Astranis-e3ufg8s",
+          "published_at": "2026-12-17T23:00:21+00:00",
+          "hosts": [
+            "Ti Morse"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://podcasters.spotify.com/pod/show/ti-morse/episodes/The-500-Billion-Satellite-Problem--John-Gedmark--Astranis-e3ufg8s"
+      }
     }
   ],
   "editions": [
