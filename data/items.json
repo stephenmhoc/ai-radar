@@ -93400,6 +93400,36 @@
       "links": {
         "podcast": "https://a16z.simplecast.com/episodes/martin-casado-go-find-the-frontier-dialectic-kUNKUC1g"
       }
+    },
+    {
+      "id": "aa13eea9067d127316a8",
+      "first_seen_at": "2026-12-19T15:17:17+00:00",
+      "status": "deferred",
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "source_title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "Publisher notes were too sparse to summarize reliably.",
+      "published_at": "2026-12-19T14:24:43+00:00",
+      "appearances": [
+        {
+          "id": "a29bad66c5b1afcdb722",
+          "kind": "newsletter",
+          "source": "Interconnects",
+          "family": "interconnects",
+          "guid": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+          "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+          "description": "Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, \nexpanding on their safeguards on AI research\n. This is a major step in the story we’ve seen unfold this year in Anthropic’s attempts to control knowledge at the frontier of AI. We’ll walk through the post, and its inferred world model for the future, which is…\n\n Read more",
+          "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+          "published_at": "2026-12-19T14:24:43+00:00",
+          "hosts": [
+            "Nathan Lambert"
+          ]
+        }
+      ],
+      "links": {
+        "newsletter": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+      }
     }
   ],
   "editions": [
