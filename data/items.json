@@ -93460,6 +93460,36 @@
       "links": {
         "newsletter": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias"
       }
+    },
+    {
+      "id": "5189b3e2bc49247808b4",
+      "first_seen_at": "2026-12-20T09:17:16+00:00",
+      "status": "skipped",
+      "title": "Inside the Mind of MrBeast",
+      "source_title": "Inside the Mind of MrBeast",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The episode features MrBeast (Jimmy Donaldson) as the subject and speaker, and host David Senra narrates. MrBeast is not on the followed list, and no followed person is a guest or speaker.",
+      "published_at": "2026-12-20T09:00:00+00:00",
+      "appearances": [
+        {
+          "id": "ffb897706a77d99c41d5",
+          "kind": "podcast",
+          "source": "David Senra",
+          "family": "david senra",
+          "guid": "fe6c12ec-fc14-11f1-998a-33ba94c28994",
+          "title": "Inside the Mind of MrBeast",
+          "description": "Jimmy Donaldson, known as MrBeast, started making YouTube videos at 11. His main channel now reaches about 900 million people every 90 days, and his holding company, Beast Industries, employs 750 people. The episode was recorded inside the city Jimmy built in Greenville, North Carolina, to film season three of Beast Games. Jimmy explains why he records contestants with more than 1,000 cameras, what he learned from Walt Disney, and why he built Beast Land, a theme park where visitors compete. He describes how AI frees his team for creative work, why he will not make AI-generated videos, and why he records viewers' faces as they watch. He recounts three years spent removing child labor from his cacao supply chain in Ghana and Côte d'Ivoire, his late-night tours of Walmart, and the CEO hire that returned him to storytelling. Finally, he explains how he \"clones\" his best people, why only love for the work carries a founder through the first decade, and why each founder must find a way of working that fits.\n\nShow notes: https://www.davidsenra.com/episode/mrbeast\n\nJoin newsletter: https://www.davidsenra.com/newsletter\n\nMade possible by\n\nRamp: https://ramp.com\n\nAppLovin: https://applovin.com/senra\n\nWorkOS: https://workos.com\n\nDeel: https://deel.com/senra\n\nChapters\n\n(00:00:00) Building an entire city to film Beast Games\n\n(00:03:15) Filming with more than 1,000 cameras\n\n(00:09:31) Lessons from Walt Disney and the vision for Beast Land\n\n(00:18:10) Using AI in the business, but never for AI-generated videos\n\n(00:24:25) Recording viewers' faces as they watch his videos\n\n(00:33:01) Three years getting child labor out of the chocolate supply chain\n\n(00:41:16) \"That's rookie numbers.\" Walking Walmart after hours\n\n(00:44:09) Why you have to love what you do to survive the first decade\n\n(00:51:24) Hiring a CEO to free up time for storytelling\n\n(00:57:02) Cloning his best people\n\n(00:59:05) Training 1,000 employees with AI\n\n(01:08:29) There's no one right way to work\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+          "url": "https://www.davidsenra.com/episode/mrbeast",
+          "published_at": "2026-12-20T09:00:00+00:00",
+          "hosts": [
+            "David Senra"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.davidsenra.com/episode/mrbeast"
+      }
     }
   ],
   "editions": [
