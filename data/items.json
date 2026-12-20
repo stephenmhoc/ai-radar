@@ -93518,6 +93518,36 @@
       "links": {
         "podcast": "https://a16z.simplecast.com/episodes/the-path-to-agi-runs-through-the-enterprise-openais-ronnie-chatterji-ZBb0ha0m"
       }
+    },
+    {
+      "id": "5572db7f3c107d6e252f",
+      "first_seen_at": "2026-12-20T23:17:25+00:00",
+      "status": "published",
+      "title": "Lex Fridman Podcast #507: Anthropic, Claude, Claude Code, AI Agents and the Future of Programming",
+      "source_title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+      "short_summary": "Lex Fridman Podcast episode #507 features Boris Cherny, creator and lead of Claude Code at Anthropic, with Katelyn Lesse, who leads Claude platform engineering. The conversation covers Claude, Claude Code, AI agents, and the future of programming.",
+      "long_summary": "This Lex Fridman Podcast episode, number 507, is a long-form interview with guests Boris Cherny and Katelyn Lesse. The publisher notes identify Cherny as the creator and lead of Claude Code at Anthropic, and Lesse as the leader of Claude platform engineering at Anthropic. The episode's title and outline indicate it covers Anthropic, Claude, Claude Code, and AI agents. The outline lists topics including the engineering behind Claude and Claude Code, the claim that Claude writes 100% of Claude Code, and strategies for working with Claude. It also covers productivity gains of 10x to 100x in programming, multi-agent AI systems, and The Bitter Lesson. Further segments address hiring engineers, comparisons with competitors, AI swarms, and the effects of AI on jobs and meaning. The outline closes with harness engineering and the nature of intelligence.",
+      "reason": "Followed person Boris Cherny is a guest of this long-form podcast episode, and the title and notes describe his discussion of Claude Code and related topics.",
+      "published_at": "2026-12-20T22:41:25+00:00",
+      "appearances": [
+        {
+          "id": "c4185e11aaf6851617e2",
+          "kind": "podcast",
+          "source": "Lex Fridman Podcast",
+          "family": "lex fridman podcast",
+          "guid": "https://lexfridman.com/?p=7849",
+          "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+          "description": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.\n\nThank you for listening ❤ Check out our sponsors: \nhttps://lexfridman.com/sponsors/ep507-sc\n\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\n\nTranscript:\n\nhttps://lexfridman.com/boris-cherny-katelyn-lesse-transcript\n\nCONTACT LEX:\n\nFeedback\n – give feedback to Lex: \nhttps://lexfridman.com/survey\n\nAMA\n – submit questions, videos or call-in: \nhttps://lexfridman.com/ama\n\nHiring\n – join our team: \nhttps://lexfridman.com/hiring\n\nOther\n – other ways to get in touch: \nhttps://lexfridman.com/contact\n\nEPISODE LINKS:\n\nBoris’s X: \nhttps://x.com/bcherny\n\nKatelyn’s X: \nhttps://x.com/katelyn_lesse\n\nBoris’s Website: \nhttps://borischerny.com/\n\nKatelyn’s Website: \nhttps://katelynlesse.com\n\nClaude: \nhttps://claude.ai\n\nClaude Code: \nhttps://claude.com/product/claude-code\n\nAnthropic: \nhttps://anthropic.com\n\nSPONSORS:\n\nTo support this podcast, check out our sponsors & get discounts:\n\nCrosby:\n AI law firm for commercial contracts.\n\nGo to \nhttps://crosby.ai/lex\n\nShop:\n Turns any AI agent into your personal shopper.\n\nGo to \nhttps://shop.md/lex\n\nLMNT:\n Zero-sugar electrolyte drink mix.\n\nGo to \nhttps://drinklmnt.com/lex\n\nNetSuite:\n Business management software.\n\nGo to \nhttps://netsuite.ai/lex\n\nPlaud:\n AI-powered note-taking devices and software.\n\nGo to \nhttps://plaud.ai/lex\n\nHiggsfield AI:\n AI-based video generation, filmmaking, and creative studio.\n\nGo to \nhttps://higgsfield.ai\n\nPerplexity:\n AI-powered answer engine.\n\nGo to \nhttps://perplexity.ai/\n\nOUTLINE:\n\n(00:00) – Introduction\n\n(03:04) – Sponsors, Comments, and Reflections\n\n(09:50) – Engineering behind Claude & Claude Code\n\n(11:19) – Claude writes 100% of Claude Code\n\n(25:00) – Strategies of working with Claude\n\n(35:46) – 10x to 100x programming productivity gains\n\n(1:01:24) – Multi-agent AI systems\n\n(1:14:03) – The Bitter Lesson\n\n(1:26:00) – Hiring engineers and advice for young people\n\n(1:31:57) – Claude vs competition\n\n(1:49:45) – AI swarms\n\n(1:59:22) – AI effect on jobs and meaning\n\n(2:09:40) – Harness engineering\n\n(2:29:39) – Nature of intelligence\n\nPODCAST LINKS:\n\n– Podcast Website: \nhttps://lexfridman.com/podcast\n\n– Apple Podcasts: \nhttps://apple.co/2lwqZIr\n\n– Spotify: \nhttps://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL\n\n– RSS: \nhttps://lexfridman.com/feed/podcast/\n\n– Podcast Playlist: \nhttps://www.youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4\n\n– Clips Channel: \nhttps://www.youtube.com/lexclips",
+          "url": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
+          "published_at": "2026-12-20T22:41:25+00:00",
+          "hosts": [
+            "Lex Fridman"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse"
+      }
     }
   ],
   "editions": [
