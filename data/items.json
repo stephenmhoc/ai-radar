@@ -93606,6 +93606,53 @@
       "links": {
         "newsletter": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/"
       }
+    },
+    {
+      "id": "84680392e1254b35a713",
+      "first_seen_at": "2026-12-21T16:17:20+00:00",
+      "status": "skipped",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "source_title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guest is Jared Friedman, a Y Combinator partner who is not on the followed list. The hosts and listed authors (Alessio Fanelli, Swyx, Basil Chatha) are also not followed, so no followed person speaks or writes in this item.",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "appearances": [
+        {
+          "id": "5b8162b4bee622bdd2d0",
+          "kind": "newsletter",
+          "source": "Latent Space — Newsletter",
+          "family": "latent space",
+          "guid": "urn:latent-space:post:pod_ep_01a298e4-0569-7131-9ab3-9186861ac98a",
+          "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+          "description": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders.\n\nWatch the full conversation on YouTube.\n\nIn this episode\n\nWhy YC’s codebase blew past 4 million lines\n\nHow Bookface evolved into a suite of software for founders\n\nMost YC partners are writing code again\n\nYC becoming an early customer of its own startups\n\nBuilding AI avatars of YC partners\n\nGPU access for YC startups and data centers in space\n\nHow founders can go from zero to $2M ARR during a YC batch\n\nWhy founders can now pivot several times in one batch\n\nHard tech’s growing share of YC startups\n\nChapters\n\n0:00 Cold open\n\n0:48 Introducing Jared Friedman\n\n1:45 The viral YC codebase chart\n\n4:49 How YC built its internal software\n\n6:03 Inside Bookface\n\n12:43 Software tools for founders\n\n17:28 YC partners writing code\n\n20:57 YC as a customer\n\n24:38 AI avatars of YC partners\n\n36:37 GPU access\n\n43:19 StarCloud\n\n46:10 AI-native startup batches\n\n49:11 Faster pivots\n\n57:48 Agent Phone\n\n1:01:46 Hard tech’s rise\n\nJared Friedman\n · \nY Combinator",
+          "url": "https://latent.space/p/yc-ai/",
+          "published_at": "2026-12-21T16:00:00+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        },
+        {
+          "id": "fda339bcd824f131649d",
+          "kind": "podcast",
+          "source": "Latent Space",
+          "family": "latent space",
+          "guid": "01a298e4-0569-7497-a487-d4a00115cc84",
+          "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+          "description": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders.\n\nWatch the full conversation on YouTube.\n\nIn this episode\n\nWhy YC’s codebase blew past 4 million lines\n\nHow Bookface evolved into a suite of software for founders\n\nMost YC partners are writing code again\n\nYC becoming an early customer of its own startups\n\nBuilding AI avatars of YC partners\n\nGPU access for YC startups and data centers in space\n\nHow founders can go from zero to $2M ARR during a YC batch\n\nWhy founders can now pivot several times in one batch\n\nHard tech’s growing share of YC startups\n\nChapters\n\n0:00 Cold open\n\n0:48 Introducing Jared Friedman\n\n1:45 The viral YC codebase chart\n\n4:49 How YC built its internal software\n\n6:03 Inside Bookface\n\n12:43 Software tools for founders\n\n17:28 YC partners writing code\n\n20:57 YC as a customer\n\n24:38 AI avatars of YC partners\n\n36:37 GPU access\n\n43:19 StarCloud\n\n46:10 AI-native startup batches\n\n49:11 Faster pivots\n\n57:48 Agent Phone\n\n1:01:46 Hard tech’s rise\n\nJared Friedman\n · \nY Combinator",
+          "url": "https://latent.space/p/yc-ai",
+          "published_at": "2026-12-21T16:00:00+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://latent.space/p/yc-ai",
+        "newsletter": "https://latent.space/p/yc-ai/"
+      }
     }
   ],
   "editions": [
