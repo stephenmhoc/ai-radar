@@ -6,7 +6,14 @@
     <description>Noteworthy AI conversations and writing, summarized from publisher notes.</description>
     <language>en-us</language>
     <atom:link href="https://ai-radar.merimerimeri.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>AI Radar — Sunday, December 20, 2026 (1 item)</title>
+      <link>https://ai-radar.merimerimeri.com/archive</link>
+      <guid isPermaLink="false">ai-radar:edition:2026-12-20</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>&lt;h3&gt;&lt;a href="https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=boris-cherny-katelyn-lesse"&gt;Lex Fridman Podcast #507: Anthropic, Claude, Claude Code, AI Agents and the Future of Programming — Lex Fridman Podcast&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;This Lex Fridman Podcast episode, number 507, is a long-form interview with guests Boris Cherny and Katelyn Lesse. The publisher notes identify Cherny as the creator and lead of Claude Code at Anthropic, and Lesse as the leader of Claude platform engineering at Anthropic. The episode&amp;#x27;s title and outline indicate it covers Anthropic, Claude, Claude Code, and AI agents. The outline lists topics including the engineering behind Claude and Claude Code, the claim that Claude writes 100% of Claude Code, and strategies for working with Claude. It also covers productivity gains of 10x to 100x in programming, multi-agent AI systems, and The Bitter Lesson. Further segments address hiring engineers, comparisons with competitors, AI swarms, and the effects of AI on jobs and meaning. The outline closes with harness engineering and the nature of intelligence.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sources&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Podcast · Lex Fridman Podcast&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;Episode:&lt;/strong&gt; &lt;a href="https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign=boris-cherny-katelyn-lesse"&gt;#507 – Anthropic, Claude, Claude Code, AI Agents &amp;amp; the Future of Programming&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>AI Radar — Sunday, December 6, 2026 (1 item)</title>
       <link>https://ai-radar.merimerimeri.com/days/2026-12-06</link>
