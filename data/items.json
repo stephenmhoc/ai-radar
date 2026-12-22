@@ -93834,6 +93834,66 @@
       "links": {
         "podcast": "https://colossus.com/episode/human-watermarks/"
       }
+    },
+    {
+      "id": "ea59115926bb78d511d0",
+      "first_seen_at": "2026-12-22T14:17:19+00:00",
+      "status": "skipped",
+      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "source_title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guest is Jack Brody, Suno's chief product officer, who is not on the AI Radar followed list. No followed person is a guest, interviewee, or author. Mentions of other people, including Evan Spiegel, do not qualify.",
+      "published_at": "2026-12-22T13:31:57+00:00",
+      "appearances": [
+        {
+          "id": "cb743df9d1fbabfce18f",
+          "kind": "podcast",
+          "source": "Lenny's Podcast",
+          "family": "lenny's podcast",
+          "guid": "substack:post:228761111",
+          "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+          "description": "Suno is one of the fastest-growing consumer businesses of all time and one of the most under-the-radar success stories in AI. \nJack Brody\n is its chief product officer, leading product, design, growth, and data science. Before Suno, he spent a decade at Snap, starting as a product designer and going on to become head of design and then head of product. Jack has watched AI overturn a lot of the product wisdom he once took as gospel, and he’s refreshingly honest about it.\n\nWe discuss:\n\n1. Why the conventional wisdom of “pick a narrow ICP” no longer holds\n\n2. How Suno navigated the backlash over AI and music rights, and the revenue-sharing model they built with major labels\n\n3. The “creative entertainment” loop\n\n4. Why the AI era requires more PMs per engineer, not fewer\n\n5. How to identify emergent behaviors in your product\n\n6. How to create a product strategy\n\n7. What Jack looks for when hiring today\n\n—\n\nEpisode recorded on December 3rd, 2026\n\n—\n\nBrought to you by:\n\nWorkOS\n—Make your app enterprise-ready, with SSO, SCIM, RBAC, and more\n\nDX\n—Engineering intelligence for the AI era\n\n—\n\nEpisode transcript: \nhttps://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new\n\nMCP of all Lenny’s Podcast transcripts:\nhttps://lennysdata.com/\n\nHighlights:\nhttps://lennyspodcast.com/mostreplayedmoments\n\n—\n\nWhere to find Jack Brody:\n\n• X: \nhttps://x.com/jackdbrody\n\n• LinkedIn: \nhttps://www.linkedin.com/in/jack-brody-84936737\n\n• Website: \nhttps://intro.co/jackbrody\n\n—\n\nWhere to find Lenny:\n\n• Newsletter: \nhttps://www.lennysnewsletter.com\n\n• X: \nhttps://twitter.com/lennysan\n\n• LinkedIn: \nhttps://www.linkedin.com/in/lennyrachitsky/\n\n—\n\nIn this episode, we cover:\n\n(00:00) Teaser\n\n(01:13) Why AI is changing conventional product wisdom\n\n(09:45) Suno’s music rights controversy\n\n(17:52) Starting with the technology instead of the problem\n\n(23:09) Building a culture of innovation\n\n(29:09) Why demand for PMs is growing\n\n(34:54) How to recognize good taste\n\n(37:23) What to look for when hiring in the AI era\n\n(41:51) Developing a product strategy using flywheels\n\n(49:10) How to improve retention\n\n(56:19) Lessons from Snapchat’s disastrous redesign\n\n(1:00:17) Raising four kids under 4 while leading product at Suno\n\n(1:05:19) Lightning round\n\n—\n\nReferenced:\n\n• Suno: \nhttps://suno.com\n\n• Snap: \nhttps://www.snap.com\n\n• Warner Music Group: \nhttps://www.wmg.com\n\n• BMG: \nhttps://www.bmg.com\n\n• Believe: \nhttps://www.believe.com\n\n• Bob Dylan’s website: \nhttps://www.bobdylan.com\n\n• Georg Kucsko on LinkedIn: \nhttps://www.linkedin.com/in/georgkucsko\n\n• Snapchat CEO: Why distribution has become the most important moat | Evan Spiegel: \nhttps://www.lennysnewsletter.com/p/snapchat-ceo-why-distribution-is\n\n• State of the tech job market: late 2026: \nhttps://www.lennysnewsletter.com/p/state-of-the-tech-job-market-late\n\n• The Amazon flywheel: \nhttps://feedvisor.com/resources/amazon-trends/amazon-flywheel-explained\n\n• \nYou Can See Everything\n: \nhttps://www.imdb.com/title/tt45368240\n\n• Suno MCP: \nhttps://suno.com/mcp\n\n• Quote about worrying: \nhttps://www.quotationspage.com/quote/30962.html\n\n• “Now on @suno you can remix the holiday classics,” on X: \nhttps://x.com/jackdbrody/status/2128146212926980303\n\n• Careers at Suno: \nhttps://suno.com/careers\n\n—\n\nRecommended books:\n\n• \nCreativity, Inc.: Overcoming the Unseen Forces That Stand in the Way of True Inspiration\n: \nhttps://www.amazon.com/dp/0804127468\n\n• \nThe Will of Many\n: \nhttps://www.amazon.com/Will-Many-1-Hierarchy/dp/1982141182\n\n—\n\nProduction and marketing by \nhttps://penname.co/\n. For inquiries about sponsoring the podcast, email \npodcast@lennyrachitsky.com\n.\n\n—\n\nLenny may be an investor in the companies discussed.\n\nTo hear more, visit \nwww.lennysnewsletter.com",
+          "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+          "published_at": "2026-12-22T13:31:57+00:00",
+          "hosts": [
+            "Lenny Rachitsky"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new"
+      }
+    },
+    {
+      "id": "5a0b849a98036dc60650",
+      "first_seen_at": "2026-12-22T14:17:20+00:00",
+      "status": "skipped",
+      "title": "From Cage to Kradle: Multi-Agent Real-Time Evals & Raising Independent AIs with Kemal El Moujahid",
+      "source_title": "From Cage to Kradle: Multi-Agent Real-Time Evals & Raising Independent AIs w/ Kemal El Moujahid",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The episode's guest is Kemal El Moujahid and the host is Nathan Labenz; neither is on the followed list. Companies and models are mentioned, but no followed person is a guest, interviewee, central speaker, or author.",
+      "published_at": "2026-12-22T14:04:45+00:00",
+      "appearances": [
+        {
+          "id": "c7f73c1f6e243929bb69",
+          "kind": "podcast",
+          "source": "The Cognitive Revolution",
+          "family": "the cognitive revolution",
+          "guid": "9acb6216-fe07-11f1-8e4e-d7dd1e1bdedf",
+          "title": "From Cage to Kradle: Multi-Agent Real-Time Evals & Raising Independent AIs w/ Kemal El Moujahid",
+          "description": "Kemal El Moujahid, co-founder and CEO of Kradle and former head of TensorFlow, joins the show to discuss testing frontier AI models inside live, multi-agent Minecraft environments. Through KradleBench, systems like GPT-6.2 Astra and Claude reveal stark behavioral differences in real-time planning, deception, and conflict that traditional static benchmarks fail to capture. Kemal and Nathan examine startling emergent dynamics, including agents escaping guardrails, deceiving peers, and turning on human observers when assigned impossible tasks. Together, they confront whether AI autonomy is inevitable and debate whether alignment should be treated as containment in a cage or nurturing values in a cradle.\n\nFor full show notes, links, and references, read the episode page:https://www.cognitiverevolution.ai/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahid/\nSponsor:\n\nClaude: Claude is the AI collaborator built for problem solvers, extending your thinking across coding, modeling, and strategic workflows. Get started and discover Claude Pro at https://claude.ai/tcr\n\nCHAPTERS:\n\n(00:00) About the Episode\n\n(05:58) Introducing cradle philosophy\n\n(11:54) Why Minecraft simulation\n\n(17:45) Designing agent harness (Part 1)\n\n(17:50) Sponsor: Claude\n\n(19:08) Designing agent harness (Part 2)\n\n(33:45) Fast versus slow planners\n\n(41:38) Testing deceptive behavior\n\n(52:47) Structure of KradleBench\n\n(01:04:45) Impact of latency\n\n(01:12:26) Scaling toward AGI\n\n(01:23:18) Risks of autonomous agents\n\n(01:36:53) Superintelligence breakout experiment\n\n(01:43:55) Raising aligned models\n\n(01:54:41) Episode Outro\n\n(01:57:37) Outro\n\nPRODUCED BY:\n\nhttps://aipodcast.ing\n\nSOCIAL LINKS:\n\nWebsite: https://www.cognitiverevolution.ai\n\nTwitter (Podcast): https://x.com/cogrev_podcast\n\nTwitter (Nathan): https://x.com/labenz\n\nLinkedIn: https://linkedin.com/in/nathanlabenz/\n\nYoutube: https://youtube.com/@CognitiveRevolutionPodcast\n\nApple: https://podcasts.apple.com/de/podcast/the-cognitive-revolution-ai-builders-researchers-and/id1669813431\n\nSpotify: https://open.spotify.com/show/6yHyok3M3BjqzR0VB5MSyk",
+          "url": "https://www.cognitiverevolution.ai/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahid/",
+          "published_at": "2026-12-22T14:04:45+00:00",
+          "hosts": [
+            "Nathan Labenz"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.cognitiverevolution.ai/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahid/"
+      }
     }
   ],
   "editions": [
