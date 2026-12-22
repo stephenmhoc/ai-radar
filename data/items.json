@@ -93745,6 +93745,65 @@
       "links": {
         "newsletter": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
       }
+    },
+    {
+      "id": "33a6c6bc39121549d1e2",
+      "first_seen_at": "2026-12-22T11:17:21+00:00",
+      "status": "published",
+      "title": "No Priors: A Conversation with Jensen Huang on Rebuilding Trust Through Action",
+      "source_title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+      "short_summary": "In this No Priors special episode, NVIDIA CEO Jensen Huang discusses his return to leadership, NVIDIA's next chapter, and what it will take for America to win the AI race. Hosts Sarah Guo and Gavin Baker join the conversation.",
+      "long_summary": "This special No Priors episode features NVIDIA founder, president and CEO Jensen Huang as the guest, alongside hosts Sarah Guo and Gavin Baker. Huang explains his view that AI is an industrial revolution rather than just a technology shift, and argues that America needs to lead across the full AI stack, from chips and data centers to models, energy, and manufacturing. The notes say he discusses NVIDIA's plan to retain ownership of its computing infrastructure throughout the supply chain and how this could create a large recurring revenue business. He also covers the company's national security steps, the role of open-source models in AI cybersecurity, and how specialized AI could help every American company become an intelligence company. Finally, Huang addresses NVIDIA's management team, succession planning, and his personal lessons.",
+      "reason": "Jensen Huang is the named guest and speaks in his own words and ideas throughout the episode, so the item qualifies.",
+      "published_at": "2026-12-22T11:00:00+00:00",
+      "appearances": [
+        {
+          "id": "2c3f2a9e78bfc0cb1f49",
+          "kind": "podcast",
+          "source": "No Priors",
+          "family": "no priors",
+          "guid": "48a0b2ba-fd90-11f1-bf7a-432fe7120438",
+          "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+          "description": "NVIDIA’s next chapter could reshape not just AI, but America’s economy, national security, and the future of the company itself. In this special episode of No Priors, Sarah Guo and Gavin Baker are joined by Jensen Huang, Founder, President and CEO of NVIDIA to speak about his return to leadership, NVIDIA’s next chapter, and what it will take for America to win the AI race. \n\nJensen explains why AI is an industrial revolution, not just a technology shift, and why America needs to lead across the entire AI stack, from chips and data centers to models, energy, and manufacturing. He discusses NVIDIA’s plans to retain ownership of its computing infrastructure throughout the supply chain, how this could create one of the world’s largest recurring revenue businesses, and the critical steps NVIDIA is taking for national security. They also talk about why open-source models are essential for cybersecurity, and how specialized AI could help every American company become an intelligence company. Finally, Jensen explains NVIDIA’s management team, its approach to succession planning, and his own personal lessons.  \n\nSign up for new podcasts every week. Email feedback to show@no-priors.com\n\nFollow us on Twitter: @NoPriorsPod | @Saranormous | @GavinSBaker | @JensenHuang | @nvidia \n\nChapters:\n\n00:00 - Jensen Huang Introduction\n\n00:45 - Jensen's Return and Personal Reflections\n\n02:05 - Winning the AI Race\n\n04:10 - AI and Reshaping of the Economy \n\n06:10 - NVIDIA and American National Security\n\n08:15 - A New Business Model \n\n11:13 - NVIDIA as a Critical Infrastructure Company\n\n12:48 - Rebuilding Trust and Compliance\n\n17:30 - Open Source and AI Cybersecurity\n\n19:51 - NVIDIA's Open Source Strategy\n\n22:06 - Building Specialized Intelligence\n\n23:30 - NVIDIA's Leadership Architecture\n\n27:30 - Succession Planning and the Next CEO\n\n32:20 - How NVIDIA's 60-Person Management Team Works\n\n34:45 - Empowerment Through Transparency\n\n36:37 - Jensen's Next Chapter and NVIDIA's Future\n\n39:16 - Conclusion",
+          "url": "https://feeds.megaphone.fm/nopriors",
+          "published_at": "2026-12-22T11:00:00+00:00",
+          "hosts": [
+            "Sarah Guo",
+            "Elad Gil"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://feeds.megaphone.fm/nopriors"
+      }
+    },
+    {
+      "id": "578ca9f0009afa25bdbf",
+      "first_seen_at": "2026-12-22T11:17:23+00:00",
+      "status": "skipped",
+      "title": "Gemini Is at the Frontier. Now Comes the Product Race.",
+      "source_title": "Gemini Is at the Frontier. Now Comes the Product Race.",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guests are Logan Kilpatrick and Melvin Johnson of Google DeepMind, and the hosts are Anish Acharya and Alex Immerman of a16z. None of them is on the AI Radar follow list, so the item does not qualify.",
+      "published_at": "2026-12-22T11:00:00+00:00",
+      "appearances": [
+        {
+          "id": "100fedeee9243eddfbf7",
+          "kind": "podcast",
+          "source": "The a16z Show",
+          "family": "the a16z show",
+          "guid": "f5672811-08f1-4aa9-99cd-fe7dd359658e",
+          "title": "Gemini Is at the Frontier. Now Comes the Product Race.",
+          "description": "Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster model iteration, the gap between model and product velocity, and what makes AI agents trustworthy enough to act on our behalf. They also cover general versus specialized agents, agent swarms, Google’s full-stack advantage, and why the best AI products may need to optimize for experience, not just productivity.\n\nResources:\n\nFollow Melvin Johnson on X:\n\nhttps://x.com/melvinjohnsonp\n\nMelvin Johnson on LinkedIn:\n\nhttps://www.linkedin.com/in/melvinjosej\n\nFollow Logan Kilpatrick on X:\n\nhttps://x.com/OfficialLoganK\n\nLogan Kilpatrick on LinkedIn:\n\nhttps://www.linkedin.com/in/logankilpatrick/\n\nFollow Anish Acharya on X:\n\nhttps://x.com/illscience\n\nFollow Alex Immerman on X:\n\nhttps://x.com/aleximm\n\nStay Updated:\n\nFind a16z on YouTube: \nYouTube\n\nFind a16z on \nX\n\nFind a16z on\n LinkedIn\n\nListen to the a16z Show on \nSpotify\n\nListen to the a16z Show on \nApple Podcasts\n\nFollow our host: \nhttps://twitter.com/eriktorenberg\n\nPlease note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures.\n\nHosted by Simplecast, an AdsWizz company. See \npcm.adswizz.com\n for information about our collection and use of personal data for advertising.",
+          "url": "https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g",
+          "published_at": "2026-12-22T11:00:00+00:00",
+          "hosts": []
+        }
+      ],
+      "links": {
+        "podcast": "https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g"
+      }
     }
   ],
   "editions": [
