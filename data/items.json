@@ -93894,6 +93894,36 @@
       "links": {
         "podcast": "https://www.cognitiverevolution.ai/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahid/"
       }
+    },
+    {
+      "id": "e4bb123a35b6d8f3bfe7",
+      "first_seen_at": "2026-12-22T15:17:19+00:00",
+      "status": "skipped",
+      "title": "Stratechery Winter Break Schedule",
+      "source_title": "Winter Break: December 22nd to January 4th",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The item is a holiday schedule notice from Stratechery listing posting dates for its podcasts and newsletters. It contains no interview with or writing by any followed person, so it does not qualify.",
+      "published_at": "2026-12-22T15:04:04+00:00",
+      "appearances": [
+        {
+          "id": "5c14b801442d20a740ca",
+          "kind": "newsletter",
+          "source": "Stratechery",
+          "family": "stratechery",
+          "guid": "https://stratechery.com/?p=21818",
+          "title": "Winter Break: December 22nd to January 4th",
+          "description": "Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5.\n\nIn addition, \nSharp Tech\n, \nSharp China\n, and \nDithering\n will all return the week of January 4. \nGreatest of All Talk\n and \nAsianometry\n will post through the holidays on a reduced schedule.\n\nThe full Stratechery posting schedule is \nhere\n.\n\nMerry Christmas and Happy New Year!",
+          "url": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
+          "published_at": "2026-12-22T15:04:04+00:00",
+          "hosts": [
+            "Ben Thompson"
+          ]
+        }
+      ],
+      "links": {
+        "newsletter": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/"
+      }
     }
   ],
   "editions": [
