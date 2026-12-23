@@ -94015,6 +94015,36 @@
       "links": {
         "newsletter": "https://latent.space/p/ainews-openhands-micro1/"
       }
+    },
+    {
+      "id": "1da261c3366c79149608",
+      "first_seen_at": "2026-12-23T09:17:18+00:00",
+      "status": "skipped",
+      "title": "A Media & Marketing Masterclass | Jordi Hays & John Coogan, TBPN",
+      "source_title": "A Media & Marketing Masterclass | Jordi Hays & John Coogan, TBPN",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The episode's guests are Jordi Hays and John Coogan of TBPN, neither of whom is on the followed list. No followed person is named as a guest, interviewee, or central speaker.",
+      "published_at": "2026-12-23T09:00:00+00:00",
+      "appearances": [
+        {
+          "id": "68ccdbe637257e4e14cc",
+          "kind": "podcast",
+          "source": "David Senra",
+          "family": "david senra",
+          "guid": "cee87e84-fea3-11f1-a6a5-e7ce7edbece7",
+          "title": "A Media & Marketing Masterclass | Jordi Hays & John Coogan, TBPN",
+          "description": "Jordi Hays and John Coogan are the co-hosts of TBPN, the three-hour daily live tech and business show that launched as Technology Brothers in late 2024 and grew to a million clip views a day within months, hosting 1,000 guests in its first year. They explain why they traded wrinkled T-shirts for 1980s Wall Street suits, why names matter, and why they rebranded to TBPN so they could interview anonymous X posters and public company CEOs alike. They break down their $2,500 helicopter launch video, running fake ads before they had sponsors, and the power of building a \"meta story\" around a show. Jordi details how his decade at Branded Native shaped TBPN's annual sponsorship model and unskippable 15-second ads, while John explains price discrimination through Doug DeMuro's Cars & Bids and their Formula 1 approach to ad inventory. Finally, they discuss the media barbell strategy, why live chat makes the recorded show better, why some investors should avoid podcasts altogether, and why their friendship guarantees they will still be doing this in 10 years.\n\nShow notes: https://www.davidsenra.com/episode/jordi-hays-john-coogan-tbpn\n\nJoin newsletter: https://www.davidsenra.com/newsletter\n\nMade possible by\n\nRamp: https://ramp.com\n\nDeel: https://deel.com/senra\n\nAppLovin: https://applovin.com/senra\n\nChatGPT Dot: https://chatgpt.com/dot\n\nChapters\n\n(00:00:00) Starting Technology Brothers in wrinkled T-shirts\n\n(00:02:55) Why they rebranded from Technology Brothers to TBPN\n\n(00:08:19) Spending $2,500 on a helicopter and running fake ads\n\n(00:11:32) \"The most profitable podcast in the world\"\n\n(00:18:37) One founder builds the show, the other sells it\n\n(00:27:32) \"The master steals from strangers\"\n\n(00:30:00) Creating an entire backstory for TBPN\n\n(00:37:24) Stealing the sponsorship model from Formula 1\n\n(00:50:01) Flashbanging Cathie Wood on live TV\n\n(00:52:04) Getting 1M views a day and beating legacy TV\n\n(00:59:59) How to become the Joe Rogan of your industry\n\n(01:04:47) Spending 4 hours in makeup to look like Charlie Munger\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+          "url": "https://www.davidsenra.com/episode/jordi-hays-john-coogan-tbpn",
+          "published_at": "2026-12-23T09:00:00+00:00",
+          "hosts": [
+            "David Senra"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.davidsenra.com/episode/jordi-hays-john-coogan-tbpn"
+      }
     }
   ],
   "editions": [
