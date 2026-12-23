@@ -94921,9 +94921,16 @@
       "item_ids": [
         "5572db7f3c107d6e252f"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "closed_at": "2026-12-23T00:00:00+00:00",
+      "item_ids": [
+        "33a6c6bc39121549d1e2"
+      ]
     }
   ],
-  "editions_closed_through": "2026-12-22T00:00:00+00:00",
+  "editions_closed_through": "2026-12-23T00:00:00+00:00",
   "days": [
     {
       "date": "2026-06-24",
