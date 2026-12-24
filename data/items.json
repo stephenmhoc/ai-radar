@@ -94225,6 +94225,34 @@
       "links": {
         "newsletter": "https://latent.space/p/ainews-agent-oversight/"
       }
+    },
+    {
+      "id": "ee28749168ac29953487",
+      "first_seen_at": "2026-12-24T11:17:19+00:00",
+      "status": "skipped",
+      "title": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape",
+      "source_title": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guest is Marc Andreessen, who is not on the followed list, and the host Mike Maples Jr. is also not on the list. No followed person is a guest, interviewee, or speaker in this item.",
+      "published_at": "2026-12-24T11:00:00+00:00",
+      "appearances": [
+        {
+          "id": "bc55d661937b11e3714f",
+          "kind": "podcast",
+          "source": "The a16z Show",
+          "family": "the a16z show",
+          "guid": "44c3139a-d4f0-401e-8a42-b65e7e1830e9",
+          "title": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
+          "description": "What did it take to turn a university browser project into the basis for a startup? Marc Andreessen joins investor Mike Maples Jr. on Starting Greatness to tell the story in his own words, from working on Mosaic at the University of Illinois to co-founding Netscape.\n\nMarc takes Mike through the early days of the web browser, what it was like to build for a market that barely existed, and the journey toward product-market fit. This conversation originally appeared on Starting Greatness and was cross-posted to the a16z feed.\n\nResources:\n\nFollow Marc Andreessen on X: \nhttps://x.com/pmarca\n\nMarc Andreessen on Substack: \nhttps://pmarca.substack.com/\n\nFollow Mike Maples Jr. on X: \nhttps://x.com/m2jr\n\nOriginal a16z episode: \nhttps://a16z.com/podcast/the-journey-from-0-to-1-from-mosaic-to-netscape/\n\nStay Updated:\n\nFind a16z on YouTube: \nYouTube\n\nFind a16z on \nX\n\nFind a16z on\n LinkedIn\n\nListen to the a16z Show on \nSpotify\n\nListen to the a16z Show on \nApple Podcasts\n\nFollow our host: \nhttps://twitter.com/eriktorenberg\n\nPlease note that the content here is for informational purposes only; should NOT be taken as legal, business, tax, or investment advice or be used to evaluate any investment or security; and is not directed at any investors or potential investors in any a16z fund. a16z and its affiliates may maintain investments in the companies discussed. For more details please see a16z.com/disclosures.\n\nHosted by Simplecast, an AdsWizz company. See \npcm.adswizz.com\n for information about our collection and use of personal data for advertising.",
+          "url": "https://a16z.simplecast.com/episodes/replay-the-journey-from-0-to-1-from-mosaic-to-netscape-december-16-2019-o3RfCG66",
+          "published_at": "2026-12-24T11:00:00+00:00",
+          "hosts": []
+        }
+      ],
+      "links": {
+        "podcast": "https://a16z.simplecast.com/episodes/replay-the-journey-from-0-to-1-from-mosaic-to-netscape-december-16-2019-o3RfCG66"
+      }
     }
   ],
   "editions": [
