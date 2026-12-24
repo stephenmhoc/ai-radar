@@ -94253,6 +94253,36 @@
       "links": {
         "podcast": "https://a16z.simplecast.com/episodes/replay-the-journey-from-0-to-1-from-mosaic-to-netscape-december-16-2019-o3RfCG66"
       }
+    },
+    {
+      "id": "afcda1e5130f1a69589f",
+      "first_seen_at": "2026-12-24T19:17:20+00:00",
+      "status": "skipped",
+      "title": "AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas",
+      "source_title": "AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "No followed person is a guest, interviewee, or central speaker. The episode features Nathan Labenz, Prakash Narayanan, Carina Hong, Mukund Jha, Kevin Frazier, and Rep. Liccardo. OpenAI and Anthropic are discussed, but no followed person's words or ideas are presented.",
+      "published_at": "2026-12-24T19:08:34+00:00",
+      "appearances": [
+        {
+          "id": "74dc4cd5bf86d2419466",
+          "kind": "podcast",
+          "source": "The Cognitive Revolution",
+          "family": "the cognitive revolution",
+          "guid": "301495b6-ffcc-11f1-9875-fbf3dcaad512",
+          "title": "AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas",
+          "description": "Nathan Labenz and Prakash Narayanan examine OpenAI's GPT-Ada, a frontier model described inside the labs as a discovery machine but available only to select customers, and Anthropic's report that Claude now leads about half of its own AI research. Axiom Math's Carina Hong discusses formal verification and why AI agent swarms will need it, while Emergent's Mukund Jha explains how even small businesses are building custom software without a discovery machine. With questions of access and lab accountability at stake, law professor Kevin Frazier introduces the Model Governance Observatory, which checks whether frontier labs follow their own rules. The hosts also pitch regulatory ideas, including Prakash's case for a Glass-Steagall Act for AI, to Rep.\n\nFor full show notes, links, and references, read the episode page:https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/\nSponsor:\n\nClaude: Claude is the AI collaborator built for problem solvers, extending your thinking across coding, modeling, and strategic workflows. Get started and discover Claude Pro at https://claude.ai/tcr\n\nCHAPTERS:\n\n(00:00) Episode preview\n\n(04:50) GPT-Ada discovery machine (Part 1)\n\n(15:45) Sponsor: Claude\n\n(17:02) GPT-Ada discovery machine (Part 2)\n\n(17:03) Formally verifying OpenSSL\n\n(27:34) Who gets access\n\n(41:03) Small businesses building software\n\n(50:47) Governing frontier labs\n\n(01:06:58) AI research inside Anthropic\n\n(01:19:42) Congressman Liccardo on safety\n\n(01:31:25) RSI and power concentration\n\n(01:42:31) An invitation to insiders\n\n(01:46:44) Episode Outro\n\n(01:49:45) Outro\n\nPRODUCED BY:\n\nhttps://aipodcast.ing\n\nSOCIAL LINKS:\n\nWebsite: https://www.cognitiverevolution.ai\n\nTwitter (Podcast): https://x.com/cogrev_podcast\n\nTwitter (Nathan): https://x.com/labenz\n\nLinkedIn: https://linkedin.com/in/nathanlabenz/\n\nYoutube: https://youtube.com/@CognitiveRevolutionPodcast\n\nApple: https://podcasts.apple.com/de/podcast/the-cognitive-revolution-ai-builders-researchers-and/id1669813431\n\nSpotify: https://open.spotify.com/show/6yHyok3M3BjqzR0VB5MSyk",
+          "url": "https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/",
+          "published_at": "2026-12-24T19:08:34+00:00",
+          "hosts": [
+            "Nathan Labenz"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/"
+      }
     }
   ],
   "editions": [
