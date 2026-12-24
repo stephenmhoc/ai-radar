@@ -94283,6 +94283,53 @@
       "links": {
         "podcast": "https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/"
       }
+    },
+    {
+      "id": "a1356f72f8508b6e3cbd",
+      "first_seen_at": "2026-12-24T20:17:19+00:00",
+      "status": "skipped",
+      "title": "Latent Space: The Death of Human Code Review? with Greptile CEO Daksh Gupta",
+      "source_title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The interview guest is Greptile cofounder and CEO Daksh Gupta, who is not on the AI Radar list. The publisher notes name no followed person as a speaker or author, so the item does not qualify.",
+      "published_at": "2026-12-24T19:22:22+00:00",
+      "appearances": [
+        {
+          "id": "6214497e605182aff30a",
+          "kind": "newsletter",
+          "source": "Latent Space — Newsletter",
+          "family": "latent space",
+          "guid": "urn:latent-space:post:pod_ep_01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89",
+          "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+          "description": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong.\n\nIf you can, \nwatch the annotated episode on YouTube\n to see Daksh’s slides, the review comments and Greptile’s flash mob at AI Engineer World’s Fair.\n\nWe sat down with \nDaksh Gupta (@dakshgup)\n, cofounder and CEO of \nGreptile\n, to ask which changes he’d let through today. His answer depends a lot on whether the diff touches billing.\n\nThe first review bot was a customer project\n\nIn the summer of 2024, a developer at a London medtech company used Greptile’s API to review PRs. By the end of the year, review bots accounted for most of the API usage. Then customers started wiring the reviewer back into their coding agents. Greptile would flag a bug, the agent would push a fix, and Greptile would check again. After watching customers build that loop, the team shipped it as \nGrep Loop\n.\n\nWhat does a bad comment cost?\n\nA human can roll their eyes at a nitpick and move on. An agent might dutifully rewrite working code. That changes how you’d score a reviewer.\n\nPrecision.\n How many of those suggestions were worth acting on?\n\nRecall.\n If you turn down reasoning to get an $8 review down to 50 cents, which bugs slip through?\n\nIndependence.\n Will a second agent catch the mistake the first one made?\n\nSince we recorded, Greptile \nreleased v6\n. On its own \nValidation Bench\n, Greptile reports that the $1 Base review caught 69.8% of severe and critical bugs. We cover the new numbers in the intro.\n\nFurther reading\n · \nHow to Build a Code Review Agent\n · \nGreptile’s $50M Series B\n · \nHow to Kill the Code Review\n\nThanks to our sponsor \nGiveDirectly\n, which sends cash directly to families living in poverty so they can decide how to use it.\n\nChapters\n\n00:00 Cold open\n\n00:44 Greptile v6 and Validation Bench\n\n02:25 GiveDirectly · sponsor\n\n03:57 Daksh Gupta on validating code\n\n05:23 Independent review\n\n08:11 Precision & cost\n\n10:28 What counts as a bug?\n\n12:01 The first prototype\n\n14:36 The customer pivot\n\n18:14 Finding pull\n\n22:48 Benchmark’s bet\n\n27:57 Picking a winner\n\n32:29 The agent rewrite\n\n37:40 Codebase context\n\n40:44 A semantic cache\n\n44:08 Tools for agents\n\n46:20 Build vs. buy\n\n49:39 Measuring quality\n\n53:06 Competing with labs\n\n55:43 Buying inference\n\n58:51 Pricing & auto-merge\n\n1:01:34 Author intent\n\n1:04:21 Series B\n\n1:06:41 Scaling engineering\n\n1:10:36 Teams of agents\n\n1:13:28 Grep Loop\n\n1:15:21 Software factories\n\n1:17:33 Security checks\n\n1:19:02 Making work fun\n\n1:21:46 Beyond coding",
+          "url": "https://latent.space/p/greptile/",
+          "published_at": "2026-12-24T19:22:22+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        },
+        {
+          "id": "e5eb359cf7f7c581b187",
+          "kind": "podcast",
+          "source": "Latent Space",
+          "family": "latent space",
+          "guid": "01a2a96e-0c78-73ba-b8ea-09837f002c14",
+          "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+          "description": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong.\n\nIf you can, \nwatch the annotated episode on YouTube\n to see Daksh’s slides, the review comments and Greptile’s flash mob at AI Engineer World’s Fair.\n\nWe sat down with \nDaksh Gupta (@dakshgup)\n, cofounder and CEO of \nGreptile\n, to ask which changes he’d let through today. His answer depends a lot on whether the diff touches billing.\n\nThe first review bot was a customer project\n\nIn the summer of 2024, a developer at a London medtech company used Greptile’s API to review PRs. By the end of the year, review bots accounted for most of the API usage. Then customers started wiring the reviewer back into their coding agents. Greptile would flag a bug, the agent would push a fix, and Greptile would check again. After watching customers build that loop, the team shipped it as \nGrep Loop\n.\n\nWhat does a bad comment cost?\n\nA human can roll their eyes at a nitpick and move on. An agent might dutifully rewrite working code. That changes how you’d score a reviewer.\n\nPrecision.\n How many of those suggestions were worth acting on?\n\nRecall.\n If you turn down reasoning to get an $8 review down to 50 cents, which bugs slip through?\n\nIndependence.\n Will a second agent catch the mistake the first one made?\n\nSince we recorded, Greptile \nreleased v6\n. On its own \nValidation Bench\n, Greptile reports that the $1 Base review caught 69.8% of severe and critical bugs. We cover the new numbers in the intro.\n\nFurther reading\n · \nHow to Build a Code Review Agent\n · \nGreptile’s $50M Series B\n · \nHow to Kill the Code Review\n\nThanks to our sponsor \nGiveDirectly\n, which sends cash directly to families living in poverty so they can decide how to use it.\n\nChapters\n\n00:00 Cold open\n\n00:44 Greptile v6 and Validation Bench\n\n02:25 GiveDirectly · sponsor\n\n03:57 Daksh Gupta on validating code\n\n05:23 Independent review\n\n08:11 Precision & cost\n\n10:28 What counts as a bug?\n\n12:01 The first prototype\n\n14:36 The customer pivot\n\n18:14 Finding pull\n\n22:48 Benchmark’s bet\n\n27:57 Picking a winner\n\n32:29 The agent rewrite\n\n37:40 Codebase context\n\n40:44 A semantic cache\n\n44:08 Tools for agents\n\n46:20 Build vs. buy\n\n49:39 Measuring quality\n\n53:06 Competing with labs\n\n55:43 Buying inference\n\n58:51 Pricing & auto-merge\n\n1:01:34 Author intent\n\n1:04:21 Series B\n\n1:06:41 Scaling engineering\n\n1:10:36 Teams of agents\n\n1:13:28 Grep Loop\n\n1:15:21 Software factories\n\n1:17:33 Security checks\n\n1:19:02 Making work fun\n\n1:21:46 Beyond coding",
+          "url": "https://latent.space/p/greptile",
+          "published_at": "2026-12-24T19:22:22+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://latent.space/p/greptile",
+        "newsletter": "https://latent.space/p/greptile/"
+      }
     }
   ],
   "editions": [
