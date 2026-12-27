@@ -94436,6 +94436,36 @@
         "podcast": "https://latent.space/p/goodfire-2",
         "newsletter": "https://latent.space/p/goodfire-2/"
       }
+    },
+    {
+      "id": "89f1b32e609245d626d1",
+      "first_seen_at": "2026-12-27T09:17:18+00:00",
+      "status": "skipped",
+      "title": "David Senra interview with Bret Taylor on AI agents and Sierra",
+      "source_title": "How to Compete & Win in the Age of AI | Bret Taylor, Sierra",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The episode's guest and main speaker is Bret Taylor, who is not on the AI Radar followed list. The notes mention followed-list figures only in passing or not at all, and none of them speak or write in the episode, so it does not qualify.",
+      "published_at": "2026-12-27T09:00:00+00:00",
+      "appearances": [
+        {
+          "id": "de4eadd505b8f2960cff",
+          "kind": "podcast",
+          "source": "David Senra",
+          "family": "david senra",
+          "guid": "31a18f84-01a6-11f2-b1ed-97b796f98a79",
+          "title": "How to Compete & Win in the Age of AI | Bret Taylor, Sierra",
+          "description": "Bret Taylor is the co-founder and CEO of Sierra, which builds AI agents that talk directly to a company's customers, and the chairman of OpenAI. Sierra works with half the Fortune 50, and its agents are originating billions of dollars in home loans. Bret explains why he has never met a pessimistic entrepreneur and why AI removes the gatekeepers between an idea and the world. He recounts becoming CTO of Facebook at 29, struggling in the job, and getting the blunt feedback from Sheryl Sandberg that taught him to let go of his identity as a technologist. He describes meeting a Microsoft employee who still believed Windows Phone would overtake Android, and why growing companies stop hearing the truth from customers. He argues that an AI agent will become every company's digital front door, and that AI will take a long time to spread through society. Finally, he shares why starting a company alone is so lonely, why \"there's no hack\" to building an Amazon-scale business, and why he hopes Sierra, his third company, outlives him and his co-founder, Clay Bavor.\n\nShow notes: https://www.davidsenra.com/episode/bret-taylor\n\nMade possible by\n\nRamp: https://ramp.com\n\nDeel: https://deel.com/senra\n\nAppLovin: https://applovin.com/senra\n\nChatGPT Dot: https://chatgpt.com/dots\n\nChapters\n\n(00:00:00) \"I've literally never met a pessimistic entrepreneur\"\n\n(00:04:52) Why Tobi Lütke is a true first principles thinker\n\n(00:13:28) Letting go of your identity to avoid plateauing\n\n(00:19:31) How founders end up surrounded by sycophants\n\n(00:27:25) Why your AI agent is your new digital front door\n\n(00:36:00) Why there may never be just one AI agent\n\n(00:38:32) Starting with customer service, like Amazon started with books\n\n(00:47:47) When AI agents negotiate with each other over the phone\n\n(00:49:48) AI won't change everything overnight\n\n(00:55:14) Why starting a company alone is so lonely\n\n(01:00:27) \"There's no hack. There's no trick.\"\n\n(01:04:38) Why Bret hopes Sierra is his last company\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+          "url": "https://www.davidsenra.com/episode/bret-taylor",
+          "published_at": "2026-12-27T09:00:00+00:00",
+          "hosts": [
+            "David Senra"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.davidsenra.com/episode/bret-taylor"
+      }
     }
   ],
   "editions": [
