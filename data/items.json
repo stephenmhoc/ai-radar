@@ -94614,6 +94614,36 @@
       "links": {
         "podcast": "https://a16z.simplecast.com/episodes/replay-designing-a-culture-of-reinvention-2020-bZn_U6zv"
       }
+    },
+    {
+      "id": "acb940109a49b1dd142c",
+      "first_seen_at": "2026-12-29T13:17:19+00:00",
+      "status": "skipped",
+      "title": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot",
+      "source_title": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guest is Max Levchin, Affirm CEO, who is not on the AI Radar follow list. The host, Patrick O'Shaughnessy, is also not on the list, so no followed person is a guest or speaker.",
+      "published_at": "2026-12-29T13:00:00+00:00",
+      "appearances": [
+        {
+          "id": "924eccf3299e89ff22e8",
+          "kind": "podcast",
+          "source": "Invest Like the Best",
+          "family": "invest like the best",
+          "guid": "a440bd1c-0322-11f2-adeb-6f901846dd1b",
+          "title": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]",
+          "description": "Max Levchin is the CEO of Affirm, which he founded to build a more honest financial product. A bank executive warned him it wouldn't work, but 15 years later, Affirm has issued about $200 billion in loans and still hasn't charged a late fee.\n\nHe got the idea from his credit score, which was still suffering from payments he'd missed as a teenager, years after the sale of PayPal had made him wealthy. When he looked into why, he saw a lending industry betting against its customers, and he's been trying to fix it ever since.\n\nBy his own math, he should've started two more companies by now, but he keeps finding new ideas to get excited about at Affirm. The ones too risky or too weird for everyone else go to a dozen volunteer engineers he calls the company's Navy SEALs.\n\nMax says he only knows one trick for inspiring others to take that kind of risk, and it goes back to why PayPal loved hiring people who already planned to leave and start a company. We also get into what holds most would-be founders back, and why he thinks AI could change that.\n\nPlease enjoy my conversation with Max Levchin.\n\nFor the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠⁠⁠⁠here⁠⁠⁠⁠⁠⁠.\n\n-----\n\nBecome a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠⁠⁠⁠⁠⁠⁠colossus.com/subscribe⁠⁠⁠⁠⁠⁠⁠.\n\n-----\n\n⁠⁠⁠⁠⁠⁠⁠Ramp’s⁠⁠⁠⁠⁠⁠⁠ mission is to help companies manage their spend in a way that reduces expenses and frees up time for teams to work on more valuable projects. Go to ⁠⁠⁠⁠⁠⁠⁠⁠ramp.com/invest⁠⁠⁠⁠⁠⁠⁠⁠ to sign up for free.\n\n-----\n\nTrusted by thousands of businesses, ⁠⁠⁠⁠⁠⁠⁠Vanta⁠⁠⁠⁠⁠⁠⁠ continuously monitors your security posture and streamlines audits so you can win enterprise deals and build customer trust without the traditional overhead. Invest Like the Best listeners get a special offer of $1,000 off Vanta when you go to ⁠⁠⁠⁠⁠⁠⁠vanta.com/invest⁠⁠⁠⁠⁠⁠⁠.\n\n-----\n\n⁠⁠⁠⁠⁠⁠WorkOS⁠⁠⁠⁠⁠⁠⁠ is the infrastructure B2B and AI-native companies use to sell to enterprise. It covers everything enterprise security requires: SSO, SCIM, RBAC, Audit Logs, AI governance, and more. Trusted by 2,000+ fast-growing companies, including OpenAI, Anthropic, Cursor, and Vercel.\n\n-----\n\n⁠⁠⁠⁠⁠⁠Rogo⁠⁠⁠⁠⁠⁠ is the AI platform for finance. They're building agents for Wall Street that are trained to understand how bankers and investors actually do work: from diligence and modeling, to turning analysis into deliverables. To learn more, visit ⁠⁠⁠⁠⁠⁠rogo.ai/invest⁠⁠⁠⁠⁠⁠.\n\n-----\n\n⁠⁠⁠⁠⁠⁠⁠Ridgeline⁠⁠⁠⁠⁠⁠⁠ has built a complete, real-time, modern operating system for investment managers. It handles trading, portfolio management, compliance, customer reporting, and much more through an all-in-one real-time cloud platform. Visit ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ridgeline.ai⁠⁠⁠⁠⁠⁠⁠.\n\n-----\n\nTimestamps:\n\n(00:02:08) The Future of Technical Talent\n\n(00:08:46) Filling the Gaps in Human Knowledge\n\n(00:13:34) A Blueprint for Essential Industries\n\n(00:18:27) AI and the Dignity of Work\n\n(00:20:11) Can Entrepreneurship Be Taught?\n\n(00:22:46) How the Founder's Job Is Changing\n\n(00:26:04) Max's Personal AI Benchmark\n\n(00:33:40) What Forged the PayPal Mafia\n\n(00:36:47) Building Affirm's Culture\n\n(00:39:55) A Lender Without Late Fees\n\n(00:45:24) What's Still Broken in Finance\n\n(00:51:49) What Drives Growth at Scale\n\n(00:55:16) The SEAL Team Inside Affirm\n\n(01:01:46) Making Room for Deep Work\n\n(01:04:14) A Family Education in Grit\n\n(01:08:07) The Next Era of Entrepreneurship\n\n(01:10:37) The Kindness That Led to Affirm",
+          "url": "https://colossus.com/episode/return-on-ideas/",
+          "published_at": "2026-12-29T13:00:00+00:00",
+          "hosts": [
+            "Patrick O'Shaughnessy"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://colossus.com/episode/return-on-ideas/"
+      }
     }
   ],
   "editions": [
