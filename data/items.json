@@ -94556,6 +94556,36 @@
       "links": {
         "newsletter": "https://latent.space/p/ainews-declaude/"
       }
+    },
+    {
+      "id": "1a6e7795b13db845317a",
+      "first_seen_at": "2026-12-29T10:17:18+00:00",
+      "status": "skipped",
+      "title": "Verifying a US-China AI Pacing Treaty with Kristian Rönn",
+      "source_title": "Don't Trust, Verify: The Tech Needed for a US-China Pacing Treaty w/ Lucid Computing's Kristian Rönn",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The guest is Kristian Rönn, Lucid Computing co-founder and CEO, who is not on the AI Radar list. The publisher notes name no followed person as a speaker or author, so the item does not qualify.",
+      "published_at": "2026-12-29T10:04:52+00:00",
+      "appearances": [
+        {
+          "id": "0ef1e50ff44119b9bcaf",
+          "kind": "podcast",
+          "source": "The Cognitive Revolution",
+          "family": "the cognitive revolution",
+          "guid": "e12cbbee-0369-11f2-8bd2-7f2a3b16eab8",
+          "title": "Don't Trust, Verify: The Tech Needed for a US-China Pacing Treaty w/ Lucid Computing's Kristian Rönn",
+          "description": "Nathan talks with Kristian Rönn, co-founder and CEO of Lucid Computing and author of The Darwinian Trap, about what it would take to verify an international AI agreement, including a US-China pacing treaty that could cap compute for automated AI R&D or impose internal deployment lags. Rönn breaks the challenge into verifying chip identity and location, model identity, inference use, and the absence of hidden workloads, drawing on tools such as zero-knowledge proofs, trusted execution environments, and tamper-evident assurance nodes. They also explore dark compute, the risks of letting industry certify itself, and Lucid's plans for open research and red-teaming clusters that could support a joint verification experiment in 2027. The stakes reach beyond treaty compliance: Rönn argues that privacy-enhancing verification must be battle-tested before a crisis forces a choice between catastrophic AI risk and an AI-run panopticon.\n\nFor full show notes, links, and references, read the episode page:https://www.cognitiverevolution.ai/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristian-ronn/\nSponsors:\n\nMercury Command: Mercury Command brings powerful conversational AI directly into your banking, providing real-time natural language access to your finances without exposing data to third-party tools. Learn more and apply online in minutes at https://mercury.com\n\nClaude: Claude is the AI collaborator built for problem solvers, extending your thinking across coding, modeling, and strategic workflows. Get started and discover Claude Pro at https://claude.ai/tcr\n\nDeepgram: Deepgram understands words in context across STT, TTS, and voice agents to deliver better conversations at production scale. Learn more at https://deepgram.com/contextiseverything\n\nSerpApi: SerpApi gives your AI agents fresh, structured search results from Google, Bing, Amazon, YouTube and more through a single API, with no scraping infrastructure to maintain. Start free with 250 searches a month and get 1,000 bonus search credits at https://serpapi.com/cognitiverevolution\n\nGranola: Granola is an AI-powered notepad that captures your meetings and turns them into clean, structured notes with clear action items and decisions. Try it totally free on your next call at https://granola.ai/tcr",
+          "url": "https://www.cognitiverevolution.ai/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristian-ronn/",
+          "published_at": "2026-12-29T10:04:52+00:00",
+          "hosts": [
+            "Nathan Labenz"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.cognitiverevolution.ai/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristian-ronn/"
+      }
     }
   ],
   "editions": [
