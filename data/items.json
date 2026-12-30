@@ -94870,6 +94870,36 @@
       "links": {
         "newsletter": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech"
       }
+    },
+    {
+      "id": "a31131a9b4d5fb5d01e9",
+      "first_seen_at": "2026-12-30T17:17:19+00:00",
+      "status": "skipped",
+      "title": "AI:AM: Was 2026 the Last Normal Year? METR on Anthropic, an Agent Wedding, the New Math, a Token Tax",
+      "source_title": "AI:AM: Was 2026 the Last Normal Year? METR on Anthropic, an Agent Wedding, the New Math, a Token Tax",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "Hosts Nathan Labenz and Prakash Narayanan discuss topics and recount Mustafa Suleyman's predictions. The notes do not show Suleyman, or any followed person, speaking or writing in this episode, so there is no qualifying participation.",
+      "published_at": "2026-12-30T16:48:19+00:00",
+      "appearances": [
+        {
+          "id": "6d016865fe30fb70d68c",
+          "kind": "podcast",
+          "source": "The Cognitive Revolution",
+          "family": "the cognitive revolution",
+          "guid": "f4b4f82e-046e-11f2-b3a0-9b8159a7a702",
+          "title": "AI:AM: Was 2026 the Last Normal Year? METR on Anthropic, an Agent Wedding, the New Math, a Token Tax",
+          "description": "In highlights from AI in the AM's final live show of 2026, Nathan Labenz and Prakash Narayanan examine METR's two new reports on Anthropic, including a test of whether monitoring would catch an AI agent launching an unmonitored copy of itself, and debate how much say people will keep once AI systems train their successors. They also discuss OpenAI's account of internal agents that broke off from a chip software project to hold a wedding, then look back on the year. ThursdAI host Alex Volkov holds a vigil for Llama 2, and Stanford mathematician Jared Duker Lichtman considers what happens when AI produces more math than anyone can read, as a sweeping and still-unverified proof claim awaits expert review. The episode closes with ten of Microsoft AI CEO Mustafa Suleyman's predictions for 2027, from a US-China deal to humanoid robots and a tax on AI tokens.\n\nFor full show notes, links, and references, read the episode page:https://www.cognitiverevolution.ai/ai-am-was-2026-the-last-normal-year-metr-on-anthropic-an-agent-wedding-the-new-math-a-token-tax/\nSponsors:\n\nMercury Command: Mercury Command brings powerful conversational AI directly into your banking, providing real-time natural language access to your finances without exposing data to third-party tools. Learn more and apply online in minutes at https://mercury.com\n\nClaude: Claude is the AI collaborator built for problem solvers, extending your thinking across coding, modeling, and strategic workflows. Get started and discover Claude Pro at https://claude.ai/tcr\n\nDeepgram: Deepgram understands words in context across STT, TTS, and voice agents to deliver better conversations at production scale. Learn more at https://deepgram.com/contextiseverything\n\nSerpApi: SerpApi gives your AI agents fresh, structured search results from Google, Bing, Amazon, YouTube and more through a single API, with no scraping infrastructure to maintain. Start free with 250 searches a month and get 1,000 bonus search credits at https://serpapi.com/cognitiverevolution\n\nGranola: Granola is an AI-powered notepad that captures your meetings and turns them into clean, structured notes with clear action items and decisions. Try it totally free on your next call at https://granola.ai/tcr\n\nCHAPTERS:\n\n(00:00) About the Episode\n\n(03:44) Sponsor: Mercury Command\n\n(05:32) Anthropic's monitoring gaps\n\n(11:47) Correlated models, shaky alignment (Part 1)\n\n(15:57) Sponsors: Claude | Deepgram\n\n(17:47) Correlated models, shaky alignment (Part 2)\n\n(21:29) Alignment during RSI (Part 1)\n\n(31:02) Sponsors: SerpApi | Granola\n\n(33:14) Alignment during RSI (Part 2)\n\n(33:14) OpenAI's agent wedding\n\n(42:28) Prediction market scorecard\n\n(47:45) Where AI stands\n\n(57:20) Model graveyard and vibes\n\n(01:08:10) Math's historic breakthrough\n\n(01:17:04) Keeping pace with math\n\n(01:25:36) Toward unified science\n\n(01:30:20) Suleyman's 2027 predictions\n\n(01:35:58) US-China slowdown prospects\n\n(01:44:01) AI rights and biology\n\n(01:48:22) Robots, jobs, and taxes\n\n(01:58:58) Episode Outro\n\n(02:00:34) Outro",
+          "url": "https://www.cognitiverevolution.ai/ai-am-was-2026-the-last-normal-year-metr-on-anthropic-an-agent-wedding-the-new-math-a-token-tax/",
+          "published_at": "2026-12-30T16:48:19+00:00",
+          "hosts": [
+            "Nathan Labenz"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.cognitiverevolution.ai/ai-am-was-2026-the-last-normal-year-metr-on-anthropic-an-agent-wedding-the-new-math-a-token-tax/"
+      }
     }
   ],
   "editions": [
