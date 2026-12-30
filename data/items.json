@@ -94810,6 +94810,36 @@
       "links": {
         "podcast": "https://a16z.simplecast.com/episodes/replay-straight-outta-compton-the-interview-2015-xCz5OZFo"
       }
+    },
+    {
+      "id": "bc841512543b8d633256",
+      "first_seen_at": "2026-12-30T14:17:19+00:00",
+      "status": "skipped",
+      "title": "AI & I: The AI Predictions We Got Right in 2026",
+      "source_title": "The AI Predictions We Got Right in 2026",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "Excluded: the episode features Every CEO Dan Shipper, who is the host and is not on the followed list, and Natalia Quintero, who is also not on the list. No followed person appears as a guest, interviewee, or central speaker.",
+      "published_at": "2026-12-30T14:00:00+00:00",
+      "appearances": [
+        {
+          "id": "f4782d7df688b69087fc",
+          "kind": "podcast",
+          "source": "AI & I",
+          "family": "ai & i",
+          "guid": "flightcast:01MAFFX2S3PG5C8N812Z371YHP",
+          "title": "The AI Predictions We Got Right in 2026",
+          "description": "Subscribe to Every (free for 14 days): https://every.to/youtube-every-offer?utm_source=podcast&utm_campaign=bau&utm_content=2026eoypod\nWhich of Dan Shipper's AI predictions came true in 2026?\nIn this episode of The Every Podcast, Natalia Quintero, Every's head of enterprise AI adoption, sits down with Every CEO Dan Shipper to tally up which of his predictions panned out and which didn’t: from the rise of agent-native software and Cursor stumbling to the idea that we'd read more AI writing—and like it. (Natalia's final tally: around five right, three wrong)\nResources mentioned:\nDan Shipper on X: https://twitter.com/danshipper\nNatalia Quintero on X: https://x.com/NataliaZarina\nKieran Klaassen on X: https://x.com/kieranklaassen\nKatie Parrott on X: https://x.com/kplikethebird\nDan's January 2026 predictions episode with Reid Hoffman: https://www.youtube.com/watch?v=QyierGDlMOY\nThe Every Podcast with Jason Fried: https://www.youtube.com/watch?v=8EVMh017XPk\nMonologue: https://www.monologue.to\nCompound engineering: https://every.to/guides/compound-engineering \nTimestamps:\n0:00 Introduction\n1:32 Dan's case for 2026 as the year of agent-native software\n9:22 AI subscriptions as the new phone data plan\n11:24 The Cursor prediction Dan got wrong\n15:49 Knowledge workers leave the terminal behind\n22:33 Proof goes viral, crashes, and becomes an Every benchmark\n30:09 The two-slice team: one pirate and one architect\n34:13 One company agent beats a personal agent for everyone\n38:54 AI creates more work, not mass unemployment\n44:06 The occasions where Dan would rather read AI writing",
+          "url": "https://feeds.transistor.fm/how-do-you-use-chatgpt",
+          "published_at": "2026-12-30T14:00:00+00:00",
+          "hosts": [
+            "Dan Shipper"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://feeds.transistor.fm/how-do-you-use-chatgpt"
+      }
     }
   ],
   "editions": [
