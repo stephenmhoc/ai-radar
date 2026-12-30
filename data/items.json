@@ -94721,6 +94721,36 @@
         "podcast": "https://latent.space/p/dailygram",
         "newsletter": "https://latent.space/p/dailygram/"
       }
+    },
+    {
+      "id": "1b2d998b01b4153a0500",
+      "first_seen_at": "2026-12-30T09:17:18+00:00",
+      "status": "skipped",
+      "title": "Jason Fried on Building Products People Love",
+      "source_title": "How to Build Products People Love | Jason Fried, 37signals",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The episode's guest is Jason Fried of 37signals, who is not on the followed list. No followed person is a guest, interviewee, or author of this episode, so it does not qualify.",
+      "published_at": "2026-12-30T09:00:00+00:00",
+      "appearances": [
+        {
+          "id": "782e05c88c8a2208e97d",
+          "kind": "podcast",
+          "source": "David Senra",
+          "family": "david senra",
+          "guid": "1bf91f6c-0412-11f2-b000-1300590a6e65",
+          "title": "How to Build Products People Love | Jason Fried, 37signals",
+          "description": "Jason Fried is the co-founder and CEO of 37signals, the company behind Basecamp and HEY, and this is Jason's second conversation on the show. Jason explains why every product should pass the Fisher-Price test, why the original sketch is usually the best version, and how cutting Rework from 40,000 words to 20,000 made the book good. Jason describes building software for normal people instead of software people, competing only against yourself, and measuring work by pride instead of greatness. We also talk about the Nike ads that made Jason want to start a business, why so many companies end up looking the same, and where to find inspiration outside your own industry. Jason shares why the best time in any business is before it starts, how 37signals tries to run with nothing to lose, and why many owners become afraid of the business they built. Finally, Jason shares why the people most worth admiring are the ones quietly doing a great job, like a dry cleaner who has been in business for 30 years.\n\nShow notes: https://www.davidsenra.com/episode/jason-fried-2\n\nMade possible by\n\nRamp: https://ramp.com\n\nAppLovin: https://applovin.com/senra\n\nDeel: https://deel.com/senra\n\nWorkOS: https://workos.com\n\nChapters\n\n(00:00:00) Products should be Fisher-Price simple\n\n(00:02:22) Why the original sketch is the best version\n\n(00:04:56) Cutting Rework from 40,000 words to 20,000\n\n(00:05:39) How to build software for normal people\n\n(00:12:46) \"I'm in business against me\"\n\n(00:19:02) Why Jason got into business to advertise\n\n(00:31:01) Why so many businesses look the same\n\n(00:35:27) \"I'm a cabinet maker\"\n\n(00:37:46) Finding inspiration outside your industry\n\n(00:44:26) HEY World, smart defaults & naming things\n\n(00:54:24) How to run a business with nothing to lose\n\n(00:59:30) Why Jason admires a dry cleaner over famous founders\n\n(01:07:30) Business is simple until you make it complicated\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+          "url": "https://www.davidsenra.com/episode/jason-fried-2",
+          "published_at": "2026-12-30T09:00:00+00:00",
+          "hosts": [
+            "David Senra"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.davidsenra.com/episode/jason-fried-2"
+      }
     }
   ],
   "editions": [
