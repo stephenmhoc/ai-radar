@@ -95036,6 +95036,53 @@
       "links": {
         "podcast": "https://www.davidsenra.com/"
       }
+    },
+    {
+      "id": "26f91c267ebb182b5da1",
+      "first_seen_at": "2026-12-31T22:17:19+00:00",
+      "status": "skipped",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "source_title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The speakers in this item are the Latent Space hosts, with Gergely Orosz interviewing swyx. No followed person is a guest, interviewee, central speaker, or author. Karpathy and Zuckerberg appear only in chapter titles or as mentions of other episodes.",
+      "published_at": "2026-12-31T21:37:40+00:00",
+      "appearances": [
+        {
+          "id": "eb01c37c07b53a978e43",
+          "kind": "newsletter",
+          "source": "Latent Space — Newsletter",
+          "family": "latent space",
+          "guid": "urn:latent-space:post:pod_ep_01a2ce05-ad66-75b9-b1f7-30f7b7935193",
+          "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+          "description": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets.\n\nThen one day I watched JSConf Iceland from home, wrote up what I’d understood of Dan Abramov’s talk on Concurrent React, and Dan shared it.\n\nWas that luck? And what do you call it when you spend two months writing an essay about a job that barely exists, then spend $40K on the domain name? Gergely got me to tell both stories in his last interview of the year.\n\nWatch the full episode on YouTube\n or \nskip to the 2026 greatest hits\n.\n\nPart 1 · Creating luck\n\nGergely Orosz (@GergelyOrosz)\n turned the tables on me for \nThe Pragmatic Engineer\n. He asked how I knew “AI Engineer” was going to be a job. We talked about writing \nThe Rise of the AI Engineer\n, why I roped in Sarah Guo and Alessio, and the bet I made on \nai.engineer\n.\n\nThere’s a line from \nLearn in Public\n to \nHow to Create Luck\n to the \nfirst AI Engineer Summit\n. If you want to learn how the best people in a field do their jobs, give them a good reason to teach you. We borrowed one from the Game Developers Conference.\n\nPart 2 · 134 episodes, 153 hours\n\nAt 18:41 we’re back in the studio. We hired YouTube consultants this year, got their advice and mostly ignored it. I’ll show you which episodes took off on YouTube, which did better in your headphones, and the reviews that made me think hardest about who we’re making this show for.\n\nHow we got from \nHeather Kulik\n and \nMax Welling\n to \nPriscilla Chan and Mark Zuckerberg\n on our Science show.\n\nWhat a forward deployed engineer actually does, with Basil and the team \ninside Ode\n.\n\nWhy I snap my fingers when I flub a take, what \nour AI editor\n does with that, and how we did against the goal I set in \nScaling without Slop\n.\n\nAndrej Karpathy’s take\n on how it feels to talk about AI online, and \nmy wish for 2027\n for a place somewhere between Twitter and Anthropic Slack.\n\nThanks to \nGiveDirectly\n for sponsoring our last episode of the year. You can send cash directly to families living in extreme poverty and let them decide what they need most.\n\nWhich episode changed something you built this year?\n Share it with a friend and tell us in the \nYouTube comments\n. If you listen on \nApple Podcasts\n, please leave us a review too.\n\nHappy New Year!\n\nswyx\n\nChapters\n\n00:00\n The last episode of 2026\n\n01:44\n Can you engineer your luck?\n\n01:58\n Two books and a rubber duck\n\n02:26\n Learn in Public\n\n03:08\n How to Create Luck\n\n03:56\n Four kinds of luck\n\n05:38\n How a React write-up reached Dan Abramov\n\n06:47\n Betting $40,000 on AI Engineer\n\n08:21\n The hackathon that started it\n\n09:38\n A job without a name\n\n12:17\n How a new discipline takes shape\n\n14:05\n Can you make a field happen?\n\n15:00\n What AI Engineer borrowed from game developers\n\n16:25\n Where to look for your next idea\n\n17:47\n GiveDirectly\n\n18:41\n 2026 in 134 episodes and 153 hours\n\n19:10\n Covering AI without exhausting the audience\n\n20:38\n YouTube, audio and the newsletter\n\n21:26\n How many brain cells does this podcast take?\n\n22:11\n Cerebras, Jev and the most watched interviews\n\n23:35\n Richard Socher, Periodic Labs and cooking with Mark Chen\n\n24:06\n Simile, synthetic surveys and a scaling law\n\n25:13\n How we pick guests and disclose investments\n\n26:18\n The YouTube advice we ignored\n\n28:03\n Which episodes did better on audio?\n\n29:50\n The articles you read most this year\n\n32:11\n Alessio, Decibel and the first studio\n\n33:44\n Allen and the work behind In-Context Cooking\n\n35:28\n Vibhu, Brandon and RJ\n\n35:56\n Three of Jeff Huber’s top ten podcasts\n\n37:35\n From scaling code to experiments in science\n\n40:14\n Basil and the rise of forward deployed engineering\n\n41:10\n Why the hosts still build things\n\n43:05\n Alejandro, Adlin and funding the studio\n\n44:26\n Why I’ll never sell Latent Space\n\n44:59\n How AI edits this podcast, down to the finger snaps\n\n46:26\n Teaching an agent to find the right footage\n\n48:11\n A different strategy for 2027\n\n50:17\n Your Apple Podcasts reviews, including the criticism\n\n51:58\n Bringing the San Francisco conversations to you\n\n53:23\n Between Twitter and Anthropic Slack",
+          "url": "https://latent.space/p/2026-recap/",
+          "published_at": "2026-12-31T21:37:40+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        },
+        {
+          "id": "feb2716cc9a3e2cb798a",
+          "kind": "podcast",
+          "source": "Latent Space",
+          "family": "latent space",
+          "guid": "01a2ce05-ad66-7654-ad6a-6dc07f7b4612",
+          "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+          "description": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets.\n\nThen one day I watched JSConf Iceland from home, wrote up what I’d understood of Dan Abramov’s talk on Concurrent React, and Dan shared it.\n\nWas that luck? And what do you call it when you spend two months writing an essay about a job that barely exists, then spend $40K on the domain name? Gergely got me to tell both stories in his last interview of the year.\n\nWatch the full episode on YouTube\n or \nskip to the 2026 greatest hits\n.\n\nPart 1 · Creating luck\n\nGergely Orosz (@GergelyOrosz)\n turned the tables on me for \nThe Pragmatic Engineer\n. He asked how I knew “AI Engineer” was going to be a job. We talked about writing \nThe Rise of the AI Engineer\n, why I roped in Sarah Guo and Alessio, and the bet I made on \nai.engineer\n.\n\nThere’s a line from \nLearn in Public\n to \nHow to Create Luck\n to the \nfirst AI Engineer Summit\n. If you want to learn how the best people in a field do their jobs, give them a good reason to teach you. We borrowed one from the Game Developers Conference.\n\nPart 2 · 134 episodes, 153 hours\n\nAt 18:41 we’re back in the studio. We hired YouTube consultants this year, got their advice and mostly ignored it. I’ll show you which episodes took off on YouTube, which did better in your headphones, and the reviews that made me think hardest about who we’re making this show for.\n\nHow we got from \nHeather Kulik\n and \nMax Welling\n to \nPriscilla Chan and Mark Zuckerberg\n on our Science show.\n\nWhat a forward deployed engineer actually does, with Basil and the team \ninside Ode\n.\n\nWhy I snap my fingers when I flub a take, what \nour AI editor\n does with that, and how we did against the goal I set in \nScaling without Slop\n.\n\nAndrej Karpathy’s take\n on how it feels to talk about AI online, and \nmy wish for 2027\n for a place somewhere between Twitter and Anthropic Slack.\n\nThanks to \nGiveDirectly\n for sponsoring our last episode of the year. You can send cash directly to families living in extreme poverty and let them decide what they need most.\n\nWhich episode changed something you built this year?\n Share it with a friend and tell us in the \nYouTube comments\n. If you listen on \nApple Podcasts\n, please leave us a review too.\n\nHappy New Year!\n\nswyx\n\nChapters\n\n00:00\n The last episode of 2026\n\n01:44\n Can you engineer your luck?\n\n01:58\n Two books and a rubber duck\n\n02:26\n Learn in Public\n\n03:08\n How to Create Luck\n\n03:56\n Four kinds of luck\n\n05:38\n How a React write-up reached Dan Abramov\n\n06:47\n Betting $40,000 on AI Engineer\n\n08:21\n The hackathon that started it\n\n09:38\n A job without a name\n\n12:17\n How a new discipline takes shape\n\n14:05\n Can you make a field happen?\n\n15:00\n What AI Engineer borrowed from game developers\n\n16:25\n Where to look for your next idea\n\n17:47\n GiveDirectly\n\n18:41\n 2026 in 134 episodes and 153 hours\n\n19:10\n Covering AI without exhausting the audience\n\n20:38\n YouTube, audio and the newsletter\n\n21:26\n How many brain cells does this podcast take?\n\n22:11\n Cerebras, Jev and the most watched interviews\n\n23:35\n Richard Socher, Periodic Labs and cooking with Mark Chen\n\n24:06\n Simile, synthetic surveys and a scaling law\n\n25:13\n How we pick guests and disclose investments\n\n26:18\n The YouTube advice we ignored\n\n28:03\n Which episodes did better on audio?\n\n29:50\n The articles you read most this year\n\n32:11\n Alessio, Decibel and the first studio\n\n33:44\n Allen and the work behind In-Context Cooking\n\n35:28\n Vibhu, Brandon and RJ\n\n35:56\n Three of Jeff Huber’s top ten podcasts\n\n37:35\n From scaling code to experiments in science\n\n40:14\n Basil and the rise of forward deployed engineering\n\n41:10\n Why the hosts still build things\n\n43:05\n Alejandro, Adlin and funding the studio\n\n44:26\n Why I’ll never sell Latent Space\n\n44:59\n How AI edits this podcast, down to the finger snaps\n\n46:26\n Teaching an agent to find the right footage\n\n48:11\n A different strategy for 2027\n\n50:17\n Your Apple Podcasts reviews, including the criticism\n\n51:58\n Bringing the San Francisco conversations to you\n\n53:23\n Between Twitter and Anthropic Slack",
+          "url": "https://latent.space/p/2026-recap",
+          "published_at": "2026-12-31T21:37:40+00:00",
+          "hosts": [
+            "Alessio Fanelli",
+            "Swyx"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://latent.space/p/2026-recap",
+        "newsletter": "https://latent.space/p/2026-recap/"
+      }
     }
   ],
   "editions": [
