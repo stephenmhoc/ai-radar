@@ -95144,6 +95144,37 @@
       "links": {
         "newsletter": "https://latent.space/p/ainews-grok-5/"
       }
+    },
+    {
+      "id": "5bc59bd644ce5e2597b8",
+      "first_seen_at": "2027-01-01T11:17:22+00:00",
+      "status": "skipped",
+      "title": "2026 Was Unpredictable. 2027 Will Be Impossible.",
+      "source_title": "2026 Was Unpredictable. 2027 Will Be Impossible.",
+      "short_summary": "",
+      "long_summary": "",
+      "reason": "The publisher notes contain only one unattributed quote about predictions and reality. They do not identify any guest or central speaker, and the regular hosts are not on the followed list, so no followed person's participation is shown.",
+      "published_at": "2027-01-01T11:00:19+00:00",
+      "appearances": [
+        {
+          "id": "3a5c53e1eb1e370c6e26",
+          "kind": "podcast",
+          "source": "Hard Fork",
+          "family": "hard fork",
+          "guid": "https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html",
+          "title": "2026 Was Unpredictable. 2027 Will Be Impossible.",
+          "description": "“Predictions are always wrong. Reality is always so much crazier and more surprising and creative than anything that we could imagine.”",
+          "url": "https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html",
+          "published_at": "2027-01-01T11:00:19+00:00",
+          "hosts": [
+            "Kevin Roose",
+            "Casey Newton"
+          ]
+        }
+      ],
+      "links": {
+        "podcast": "https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html"
+      }
     }
   ],
   "editions": [
